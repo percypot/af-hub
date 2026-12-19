@@ -4,11 +4,11 @@
  "base_url": "https://af-hub-4at.pages.dev",
  "files_base_url": "https://raw.githubusercontent.com/percypot/af-hub/main",
  "github_repo": "https://github.com/percypot/af-hub",
- "updated": "2026-12-19T11:44:19Z",
+ "updated": "2026-12-19T11:58:40Z",
  "status": {
-  "summary": "Lip sync v0006 is done: the closed-mouth fix is on every line for Liam and Will, and line 10 is split by speaker.",
-  "watch": "Not rendered yet. 33 spots in fast speech where a 3-frame closure shortened a vowel shape; the scream's end (66.95 s) is an estimate.",
-  "pending": "Soundtrack Source, Screenplay Stage, Storyboard Study and Sketchbook Studio still have their old line lists (81 or 89 lines) and need updating to read 95.",
+  "summary": "Lip sync v0006 and Soundtrack Source v0004 both have the same 95 lines, and all four tools now have 95-line versions.",
+  "watch": "v0006 not rendered yet. 33 spots in fast speech where a 3-frame closure shortened a vowel shape; the scream's end (66.95 s) is an estimate. The new tools were checked in a simulated browser, not a real one.",
+  "pending": "Lip sync ln-0071 still ends 0.1 s later than Source v0004, which trimmed it so it no longer overlaps Will.",
   "next": "Render a test line from v0006 on the laptop and watch it."
  },
  "how_to_read": "Every entry's url is a direct raw download. HTML tools also have open_url, which opens them as a working page.",
@@ -17,7 +17,7 @@
   "No raw or full podcast audio, no zips.",
   "Every version kept in its own folder; files are never overwritten."
  ],
- "file_count": 258,
+ "file_count": 263,
  "files": [
   {
    "path": "files/art/boards/2026-12-18/Almost Friday pipeline Soundtrack Source, Storyboard Study, Sketchbook Studio, Screenplay Stage.png",
@@ -3548,7 +3548,21 @@
    "sha256": "b4657a8affda4f47690e7800d3dbaa5f11d0cc510e9088ed778f722e1018ca29",
    "mime": "application/json",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/soundtrack/v0003/AF_SoundtrackSource_v0003.json",
-   "description": "Matches lip sync v0006: 95 lines, with the ln-0010, ln-0011, ln-0018 and ln-0050 splits. Split lines have no audio hash. No audio inside."
+   "description": "Superseded by v0004 the same day: built from the older v0001, so it lacks word times and the ln-0018 hashes. Same 95 line ids and speakers."
+  },
+  {
+   "path": "files/soundtrack/v0004/AF_SoundtrackSource_v0004.json",
+   "name": "AF_SoundtrackSource_v0004.json",
+   "section": "Project state",
+   "group": "Soundtrack Source export",
+   "version": "v0004",
+   "date": "2026-12-19",
+   "bytes": 180575,
+   "size": "176.3 KB",
+   "sha256": "f23f493a751de97bbf4296b8fd70c08d626e26a13b21e7a6294712a20f8f0246",
+   "mime": "application/json",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/soundtrack/v0004/AF_SoundtrackSource_v0004.json",
+   "description": "Current Source export, matching lip sync v0006: 95 lines with the ln-0010, ln-0011, ln-0018 and ln-0050 splits. Built from the newer v0002 export, so it keeps word times and the real audio hashes for ln-0018a-i. New split lines have no audio hash. No audio inside."
   },
   {
    "path": "files/tools/screenplay-stage/v0.1/Screenplay_Stage_v0.1.html",
@@ -3562,8 +3576,23 @@
    "sha256": "f83b0729d9d7b38a37bccb98aa00b7b1ed2d81e73d1f24ffe232e8e63430b80d",
    "mime": "text/html",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/screenplay-stage/v0.1/Screenplay_Stage_v0.1.html",
-   "description": "Screenplay Stage build.",
+   "description": "Previous Screenplay Stage build (81 lines).",
    "open_url": "https://af-hub-4at.pages.dev/files/tools/screenplay-stage/v0.1/Screenplay_Stage_v0.1.html"
+  },
+  {
+   "path": "files/tools/screenplay-stage/v0.2/Screenplay_Stage_v0.2.html",
+   "name": "Screenplay_Stage_v0.2.html",
+   "section": "Tools and builds",
+   "group": "Screenplay Stage",
+   "version": "v0.2",
+   "date": "2026-12-19",
+   "bytes": 28559,
+   "size": "27.9 KB",
+   "sha256": "0bb0a7530da5f3168ca9c357d976df10d31df0adacdd759840f4f2c5de1234c5",
+   "mime": "text/html",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/screenplay-stage/v0.2/Screenplay_Stage_v0.2.html",
+   "description": "Latest Screenplay Stage: 95 lines from Soundtrack Source v0004, labelled by line ID (10a, 10b...). Saved shots on split lines move to a piece with a note.",
+   "open_url": "https://af-hub-4at.pages.dev/files/tools/screenplay-stage/v0.2/Screenplay_Stage_v0.2.html"
   },
   {
    "path": "files/tools/sketchbook-studio/v0.5/Sketchbook_Studio_v0_5.html",
@@ -3577,8 +3606,23 @@
    "sha256": "a9be976d79256920c21724de3603d71922e30afefe914ce911a41915c65932cf",
    "mime": "text/html",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/sketchbook-studio/v0.5/Sketchbook_Studio_v0_5.html",
-   "description": "Sketchbook Studio build.",
+   "description": "Previous Sketchbook Studio build (89 lines, lip sync v0002).",
    "open_url": "https://af-hub-4at.pages.dev/files/tools/sketchbook-studio/v0.5/Sketchbook_Studio_v0_5.html"
+  },
+  {
+   "path": "files/tools/sketchbook-studio/v0.6/Sketchbook_Studio_v0.6.html",
+   "name": "Sketchbook_Studio_v0.6.html",
+   "section": "Tools and builds",
+   "group": "Sketchbook Studio",
+   "version": "v0.6",
+   "date": "2026-12-19",
+   "bytes": 1577274,
+   "size": "1.5 MB",
+   "sha256": "87bb3c46133d26ab396fb9c972492e39eb63eb30ada378aa690e374ba84fe488",
+   "mime": "text/html",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/sketchbook-studio/v0.6/Sketchbook_Studio_v0.6.html",
+   "description": "Latest Sketchbook Studio: lip sync v0006 built in, 95 lines.",
+   "open_url": "https://af-hub-4at.pages.dev/files/tools/sketchbook-studio/v0.6/Sketchbook_Studio_v0.6.html"
   },
   {
    "path": "files/tools/soundtrack-source/unnumbered-2026-12-18/Soundtrack_Source_2.html",
@@ -3592,8 +3636,23 @@
    "sha256": "fc61cb5f8402dcbbfec10a281c6f2b12f9e39948c27b0d0f37b190a36ce2542a",
    "mime": "text/html",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/soundtrack-source/unnumbered-2026-12-18/Soundtrack_Source_2.html",
-   "description": "Soundtrack Source build (Drive copy '(2)', no version number).",
+   "description": "Previous Soundtrack Source build (Drive copy '(2)', no version number, 81 lines).",
    "open_url": "https://af-hub-4at.pages.dev/files/tools/soundtrack-source/unnumbered-2026-12-18/Soundtrack_Source_2.html"
+  },
+  {
+   "path": "files/tools/soundtrack-source/v3/Soundtrack_Source_v3.html",
+   "name": "Soundtrack_Source_v3.html",
+   "section": "Tools and builds",
+   "group": "Soundtrack Source",
+   "version": "v3",
+   "date": "2026-12-19",
+   "bytes": 49170,
+   "size": "48.0 KB",
+   "sha256": "b88c4dcd5c4cf7787908fb1b57bf7e5e56464134ecd19cf98af10b922c0c3f22",
+   "mime": "text/html",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/soundtrack-source/v3/Soundtrack_Source_v3.html",
+   "description": "Latest Soundtrack Source: 95 lines matching Source export v0004. Saved trims and cuts from the 81-line version carry over, except on lines that are now split.",
+   "open_url": "https://af-hub-4at.pages.dev/files/tools/soundtrack-source/v3/Soundtrack_Source_v3.html"
   },
   {
    "path": "files/tools/storyboard-study/v0.10/Storyboard_Study_v0.10.html",
@@ -3622,8 +3681,23 @@
    "sha256": "fca599a3807cb64b2e189796d71bb1ce604b3822ef7315431a757d7dcb7c63ac",
    "mime": "text/html",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/storyboard-study/v0.11/Storyboard_Study_v0.11.html",
-   "description": "Latest Storyboard Study build.",
+   "description": "Previous Storyboard Study build (89 lines).",
    "open_url": "https://af-hub-4at.pages.dev/files/tools/storyboard-study/v0.11/Storyboard_Study_v0.11.html"
+  },
+  {
+   "path": "files/tools/storyboard-study/v0.12/Storyboard_Study_v0.12.html",
+   "name": "Storyboard_Study_v0.12.html",
+   "section": "Tools and builds",
+   "group": "Storyboard Study",
+   "version": "v0.12",
+   "date": "2026-12-19",
+   "bytes": 839995,
+   "size": "820.3 KB",
+   "sha256": "3eda6c4b9ce6ab65ec5a991bfb69e4cba97bb6781f81abcf703dc04062379403",
+   "mime": "text/html",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/tools/storyboard-study/v0.12/Storyboard_Study_v0.12.html",
+   "description": "Latest Storyboard Study: 95 lines from Soundtrack Source v0004. Shots made for the old lines 10, 11 and 50 move to a piece and are marked 'line changed'.",
+   "open_url": "https://af-hub-4at.pages.dev/files/tools/storyboard-study/v0.12/Storyboard_Study_v0.12.html"
   },
   {
    "path": "VERSION_NOTES.md",
@@ -3632,9 +3706,9 @@
    "group": "Version notes",
    "version": "rolling",
    "date": "2026-12-19",
-   "bytes": 3106,
-   "size": "3.0 KB",
-   "sha256": "5c842e04017690c26c216ed17fd1fd2ed2337fd441f5314d298beaf3109bd274",
+   "bytes": 4268,
+   "size": "4.2 KB",
+   "sha256": "338198fd25f7d81c6ea9d451760043b38528a7a8811773b2500856487e45c341",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/VERSION_NOTES.md",
    "description": "What changed in each version, and what is left out of the hub."

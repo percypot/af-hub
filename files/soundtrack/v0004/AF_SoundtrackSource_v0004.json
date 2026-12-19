@@ -1,0 +1,9801 @@
+{
+ "model": "af-shared-model",
+ "modelVersion": "0.1",
+ "sample": false,
+ "project": {
+  "id": "almost-friday-rots",
+  "title": "Almost Friday: Revenge of the Sith sketch"
+ },
+ "source": {
+  "version": 4,
+  "audioFile": "Video_Project_18m4a.wav",
+  "sampleRate": 48000,
+  "orderState": "black_solid"
+ },
+ "matching": {
+  "primary": "lineId",
+  "fallback": "fuzzyContent",
+  "fuzzyThreshold": 0.8
+ },
+ "lines": [
+  {
+   "id": "ln-0001",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Alright, we can do mine.",
+    "audio": {
+     "sampleStart": 0,
+     "sampleEnd": 53760,
+     "cuts": []
+    }
+   },
+   "hash": "cece875a57",
+   "derived": {
+    "start": 0,
+    "end": 1.12,
+    "wordTimesRef": "#/wordTimes/lines/ln-0001"
+   },
+   "order": {
+    "index": 0,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0002",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, wait, let me let me grab something for real quick. Okay, you are",
+    "audio": {
+     "sampleStart": 120000,
+     "sampleEnd": 427200,
+     "cuts": []
+    }
+   },
+   "hash": "bc41c7f415",
+   "derived": {
+    "start": 2.5,
+    "end": 8.9,
+    "wordTimesRef": "#/wordTimes/lines/ln-0002"
+   },
+   "order": {
+    "index": 1,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0003",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Obi -Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith. Okay, I'm Anakin. You're Obi. Okay,",
+    "audio": {
+     "sampleStart": 427200,
+     "sampleEnd": 900000,
+     "cuts": []
+    }
+   },
+   "hash": "875d35cb97",
+   "derived": {
+    "start": 8.9,
+    "end": 18.75,
+    "wordTimesRef": "#/wordTimes/lines/ln-0003"
+   },
+   "order": {
+    "index": 2,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0004",
+   "content": {
+    "speaker": "WILL",
+    "words": "ready? Yep.",
+    "audio": {
+     "sampleStart": 921600,
+     "sampleEnd": 1008000,
+     "cuts": []
+    }
+   },
+   "hash": "41b5a4275f",
+   "derived": {
+    "start": 19.2,
+    "end": 21,
+    "wordTimesRef": "#/wordTimes/lines/ln-0004"
+   },
+   "order": {
+    "index": 3,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0005",
+   "content": {
+    "speaker": "WILL",
+    "words": "Your new empire don't make me kill you. Anakin my allegiance is to the Republic to democracy if you're not with me then you're my enemy only a Sith deals in absolutes I will do what I must you",
+    "audio": {
+     "sampleStart": 1008000,
+     "sampleEnd": 1704000,
+     "cuts": []
+    }
+   },
+   "hash": "0a5c3b0af6",
+   "derived": {
+    "start": 21,
+    "end": 35.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0005"
+   },
+   "order": {
+    "index": 4,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0006",
+   "content": {
+    "speaker": "LIAM",
+    "words": "will try I",
+    "audio": {
+     "sampleStart": 1704000,
+     "sampleEnd": 1881600,
+     "cuts": []
+    }
+   },
+   "hash": "e9c6e70211",
+   "derived": {
+    "start": 35.5,
+    "end": 39.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0006"
+   },
+   "order": {
+    "index": 5,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0007",
+   "content": {
+    "speaker": "WILL",
+    "words": "have failed you Anakin I have failed you Anakin Chancellor Palpatine is evil from my point of view the Jedi are evil then you are lost this",
+    "audio": {
+     "sampleStart": 1881600,
+     "sampleEnd": 2467200,
+     "cuts": []
+    }
+   },
+   "hash": "e82e44ba8b",
+   "derived": {
+    "start": 39.2,
+    "end": 51.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0007"
+   },
+   "order": {
+    "index": 6,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0008",
+   "content": {
+    "speaker": "LIAM",
+    "words": "is the for you my master it's",
+    "audio": {
+     "sampleStart": 2467200,
+     "sampleEnd": 2611200,
+     "cuts": []
+    }
+   },
+   "hash": "334c2dac02",
+   "derived": {
+    "start": 51.4,
+    "end": 54.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0008"
+   },
+   "order": {
+    "index": 7,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0009",
+   "content": {
+    "speaker": "WILL",
+    "words": "over Anakin I",
+    "audio": {
+     "sampleStart": 2611200,
+     "sampleEnd": 2726400,
+     "cuts": []
+    }
+   },
+   "hash": "8f04d36bf5",
+   "derived": {
+    "start": 54.4,
+    "end": 56.8,
+    "wordTimesRef": "#/wordTimes/lines/ln-0009"
+   },
+   "order": {
+    "index": 8,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0010a",
+   "content": {
+    "speaker": "WILL",
+    "words": "have the high ground",
+    "audio": {
+     "sampleStart": 2726400,
+     "sampleEnd": 2800000,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0010",
+   "derived": {
+    "start": 56.8,
+    "end": 58.333,
+    "wordTimesRef": "#/wordTimes/lines/ln-0010a"
+   },
+   "order": {
+    "index": 9,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0010b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "you underestimate my power",
+    "audio": {
+     "sampleStart": 2800000,
+     "sampleEnd": 2911680,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0010",
+   "derived": {
+    "start": 58.333,
+    "end": 60.66,
+    "wordTimesRef": "#/wordTimes/lines/ln-0010b"
+   },
+   "order": {
+    "index": 10,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0010c",
+   "content": {
+    "speaker": "WILL",
+    "words": "don't try it",
+    "audio": {
+     "sampleStart": 2911680,
+     "sampleEnd": 3009600,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0010",
+   "derived": {
+    "start": 60.66,
+    "end": 62.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0010c"
+   },
+   "order": {
+    "index": 11,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0011a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "(scream)",
+    "audio": {
+     "sampleStart": 3009600,
+     "sampleEnd": 3213600,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0011",
+   "derived": {
+    "start": 62.7,
+    "end": 66.95,
+    "wordTimesRef": "#/wordTimes/lines/ln-0011a"
+   },
+   "order": {
+    "index": 12,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0011b",
+   "content": {
+    "speaker": "WILL",
+    "words": "you were the chosen one what you were the chosen one fuck really wait wait",
+    "audio": {
+     "sampleStart": 3213600,
+     "sampleEnd": 3595200,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0011",
+   "derived": {
+    "start": 66.95,
+    "end": 74.9,
+    "wordTimesRef": "#/wordTimes/lines/ln-0011b"
+   },
+   "order": {
+    "index": 13,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0012",
+   "content": {
+    "speaker": "LIAM",
+    "words": "yes",
+    "audio": {
+     "sampleStart": 3595200,
+     "sampleEnd": 3624000,
+     "cuts": []
+    }
+   },
+   "hash": "9f8c0790b6",
+   "derived": {
+    "start": 74.9,
+    "end": 75.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0012"
+   },
+   "order": {
+    "index": 14,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0013",
+   "content": {
+    "speaker": "WILL",
+    "words": "it was said that you would destroy the Sith not join them You were to bring balance to the force not to leave it in darkness",
+    "audio": {
+     "sampleStart": 3624000,
+     "sampleEnd": 3955200,
+     "cuts": []
+    }
+   },
+   "hash": "abd6369117",
+   "derived": {
+    "start": 75.5,
+    "end": 82.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0013"
+   },
+   "order": {
+    "index": 15,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0014",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Fuck",
+    "audio": {
+     "sampleStart": 3955200,
+     "sampleEnd": 3974400,
+     "cuts": []
+    }
+   },
+   "hash": "c7852ee9a1",
+   "derived": {
+    "start": 82.4,
+    "end": 82.8,
+    "wordTimesRef": "#/wordTimes/lines/ln-0014"
+   },
+   "order": {
+    "index": 16,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0015",
+   "content": {
+    "speaker": "WILL",
+    "words": "What?",
+    "audio": {
+     "sampleStart": 3974400,
+     "sampleEnd": 4070400,
+     "cuts": []
+    }
+   },
+   "hash": "65d772fd18",
+   "derived": {
+    "start": 82.8,
+    "end": 84.8,
+    "wordTimesRef": "#/wordTimes/lines/ln-0015"
+   },
+   "order": {
+    "index": 17,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0016",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I'm the chosen one. Yes. Oh fuck. I was Cut those kids up like an hour ago.",
+    "audio": {
+     "sampleStart": 4070400,
+     "sampleEnd": 4358400,
+     "cuts": []
+    }
+   },
+   "hash": "190f3da3d3",
+   "derived": {
+    "start": 84.8,
+    "end": 90.8,
+    "wordTimesRef": "#/wordTimes/lines/ln-0016"
+   },
+   "order": {
+    "index": 18,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0017",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Oh",
+    "audio": {
+     "sampleStart": 4358400,
+     "sampleEnd": 4428000,
+     "cuts": []
+    }
+   },
+   "hash": "9fc0429d5d",
+   "derived": {
+    "start": 90.8,
+    "end": 92.25,
+    "wordTimesRef": "#/wordTimes/lines/ln-0017"
+   },
+   "order": {
+    "index": 19,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, um Fuck wish I knew that okay. Well, okay cool. I'm down to be the chosen one. I'll go back.",
+    "audio": {
+     "sampleStart": 4444800,
+     "sampleEnd": 4754400,
+     "cuts": []
+    }
+   },
+   "hash": "e849dd7c90",
+   "derived": {
+    "start": 92.6,
+    "end": 99.05,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018a"
+   },
+   "order": {
+    "index": 20,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018b",
+   "content": {
+    "speaker": "WILL",
+    "words": "No, it's too It's far too late.",
+    "audio": {
+     "sampleStart": 4754400,
+     "sampleEnd": 4842720,
+     "cuts": []
+    }
+   },
+   "hash": "7949604ebd",
+   "derived": {
+    "start": 99.05,
+    "end": 100.89,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018b"
+   },
+   "order": {
+    "index": 21,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018c",
+   "content": {
+    "speaker": "LIAM",
+    "words": "No, it's not. I'm the chosen one. Let me come back.",
+    "audio": {
+     "sampleStart": 4842720,
+     "sampleEnd": 4914240,
+     "cuts": []
+    }
+   },
+   "hash": "f3fe4e12a5",
+   "derived": {
+    "start": 100.89,
+    "end": 102.38,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018c"
+   },
+   "order": {
+    "index": 22,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018d",
+   "content": {
+    "speaker": "WILL",
+    "words": "You can't",
+    "audio": {
+     "sampleStart": 4914240,
+     "sampleEnd": 4968000,
+     "cuts": []
+    }
+   },
+   "hash": "232beb9daf",
+   "derived": {
+    "start": 102.38,
+    "end": 103.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018d"
+   },
+   "order": {
+    "index": 23,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018e",
+   "content": {
+    "speaker": "LIAM",
+    "words": "well I can just do me a favor Uh, people are gonna - there's some stuff in my past I just did, uh, and people would come out and talk about it, it's none of it's true. I didn't cut, like, 12 kids in half.",
+    "audio": {
+     "sampleStart": 4968000,
+     "sampleEnd": 5610240,
+     "cuts": []
+    }
+   },
+   "hash": "e4e6968fc8",
+   "derived": {
+    "start": 103.5,
+    "end": 116.88,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018e"
+   },
+   "order": {
+    "index": 24,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018f",
+   "content": {
+    "speaker": "WILL",
+    "words": "You cut 12 kids in half?",
+    "audio": {
+     "sampleStart": 5610240,
+     "sampleEnd": 5688960,
+     "cuts": []
+    }
+   },
+   "hash": "705f09d698",
+   "derived": {
+    "start": 116.88,
+    "end": 118.52,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018f"
+   },
+   "order": {
+    "index": 25,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018g",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Well, yes, yes, and I sewed their bodies back together.",
+    "audio": {
+     "sampleStart": 5688960,
+     "sampleEnd": 5840160,
+     "cuts": []
+    }
+   },
+   "hash": "558a074956",
+   "derived": {
+    "start": 118.52,
+    "end": 121.67,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018g"
+   },
+   "order": {
+    "index": 26,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018h",
+   "content": {
+    "speaker": "WILL",
+    "words": "Why'd you sew them back together?",
+    "audio": {
+     "sampleStart": 5840160,
+     "sampleEnd": 5901120,
+     "cuts": []
+    }
+   },
+   "hash": "68b151648a",
+   "derived": {
+    "start": 121.67,
+    "end": 122.94,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018h"
+   },
+   "order": {
+    "index": 27,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018i",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like.",
+    "audio": {
+     "sampleStart": 5901120,
+     "sampleEnd": 6083520,
+     "cuts": []
+    }
+   },
+   "hash": "8527cc987b",
+   "derived": {
+    "start": 122.94,
+    "end": 126.74,
+    "wordTimesRef": "#/wordTimes/lines/ln-0018i"
+   },
+   "order": {
+    "index": 28,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0019",
+   "content": {
+    "speaker": "WILL",
+    "words": "I made my little puppets.",
+    "audio": {
+     "sampleStart": 6187200,
+     "sampleEnd": 6251520,
+     "cuts": []
+    }
+   },
+   "hash": "37c34ba3ac",
+   "derived": {
+    "start": 128.9,
+    "end": 130.24,
+    "wordTimesRef": "#/wordTimes/lines/ln-0019"
+   },
+   "order": {
+    "index": 29,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0020",
+   "content": {
+    "speaker": "LIAM",
+    "words": "But I didn't know I was the chosen one, I was pissed",
+    "audio": {
+     "sampleStart": 6307200,
+     "sampleEnd": 6374400,
+     "cuts": []
+    }
+   },
+   "hash": "cf5e034bff",
+   "derived": {
+    "start": 131.4,
+    "end": 132.8,
+    "wordTimesRef": "#/wordTimes/lines/ln-0020"
+   },
+   "order": {
+    "index": 30,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0021",
+   "content": {
+    "speaker": "WILL",
+    "words": "at it. You're about - you're gonna bleed out and die here. No,",
+    "audio": {
+     "sampleStart": 6374400,
+     "sampleEnd": 6489600,
+     "cuts": []
+    }
+   },
+   "hash": "e3db712f61",
+   "derived": {
+    "start": 132.8,
+    "end": 135.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0021"
+   },
+   "order": {
+    "index": 31,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0022",
+   "content": {
+    "speaker": "LIAM",
+    "words": "dude.",
+    "audio": {
+     "sampleStart": 6489600,
+     "sampleEnd": 6504000,
+     "cuts": []
+    }
+   },
+   "hash": "741b5488fc",
+   "derived": {
+    "start": 135.2,
+    "end": 135.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0022"
+   },
+   "order": {
+    "index": 32,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0023",
+   "content": {
+    "speaker": "WILL",
+    "words": "No, you think this is this is too far gone. I think I'll be alright. No, you have set the Jedi back Centuries you have given the Sith the upper hand. Yeah, I mean we're fucked",
+    "audio": {
+     "sampleStart": 6504000,
+     "sampleEnd": 6985440,
+     "cuts": []
+    }
+   },
+   "hash": "b2010b6a96",
+   "derived": {
+    "start": 135.5,
+    "end": 145.53,
+    "wordTimesRef": "#/wordTimes/lines/ln-0023"
+   },
+   "order": {
+    "index": 33,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0024",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Did you guys like vote me as the chosen one or like how does that work?",
+    "audio": {
+     "sampleStart": 7012800,
+     "sampleEnd": 7161600,
+     "cuts": []
+    }
+   },
+   "hash": "4b6fadf531",
+   "derived": {
+    "start": 146.1,
+    "end": 149.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0024"
+   },
+   "order": {
+    "index": 34,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0025",
+   "content": {
+    "speaker": "WILL",
+    "words": "It's I'm just flattered I don't know it. Yes the council. Well, there was some pushback you who pushed back. I don't care But like who pushed back on it",
+    "audio": {
+     "sampleStart": 7161600,
+     "sampleEnd": 7550400,
+     "cuts": []
+    }
+   },
+   "hash": "f74b5ee2c8",
+   "derived": {
+    "start": 149.2,
+    "end": 157.3,
+    "wordTimesRef": "#/wordTimes/lines/ln-0025"
+   },
+   "order": {
+    "index": 35,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0026",
+   "content": {
+    "speaker": "WILL",
+    "words": "mace Windu didn't",
+    "audio": {
+     "sampleStart": 7550400,
+     "sampleEnd": 7651200,
+     "cuts": []
+    }
+   },
+   "hash": "7da6098699",
+   "derived": {
+    "start": 157.3,
+    "end": 159.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0026"
+   },
+   "order": {
+    "index": 36,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0027",
+   "content": {
+    "speaker": "LIAM",
+    "words": "mace windu",
+    "audio": {
+     "sampleStart": 7651200,
+     "sampleEnd": 7689600,
+     "cuts": []
+    }
+   },
+   "hash": "ce3c62842b",
+   "derived": {
+    "start": 159.4,
+    "end": 160.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0027"
+   },
+   "order": {
+    "index": 37,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0028",
+   "content": {
+    "speaker": "WILL",
+    "words": "didn't see you as Just, what, careful.",
+    "audio": {
+     "sampleStart": 7689600,
+     "sampleEnd": 7891200,
+     "cuts": []
+    }
+   },
+   "hash": "3dd31f2ce0",
+   "derived": {
+    "start": 160.2,
+    "end": 164.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0028"
+   },
+   "order": {
+    "index": 38,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0029",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Nothing, no, I think it's cool. I think he deserves a spot in the high council.",
+    "audio": {
+     "sampleStart": 7891200,
+     "sampleEnd": 8097600,
+     "cuts": []
+    }
+   },
+   "hash": "d079316f7a",
+   "derived": {
+    "start": 164.4,
+    "end": 168.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0029"
+   },
+   "order": {
+    "index": 39,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0030",
+   "content": {
+    "speaker": "LIAM",
+    "words": "So Mace Windo, okay, the janitor of the fucking high council did like my shit. He's got purple lightsaber, who gives a shit? He's",
+    "audio": {
+     "sampleStart": 8097600,
+     "sampleEnd": 8409600,
+     "cuts": []
+    }
+   },
+   "hash": "acc8470e48",
+   "derived": {
+    "start": 168.7,
+    "end": 175.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0030"
+   },
+   "order": {
+    "index": 40,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0031",
+   "content": {
+    "speaker": "WILL",
+    "words": "extremely",
+    "audio": {
+     "sampleStart": 8409600,
+     "sampleEnd": 8433600,
+     "cuts": []
+    }
+   },
+   "hash": "2dbb02d383",
+   "derived": {
+    "start": 175.2,
+    "end": 175.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0031"
+   },
+   "order": {
+    "index": 41,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0032",
+   "content": {
+    "speaker": "LIAM",
+    "words": "talented.",
+    "audio": {
+     "sampleStart": 8433600,
+     "sampleEnd": 8467200,
+     "cuts": []
+    }
+   },
+   "hash": "6fd64a3c77",
+   "derived": {
+    "start": 175.7,
+    "end": 176.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0032"
+   },
+   "order": {
+    "index": 42,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0033",
+   "content": {
+    "speaker": "WILL",
+    "words": "He was kind of the main one.",
+    "audio": {
+     "sampleStart": 8467200,
+     "sampleEnd": 8529600,
+     "cuts": []
+    }
+   },
+   "hash": "c088722ef5",
+   "derived": {
+    "start": 176.4,
+    "end": 177.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0033"
+   },
+   "order": {
+    "index": 43,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0034",
+   "content": {
+    "speaker": "LIAM",
+    "words": "That was the main one. And we need unanimous. So everyone else?",
+    "audio": {
+     "sampleStart": 8529600,
+     "sampleEnd": 8629920,
+     "cuts": []
+    }
+   },
+   "hash": "ee7fb1a934",
+   "derived": {
+    "start": 177.7,
+    "end": 179.79,
+    "wordTimesRef": "#/wordTimes/lines/ln-0034"
+   },
+   "order": {
+    "index": 44,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0035",
+   "content": {
+    "speaker": "WILL",
+    "words": "It wasn't really, you can kind of feel the force, you can kind of feel the",
+    "audio": {
+     "sampleStart": 8635200,
+     "sampleEnd": 8788800,
+     "cuts": []
+    }
+   },
+   "hash": "aed51edce6",
+   "derived": {
+    "start": 179.9,
+    "end": 183.1,
+    "wordTimesRef": "#/wordTimes/lines/ln-0035"
+   },
+   "order": {
+    "index": 45,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0036",
+   "content": {
+    "speaker": "LIAM",
+    "words": "- What did Yoda say?",
+    "audio": {
+     "sampleStart": 8788800,
+     "sampleEnd": 8825280,
+     "cuts": []
+    }
+   },
+   "hash": "e99c8a0b09",
+   "derived": {
+    "start": 183.1,
+    "end": 183.86,
+    "wordTimesRef": "#/wordTimes/lines/ln-0036"
+   },
+   "order": {
+    "index": 46,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0037",
+   "content": {
+    "speaker": "WILL",
+    "words": "What? What did Yoda say? Like, I don't know, I don't give a fuck, I'm just curious. Yoda sees potential in everyone and he saw high potential with you. What did he say, like exactly? I came to him and I said I think that I think that you were very powerful",
+    "audio": {
+     "sampleStart": 8832000,
+     "sampleEnd": 9345600,
+     "cuts": []
+    }
+   },
+   "hash": "5b8be741be",
+   "derived": {
+    "start": 184,
+    "end": 194.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0037"
+   },
+   "order": {
+    "index": 47,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0038",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I set the",
+    "audio": {
+     "sampleStart": 9345600,
+     "sampleEnd": 9369600,
+     "cuts": []
+    }
+   },
+   "hash": "12205e1fbe",
+   "derived": {
+    "start": 194.7,
+    "end": 195.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0038"
+   },
+   "order": {
+    "index": 48,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0039",
+   "content": {
+    "speaker": "WILL",
+    "words": "scene what like how did you guys start talking about read the council? This is after mace had",
+    "audio": {
+     "sampleStart": 9369600,
+     "sampleEnd": 9537600,
+     "cuts": []
+    }
+   },
+   "hash": "b927742d08",
+   "derived": {
+    "start": 195.2,
+    "end": 198.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0039"
+   },
+   "order": {
+    "index": 49,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0040",
+   "content": {
+    "speaker": "LIAM",
+    "words": "pushed back.",
+    "audio": {
+     "sampleStart": 9537600,
+     "sampleEnd": 9576000,
+     "cuts": []
+    }
+   },
+   "hash": "df7f98f7a3",
+   "derived": {
+    "start": 198.7,
+    "end": 199.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0040"
+   },
+   "order": {
+    "index": 50,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0041",
+   "content": {
+    "speaker": "WILL",
+    "words": "So where are you sitting in my chair my seat? You've seen it Yeah, Yoda sitting in his seat. You've seen it. No, actually he hologrammed in for this. Oh shit Really cuz it was about you he was",
+    "audio": {
+     "sampleStart": 9576000,
+     "sampleEnd": 10027200,
+     "cuts": []
+    }
+   },
+   "hash": "446b018898",
+   "derived": {
+    "start": 199.5,
+    "end": 208.9,
+    "wordTimesRef": "#/wordTimes/lines/ln-0041"
+   },
+   "order": {
+    "index": 51,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0042",
+   "content": {
+    "speaker": "LIAM",
+    "words": "busy, but",
+    "audio": {
+     "sampleStart": 10027200,
+     "sampleEnd": 10051200,
+     "cuts": []
+    }
+   },
+   "hash": "a6f71257b1",
+   "derived": {
+    "start": 208.9,
+    "end": 209.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0042"
+   },
+   "order": {
+    "index": 52,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0043",
+   "content": {
+    "speaker": "WILL",
+    "words": "he knew that you yeah, we're the topic of discussion This",
+    "audio": {
+     "sampleStart": 10051200,
+     "sampleEnd": 10233600,
+     "cuts": []
+    }
+   },
+   "hash": "baad103d44",
+   "derived": {
+    "start": 209.4,
+    "end": 213.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0043"
+   },
+   "order": {
+    "index": 53,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0044",
+   "content": {
+    "speaker": "LIAM",
+    "words": "is so crazy and",
+    "audio": {
+     "sampleStart": 10233600,
+     "sampleEnd": 10267200,
+     "cuts": []
+    }
+   },
+   "hash": "aecbe012c9",
+   "derived": {
+    "start": 213.2,
+    "end": 213.9,
+    "wordTimesRef": "#/wordTimes/lines/ln-0044"
+   },
+   "order": {
+    "index": 54,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0045",
+   "content": {
+    "speaker": "WILL",
+    "words": "I told him I told him I wanted to elevate you to the next level",
+    "audio": {
+     "sampleStart": 10267200,
+     "sampleEnd": 10488000,
+     "cuts": []
+    }
+   },
+   "hash": "001154c0a3",
+   "derived": {
+    "start": 213.9,
+    "end": 218.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0045"
+   },
+   "order": {
+    "index": 55,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0046",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Mace pushback, bro. Wait real quick. Just want you to know that needs a lot to me. Of",
+    "audio": {
+     "sampleStart": 10488000,
+     "sampleEnd": 10699200,
+     "cuts": []
+    }
+   },
+   "hash": "44ccb718ad",
+   "derived": {
+    "start": 218.5,
+    "end": 222.9,
+    "wordTimesRef": "#/wordTimes/lines/ln-0046"
+   },
+   "order": {
+    "index": 56,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0047",
+   "content": {
+    "speaker": "WILL",
+    "words": "course I mean you deserve it Yoda. I told him everything I told him about your training the force would you say though? What so",
+    "audio": {
+     "sampleStart": 10699200,
+     "sampleEnd": 11049600,
+     "cuts": []
+    }
+   },
+   "hash": "4a337eaf99",
+   "derived": {
+    "start": 222.9,
+    "end": 230.2,
+    "wordTimesRef": "#/wordTimes/lines/ln-0047"
+   },
+   "order": {
+    "index": 57,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0048",
+   "content": {
+    "speaker": "LIAM",
+    "words": "like I'm good and shit. Yeah",
+    "audio": {
+     "sampleStart": 11049600,
+     "sampleEnd": 11112000,
+     "cuts": []
+    }
+   },
+   "hash": "6a62e8d138",
+   "derived": {
+    "start": 230.2,
+    "end": 231.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0048"
+   },
+   "order": {
+    "index": 58,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0049",
+   "content": {
+    "speaker": "WILL",
+    "words": "I said that you clearly have a lot of drive to like you have passion I can see the force you're kind of an antenna for the force and I think you feel that too. You know that",
+    "audio": {
+     "sampleStart": 11112000,
+     "sampleEnd": 11635200,
+     "cuts": []
+    }
+   },
+   "hash": "1da94937cd",
+   "derived": {
+    "start": 231.5,
+    "end": 242.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0049"
+   },
+   "order": {
+    "index": 59,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0050aaa",
+   "content": {
+    "speaker": "WILL",
+    "words": "You shouldn't",
+    "audio": {
+     "sampleStart": 11635200,
+     "sampleEnd": 11679696,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0050",
+   "derived": {
+    "start": 242.4,
+    "end": 243.327,
+    "wordTimesRef": "#/wordTimes/lines/ln-0050aaa"
+   },
+   "order": {
+    "index": 60,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0050aab",
+   "content": {
+    "speaker": "WILL",
+    "words": "have",
+    "audio": {
+     "sampleStart": 11679696,
+     "sampleEnd": 11691120,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0050",
+   "derived": {
+    "start": 243.327,
+    "end": 243.565,
+    "wordTimesRef": "#/wordTimes/lines/ln-0050aab"
+   },
+   "order": {
+    "index": 61,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0050ab",
+   "content": {
+    "speaker": "WILL",
+    "words": "to take that from",
+    "audio": {
+     "sampleStart": 11691120,
+     "sampleEnd": 11752560,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0050",
+   "derived": {
+    "start": 243.565,
+    "end": 244.845,
+    "wordTimesRef": "#/wordTimes/lines/ln-0050ab"
+   },
+   "order": {
+    "index": 62,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0050b",
+   "content": {
+    "speaker": "WILL",
+    "words": "me and Yoda said he agreed and he",
+    "audio": {
+     "sampleStart": 11752560,
+     "sampleEnd": 11889600,
+     "cuts": []
+    }
+   },
+   "hash": null,
+   "splitFrom": "ln-0050",
+   "derived": {
+    "start": 244.845,
+    "end": 247.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0050b"
+   },
+   "order": {
+    "index": 63,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0051",
+   "content": {
+    "speaker": "LIAM",
+    "words": "wanted to yes",
+    "audio": {
+     "sampleStart": 11841600,
+     "sampleEnd": 11889600,
+     "cuts": []
+    }
+   },
+   "hash": "0e73f15588",
+   "derived": {
+    "start": 246.7,
+    "end": 247.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0051"
+   },
+   "order": {
+    "index": 64,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0052",
+   "content": {
+    "speaker": "WILL",
+    "words": "But he said he wanted to see it out. Okay, but again now you are legless and armless and with a guard like the big head Say the big wrinkly forehead say",
+    "audio": {
+     "sampleStart": 11889600,
+     "sampleEnd": 12265440,
+     "cuts": []
+    }
+   },
+   "hash": "30b4be9f53",
+   "derived": {
+    "start": 247.7,
+    "end": 255.53,
+    "wordTimesRef": "#/wordTimes/lines/ln-0052"
+   },
+   "order": {
+    "index": 65,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0053",
+   "content": {
+    "speaker": "WILL",
+    "words": "He",
+    "audio": {
+     "sampleStart": 12331200,
+     "sampleEnd": 12366720,
+     "cuts": []
+    }
+   },
+   "hash": "ed7964ece6",
+   "derived": {
+    "start": 256.9,
+    "end": 257.64,
+    "wordTimesRef": "#/wordTimes/lines/ln-0053"
+   },
+   "order": {
+    "index": 66,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0054",
+   "content": {
+    "speaker": "WILL",
+    "words": "O's out all that stuff from remember when he was going to",
+    "audio": {
+     "sampleStart": 12412800,
+     "sampleEnd": 12748800,
+     "cuts": []
+    }
+   },
+   "hash": "592c77f38f",
+   "derived": {
+    "start": 258.6,
+    "end": 265.6,
+    "wordTimesRef": "#/wordTimes/lines/ln-0054"
+   },
+   "order": {
+    "index": 67,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0055",
+   "content": {
+    "speaker": "WILL",
+    "words": "Tattooine oh and the desert Came out to be true Like like all of it like everything you heard oh Yeah, like literally everything you heard was true. I could see it I can't I've known the guy for 20 years. He's doing that the whole time.",
+    "audio": {
+     "sampleStart": 12748800,
+     "sampleEnd": 13550400,
+     "cuts": []
+    }
+   },
+   "hash": "fae21c7a4f",
+   "derived": {
+    "start": 265.6,
+    "end": 282.3,
+    "wordTimesRef": "#/wordTimes/lines/ln-0055"
+   },
+   "order": {
+    "index": 68,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0056",
+   "content": {
+    "speaker": "LIAM",
+    "words": "He's like mad weird around Padme Like mad weird really yeah, I like hugging her and shit for like a little bit too long",
+    "audio": {
+     "sampleStart": 13550400,
+     "sampleEnd": 13836960,
+     "cuts": []
+    }
+   },
+   "hash": "a8732bd644",
+   "derived": {
+    "start": 282.3,
+    "end": 288.27,
+    "wordTimesRef": "#/wordTimes/lines/ln-0056"
+   },
+   "order": {
+    "index": 69,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0057",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Well damn dude. I don't even know what to say. Thank you though. Thank you for like going to bat for me. It's too late.",
+    "audio": {
+     "sampleStart": 13896000,
+     "sampleEnd": 14141280,
+     "cuts": []
+    }
+   },
+   "hash": "82cce26292",
+   "derived": {
+    "start": 289.5,
+    "end": 294.61,
+    "wordTimesRef": "#/wordTimes/lines/ln-0057"
+   },
+   "order": {
+    "index": 70,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0058",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I Don't think so. Yeah, I think I'm chosen one still. What",
+    "audio": {
+     "sampleStart": 14217600,
+     "sampleEnd": 14318400,
+     "cuts": []
+    }
+   },
+   "hash": "88db6b3f57",
+   "derived": {
+    "start": 296.2,
+    "end": 298.3,
+    "wordTimesRef": "#/wordTimes/lines/ln-0058"
+   },
+   "order": {
+    "index": 71,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0059",
+   "content": {
+    "speaker": "WILL",
+    "words": "are you gonna do?",
+    "audio": {
+     "sampleStart": 14318400,
+     "sampleEnd": 14352000,
+     "cuts": []
+    }
+   },
+   "hash": "46137c2c1c",
+   "derived": {
+    "start": 298.3,
+    "end": 299,
+    "wordTimesRef": "#/wordTimes/lines/ln-0059"
+   },
+   "order": {
+    "index": 72,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0060",
+   "content": {
+    "speaker": "LIAM",
+    "words": "You have one arm",
+    "audio": {
+     "sampleStart": 14352000,
+     "sampleEnd": 14385600,
+     "cuts": []
+    }
+   },
+   "hash": "234020d82d",
+   "derived": {
+    "start": 299,
+    "end": 299.7,
+    "wordTimesRef": "#/wordTimes/lines/ln-0060"
+   },
+   "order": {
+    "index": 73,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0061",
+   "content": {
+    "speaker": "WILL",
+    "words": "robot",
+    "audio": {
+     "sampleStart": 14385600,
+     "sampleEnd": 14419200,
+     "cuts": []
+    }
+   },
+   "hash": "9760f10a8d",
+   "derived": {
+    "start": 299.7,
+    "end": 300.4,
+    "wordTimesRef": "#/wordTimes/lines/ln-0061"
+   },
+   "order": {
+    "index": 74,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0062",
+   "content": {
+    "speaker": "LIAM",
+    "words": "arm robot arm already had a robot arm two robot arms fine with me Actually, I still have an arm with me.",
+    "audio": {
+     "sampleStart": 14419200,
+     "sampleEnd": 14696640,
+     "cuts": []
+    }
+   },
+   "hash": "b83ed2c6f1",
+   "derived": {
+    "start": 300.4,
+    "end": 306.18,
+    "wordTimesRef": "#/wordTimes/lines/ln-0062"
+   },
+   "order": {
+    "index": 75,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0063",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I I lost my legs.",
+    "audio": {
+     "sampleStart": 14745600,
+     "sampleEnd": 14795520,
+     "cuts": []
+    }
+   },
+   "hash": "58ced0ef27",
+   "derived": {
+    "start": 307.2,
+    "end": 308.24,
+    "wordTimesRef": "#/wordTimes/lines/ln-0063"
+   },
+   "order": {
+    "index": 76,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0064",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Yeah, legs are gone. This actually might be a good thing, low -key.",
+    "audio": {
+     "sampleStart": 14870400,
+     "sampleEnd": 15057120,
+     "cuts": []
+    }
+   },
+   "hash": "71846f3ac7",
+   "derived": {
+    "start": 309.8,
+    "end": 313.69,
+    "wordTimesRef": "#/wordTimes/lines/ln-0064"
+   },
+   "order": {
+    "index": 77,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0065",
+   "content": {
+    "speaker": "WILL",
+    "words": "I don't think so. This isn't like when basketball players, they tear their ACL, they say they're going to come back stronger. I don't think this is like that. I think this is like for sure it's like career ending. Sorry, I'm just like",
+    "audio": {
+     "sampleStart": 15067200,
+     "sampleEnd": 15656160,
+     "cuts": []
+    }
+   },
+   "hash": "c00f356356",
+   "derived": {
+    "start": 313.9,
+    "end": 326.17,
+    "wordTimesRef": "#/wordTimes/lines/ln-0065"
+   },
+   "order": {
+    "index": 78,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0066",
+   "content": {
+    "speaker": "LIAM",
+    "words": "fucking Yoda thinks I'm the chosen",
+    "audio": {
+     "sampleStart": 15667200,
+     "sampleEnd": 15816000,
+     "cuts": []
+    }
+   },
+   "hash": "7db709298a",
+   "derived": {
+    "start": 326.4,
+    "end": 329.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0066"
+   },
+   "order": {
+    "index": 79,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0067",
+   "content": {
+    "speaker": "WILL",
+    "words": "one. I know, it's cool. I mean, I've been in your shoes. I remember when Qui -Gon Jinn spoke up for",
+    "audio": {
+     "sampleStart": 15816000,
+     "sampleEnd": 16084800,
+     "cuts": []
+    }
+   },
+   "hash": "37ff25c439",
+   "derived": {
+    "start": 329.5,
+    "end": 335.1,
+    "wordTimesRef": "#/wordTimes/lines/ln-0067"
+   },
+   "order": {
+    "index": 80,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0068",
+   "content": {
+    "speaker": "LIAM",
+    "words": "me. That's different though, because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one",
+    "audio": {
+     "sampleStart": 16084800,
+     "sampleEnd": 16322880,
+     "cuts": []
+    }
+   },
+   "hash": "e69ac8970d",
+   "derived": {
+    "start": 335.1,
+    "end": 340.06,
+    "wordTimesRef": "#/wordTimes/lines/ln-0068"
+   },
+   "order": {
+    "index": 81,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0069",
+   "content": {
+    "speaker": "LIAM",
+    "words": "You're good you killed Darth Maul good for you Yeah,",
+    "audio": {
+     "sampleStart": 16464000,
+     "sampleEnd": 16584000,
+     "cuts": []
+    }
+   },
+   "hash": "a05860370c",
+   "derived": {
+    "start": 343,
+    "end": 345.5,
+    "wordTimesRef": "#/wordTimes/lines/ln-0069"
+   },
+   "order": {
+    "index": 82,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0070",
+   "content": {
+    "speaker": "WILL",
+    "words": "but you're kind of like you were kind of like a bust chosen one though. Not yet, though Mmm, look down look up. See where you are. Remember how we got here All right The high tides coming. Yeah, she's probably gonna burn you to death unless you happen",
+    "audio": {
+     "sampleStart": 16584000,
+     "sampleEnd": 17366400,
+     "cuts": []
+    }
+   },
+   "hash": "d61aa52408",
+   "derived": {
+    "start": 345.5,
+    "end": 361.8,
+    "wordTimesRef": "#/wordTimes/lines/ln-0070"
+   },
+   "order": {
+    "index": 83,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0071",
+   "content": {
+    "speaker": "LIAM",
+    "words": "teens",
+    "audio": {
+     "sampleStart": 17366400,
+     "sampleEnd": 17376000,
+     "cuts": []
+    }
+   },
+   "hash": "51876d73a3",
+   "derived": {
+    "start": 361.8,
+    "end": 362,
+    "wordTimesRef": "#/wordTimes/lines/ln-0071"
+   },
+   "order": {
+    "index": 84,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0072",
+   "content": {
+    "speaker": "WILL",
+    "words": "gonna come scoop. Pardon. Papal teen He's coming here.",
+    "audio": {
+     "sampleStart": 17376000,
+     "sampleEnd": 17534400,
+     "cuts": []
+    }
+   },
+   "hash": "5dbfeeca0e",
+   "derived": {
+    "start": 362,
+    "end": 365.3,
+    "wordTimesRef": "#/wordTimes/lines/ln-0072"
+   },
+   "order": {
+    "index": 85,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0073",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Mm -hmm, Cassidy's coming, Scoop, if you want to chill.",
+    "audio": {
+     "sampleStart": 17534400,
+     "sampleEnd": 17700480,
+     "cuts": []
+    }
+   },
+   "hash": "97d234208d",
+   "derived": {
+    "start": 365.3,
+    "end": 368.76,
+    "wordTimesRef": "#/wordTimes/lines/ln-0073"
+   },
+   "order": {
+    "index": 86,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0074",
+   "content": {
+    "speaker": "WILL",
+    "words": "Do you want me to help you out?",
+    "audio": {
+     "sampleStart": 17769600,
+     "sampleEnd": 17825760,
+     "cuts": []
+    }
+   },
+   "hash": "5027d51279",
+   "derived": {
+    "start": 370.2,
+    "end": 371.37,
+    "wordTimesRef": "#/wordTimes/lines/ln-0074"
+   },
+   "order": {
+    "index": 87,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0075",
+   "content": {
+    "speaker": "WILL",
+    "words": "I feel like if I come down there, you're going to swing the lightsaber at me.",
+    "audio": {
+     "sampleStart": 17870400,
+     "sampleEnd": 17985120,
+     "cuts": []
+    }
+   },
+   "hash": "76dd676786",
+   "derived": {
+    "start": 372.3,
+    "end": 374.69,
+    "wordTimesRef": "#/wordTimes/lines/ln-0075"
+   },
+   "order": {
+    "index": 88,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0076",
+   "content": {
+    "speaker": "WILL",
+    "words": "Nope.",
+    "audio": {
+     "sampleStart": 18144000,
+     "sampleEnd": 18162720,
+     "cuts": []
+    }
+   },
+   "hash": "75230ff699",
+   "derived": {
+    "start": 378,
+    "end": 378.39,
+    "wordTimesRef": "#/wordTimes/lines/ln-0076"
+   },
+   "order": {
+    "index": 89,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0077",
+   "content": {
+    "speaker": "WILL",
+    "words": "Swear to God? Swear to God.",
+    "audio": {
+     "sampleStart": 18220800,
+     "sampleEnd": 18276960,
+     "cuts": []
+    }
+   },
+   "hash": "e81ff79d27",
+   "derived": {
+    "start": 379.6,
+    "end": 380.77,
+    "wordTimesRef": "#/wordTimes/lines/ln-0077"
+   },
+   "order": {
+    "index": 90,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0078",
+   "content": {
+    "speaker": "WILL",
+    "words": "Do you have your lightsaber on you?",
+    "audio": {
+     "sampleStart": 18369600,
+     "sampleEnd": 18439200,
+     "cuts": []
+    }
+   },
+   "hash": "8d4584f2e6",
+   "derived": {
+    "start": 382.7,
+    "end": 384.15,
+    "wordTimesRef": "#/wordTimes/lines/ln-0078"
+   },
+   "order": {
+    "index": 91,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0079",
+   "content": {
+    "speaker": "WILL",
+    "words": "No.",
+    "audio": {
+     "sampleStart": 18528000,
+     "sampleEnd": 18550080,
+     "cuts": []
+    }
+   },
+   "hash": "d8c215cb82",
+   "derived": {
+    "start": 386,
+    "end": 386.46,
+    "wordTimesRef": "#/wordTimes/lines/ln-0079"
+   },
+   "order": {
+    "index": 92,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0080",
+   "content": {
+    "speaker": "WILL",
+    "words": "It's in the lava. You promise? Promise. OK, I'm going to help you out. OK. All right? OK. I'm gonna come reach for your hand, okay?",
+    "audio": {
+     "sampleStart": 18628800,
+     "sampleEnd": 18953280,
+     "cuts": []
+    }
+   },
+   "hash": "963c80b7a1",
+   "derived": {
+    "start": 388.1,
+    "end": 394.86,
+    "wordTimesRef": "#/wordTimes/lines/ln-0080"
+   },
+   "order": {
+    "index": 93,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0081",
+   "content": {
+    "speaker": "WILL",
+    "words": "Thank you so much",
+    "audio": {
+     "sampleStart": 18998400,
+     "sampleEnd": 19138560,
+     "cuts": []
+    }
+   },
+   "hash": "b027e75424",
+   "derived": {
+    "start": 395.8,
+    "end": 398.72,
+    "wordTimesRef": "#/wordTimes/lines/ln-0081"
+   },
+   "order": {
+    "index": 94,
+    "state": "black_solid"
+   }
+  }
+ ],
+ "wordTimes": {
+  "from": "Whisper small.en word times (samples at 48000 per second), with old line 18 re-cut by ear into 18a to 18i; for the new pieces of lines 10, 11 and 50, the word times are the ones in AF_LipSync_v0006 (line 50 stretched to its pieces, the first word of 10b and 11b starting at the cut)",
+  "units": "samples at source.sampleRate, counted from the start of the audio file, the same as content.audio",
+  "lines": {
+   "ln-0001": [
+    {
+     "word": "Alright,",
+     "sampleStart": 0,
+     "sampleEnd": 23040,
+     "conf": 0.71
+    },
+    {
+     "word": "we",
+     "sampleStart": 27840,
+     "sampleEnd": 27840,
+     "conf": 0.94
+    },
+    {
+     "word": "can",
+     "sampleStart": 27840,
+     "sampleEnd": 30720,
+     "conf": 0.99
+    },
+    {
+     "word": "do",
+     "sampleStart": 30720,
+     "sampleEnd": 35520,
+     "conf": 0.99
+    },
+    {
+     "word": "mine.",
+     "sampleStart": 35520,
+     "sampleEnd": 46080,
+     "conf": 0.99
+    }
+   ],
+   "ln-0002": [
+    {
+     "word": "Okay,",
+     "sampleStart": 120000,
+     "sampleEnd": 146880,
+     "conf": 0.86
+    },
+    {
+     "word": "wait,",
+     "sampleStart": 171840,
+     "sampleEnd": 185280,
+     "conf": 0.97
+    },
+    {
+     "word": "let",
+     "sampleStart": 190080,
+     "sampleEnd": 191040,
+     "conf": 0.94
+    },
+    {
+     "word": "me",
+     "sampleStart": 191040,
+     "sampleEnd": 195840,
+     "conf": 0.99
+    },
+    {
+     "word": "let",
+     "sampleStart": 195840,
+     "sampleEnd": 205440,
+     "conf": 0.24
+    },
+    {
+     "word": "me",
+     "sampleStart": 205440,
+     "sampleEnd": 210240,
+     "conf": 1
+    },
+    {
+     "word": "grab",
+     "sampleStart": 210240,
+     "sampleEnd": 219840,
+     "conf": 0.99
+    },
+    {
+     "word": "something",
+     "sampleStart": 219840,
+     "sampleEnd": 233280,
+     "conf": 1
+    },
+    {
+     "word": "for",
+     "sampleStart": 233280,
+     "sampleEnd": 243840,
+     "conf": 0.98
+    },
+    {
+     "word": "real",
+     "sampleStart": 243840,
+     "sampleEnd": 252480,
+     "conf": 0.88
+    },
+    {
+     "word": "quick.",
+     "sampleStart": 252480,
+     "sampleEnd": 267840,
+     "conf": 1
+    },
+    {
+     "word": "Okay,",
+     "sampleStart": 289920,
+     "sampleEnd": 315840,
+     "conf": 0.98
+    },
+    {
+     "word": "you",
+     "sampleStart": 337920,
+     "sampleEnd": 364800,
+     "conf": 0.97
+    },
+    {
+     "word": "are",
+     "sampleStart": 364800,
+     "sampleEnd": 378240,
+     "conf": 0.74
+    }
+   ],
+   "ln-0003": [
+    {
+     "word": "Obi",
+     "sampleStart": 427200,
+     "sampleEnd": 440640,
+     "conf": 0.8
+    },
+    {
+     "word": "-Wan",
+     "sampleStart": 440640,
+     "sampleEnd": 449280,
+     "conf": 0.88
+    },
+    {
+     "word": "Kenobi.",
+     "sampleStart": 449280,
+     "sampleEnd": 462720,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 487680,
+     "sampleEnd": 506880,
+     "conf": 1
+    },
+    {
+     "word": "am",
+     "sampleStart": 506880,
+     "sampleEnd": 513600,
+     "conf": 0.7
+    },
+    {
+     "word": "Anakin",
+     "sampleStart": 513600,
+     "sampleEnd": 522240,
+     "conf": 0.99
+    },
+    {
+     "word": "Skywalker,",
+     "sampleStart": 522240,
+     "sampleEnd": 541440,
+     "conf": 1
+    },
+    {
+     "word": "and",
+     "sampleStart": 541440,
+     "sampleEnd": 567360,
+     "conf": 0.99
+    },
+    {
+     "word": "this",
+     "sampleStart": 567360,
+     "sampleEnd": 575040,
+     "conf": 1
+    },
+    {
+     "word": "is",
+     "sampleStart": 575040,
+     "sampleEnd": 581760,
+     "conf": 1
+    },
+    {
+     "word": "our",
+     "sampleStart": 581760,
+     "sampleEnd": 600000,
+     "conf": 1
+    },
+    {
+     "word": "final",
+     "sampleStart": 600000,
+     "sampleEnd": 634560,
+     "conf": 0.97
+    },
+    {
+     "word": "battle",
+     "sampleStart": 634560,
+     "sampleEnd": 651840,
+     "conf": 1
+    },
+    {
+     "word": "at",
+     "sampleStart": 651840,
+     "sampleEnd": 665280,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 665280,
+     "sampleEnd": 672000,
+     "conf": 1
+    },
+    {
+     "word": "end",
+     "sampleStart": 672000,
+     "sampleEnd": 684480,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 684480,
+     "sampleEnd": 700800,
+     "conf": 1
+    },
+    {
+     "word": "Revenge",
+     "sampleStart": 700800,
+     "sampleEnd": 734400,
+     "conf": 0.26
+    },
+    {
+     "word": "of",
+     "sampleStart": 734400,
+     "sampleEnd": 742080,
+     "conf": 0.97
+    },
+    {
+     "word": "the",
+     "sampleStart": 742080,
+     "sampleEnd": 747840,
+     "conf": 0.98
+    },
+    {
+     "word": "Sith.",
+     "sampleStart": 747840,
+     "sampleEnd": 753600,
+     "conf": 0.88
+    },
+    {
+     "word": "Okay,",
+     "sampleStart": 764160,
+     "sampleEnd": 768960,
+     "conf": 0.67
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 782400,
+     "sampleEnd": 807360,
+     "conf": 0.98
+    },
+    {
+     "word": "Anakin.",
+     "sampleStart": 807360,
+     "sampleEnd": 831360,
+     "conf": 0.68
+    },
+    {
+     "word": "You're",
+     "sampleStart": 841920,
+     "sampleEnd": 854400,
+     "conf": 0.95
+    },
+    {
+     "word": "Obi.",
+     "sampleStart": 854400,
+     "sampleEnd": 859200,
+     "conf": 0.97
+    },
+    {
+     "word": "Okay,",
+     "sampleStart": 873600,
+     "sampleEnd": 892800,
+     "conf": 0.55
+    }
+   ],
+   "ln-0004": [
+    {
+     "word": "ready?",
+     "sampleStart": 923520,
+     "sampleEnd": 937920,
+     "conf": 0.98
+    },
+    {
+     "word": "Yep.",
+     "sampleStart": 951360,
+     "sampleEnd": 958080,
+     "conf": 0.55
+    }
+   ],
+   "ln-0005": [
+    {
+     "word": "Your",
+     "sampleStart": 1008000,
+     "sampleEnd": 1008000,
+     "conf": 0.94,
+     "clamped": true
+    },
+    {
+     "word": "new",
+     "sampleStart": 1008000,
+     "sampleEnd": 1024320,
+     "conf": 0.97
+    },
+    {
+     "word": "empire",
+     "sampleStart": 1024320,
+     "sampleEnd": 1057920,
+     "conf": 0.71
+    },
+    {
+     "word": "don't",
+     "sampleStart": 1057920,
+     "sampleEnd": 1097280,
+     "conf": 0.79
+    },
+    {
+     "word": "make",
+     "sampleStart": 1097280,
+     "sampleEnd": 1109760,
+     "conf": 1
+    },
+    {
+     "word": "me",
+     "sampleStart": 1109760,
+     "sampleEnd": 1122240,
+     "conf": 1
+    },
+    {
+     "word": "kill",
+     "sampleStart": 1122240,
+     "sampleEnd": 1134720,
+     "conf": 1
+    },
+    {
+     "word": "you.",
+     "sampleStart": 1134720,
+     "sampleEnd": 1152960,
+     "conf": 1
+    },
+    {
+     "word": "Anakin",
+     "sampleStart": 1152960,
+     "sampleEnd": 1191360,
+     "conf": 0.86
+    },
+    {
+     "word": "my",
+     "sampleStart": 1191360,
+     "sampleEnd": 1226880,
+     "conf": 0.15
+    },
+    {
+     "word": "allegiance",
+     "sampleStart": 1226880,
+     "sampleEnd": 1244160,
+     "conf": 0.99
+    },
+    {
+     "word": "is",
+     "sampleStart": 1244160,
+     "sampleEnd": 1266240,
+     "conf": 0.99
+    },
+    {
+     "word": "to",
+     "sampleStart": 1266240,
+     "sampleEnd": 1276800,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 1276800,
+     "sampleEnd": 1283520,
+     "conf": 1
+    },
+    {
+     "word": "Republic",
+     "sampleStart": 1283520,
+     "sampleEnd": 1303680,
+     "conf": 0.55
+    },
+    {
+     "word": "to",
+     "sampleStart": 1303680,
+     "sampleEnd": 1337280,
+     "conf": 0.83
+    },
+    {
+     "word": "democracy",
+     "sampleStart": 1337280,
+     "sampleEnd": 1371840,
+     "conf": 0.93
+    },
+    {
+     "word": "if",
+     "sampleStart": 1371840,
+     "sampleEnd": 1394880,
+     "conf": 0.67
+    },
+    {
+     "word": "you're",
+     "sampleStart": 1394880,
+     "sampleEnd": 1405440,
+     "conf": 0.99
+    },
+    {
+     "word": "not",
+     "sampleStart": 1405440,
+     "sampleEnd": 1414080,
+     "conf": 1
+    },
+    {
+     "word": "with",
+     "sampleStart": 1414080,
+     "sampleEnd": 1423680,
+     "conf": 1
+    },
+    {
+     "word": "me",
+     "sampleStart": 1423680,
+     "sampleEnd": 1439040,
+     "conf": 1
+    },
+    {
+     "word": "then",
+     "sampleStart": 1439040,
+     "sampleEnd": 1460160,
+     "conf": 0.4
+    },
+    {
+     "word": "you're",
+     "sampleStart": 1460160,
+     "sampleEnd": 1472640,
+     "conf": 0.98
+    },
+    {
+     "word": "my",
+     "sampleStart": 1472640,
+     "sampleEnd": 1480320,
+     "conf": 0.99
+    },
+    {
+     "word": "enemy",
+     "sampleStart": 1480320,
+     "sampleEnd": 1497600,
+     "conf": 1
+    },
+    {
+     "word": "only",
+     "sampleStart": 1497600,
+     "sampleEnd": 1522560,
+     "conf": 0.74
+    },
+    {
+     "word": "a",
+     "sampleStart": 1522560,
+     "sampleEnd": 1532160,
+     "conf": 0.84
+    },
+    {
+     "word": "Sith",
+     "sampleStart": 1532160,
+     "sampleEnd": 1546560,
+     "conf": 0.74
+    },
+    {
+     "word": "deals",
+     "sampleStart": 1546560,
+     "sampleEnd": 1560960,
+     "conf": 0.97
+    },
+    {
+     "word": "in",
+     "sampleStart": 1560960,
+     "sampleEnd": 1570560,
+     "conf": 0.88
+    },
+    {
+     "word": "absolutes",
+     "sampleStart": 1570560,
+     "sampleEnd": 1601280,
+     "conf": 0.99
+    },
+    {
+     "word": "I",
+     "sampleStart": 1601280,
+     "sampleEnd": 1630080,
+     "conf": 0.78
+    },
+    {
+     "word": "will",
+     "sampleStart": 1630080,
+     "sampleEnd": 1637760,
+     "conf": 0.95
+    },
+    {
+     "word": "do",
+     "sampleStart": 1637760,
+     "sampleEnd": 1647360,
+     "conf": 1
+    },
+    {
+     "word": "what",
+     "sampleStart": 1647360,
+     "sampleEnd": 1654080,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 1654080,
+     "sampleEnd": 1661760,
+     "conf": 0.99
+    },
+    {
+     "word": "must",
+     "sampleStart": 1661760,
+     "sampleEnd": 1681920,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 1681920,
+     "sampleEnd": 1703040,
+     "conf": 0.93
+    }
+   ],
+   "ln-0006": [
+    {
+     "word": "will",
+     "sampleStart": 1704000,
+     "sampleEnd": 1715520,
+     "conf": 1,
+     "clamped": true
+    },
+    {
+     "word": "try",
+     "sampleStart": 1715520,
+     "sampleEnd": 1741440,
+     "conf": 0.99
+    },
+    {
+     "word": "I",
+     "sampleStart": 1741440,
+     "sampleEnd": 1880640,
+     "conf": 0.91
+    }
+   ],
+   "ln-0007": [
+    {
+     "word": "have",
+     "sampleStart": 1881600,
+     "sampleEnd": 1888320,
+     "conf": 0.39,
+     "clamped": true
+    },
+    {
+     "word": "failed",
+     "sampleStart": 1888320,
+     "sampleEnd": 1898880,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 1898880,
+     "sampleEnd": 1911360,
+     "conf": 1
+    },
+    {
+     "word": "Anakin",
+     "sampleStart": 1911360,
+     "sampleEnd": 1930560,
+     "conf": 0.92
+    },
+    {
+     "word": "I",
+     "sampleStart": 1930560,
+     "sampleEnd": 1973760,
+     "conf": 0.71
+    },
+    {
+     "word": "have",
+     "sampleStart": 1973760,
+     "sampleEnd": 1981440,
+     "conf": 1
+    },
+    {
+     "word": "failed",
+     "sampleStart": 1981440,
+     "sampleEnd": 1996800,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 1996800,
+     "sampleEnd": 2017920,
+     "conf": 1
+    },
+    {
+     "word": "Anakin",
+     "sampleStart": 2017920,
+     "sampleEnd": 2085120,
+     "conf": 0.94
+    },
+    {
+     "word": "Chancellor",
+     "sampleStart": 2085120,
+     "sampleEnd": 2143680,
+     "conf": 0.93
+    },
+    {
+     "word": "Palpatine",
+     "sampleStart": 2143680,
+     "sampleEnd": 2180160,
+     "conf": 0.99
+    },
+    {
+     "word": "is",
+     "sampleStart": 2180160,
+     "sampleEnd": 2199360,
+     "conf": 0.99
+    },
+    {
+     "word": "evil",
+     "sampleStart": 2199360,
+     "sampleEnd": 2230080,
+     "conf": 0.98
+    },
+    {
+     "word": "from",
+     "sampleStart": 2230080,
+     "sampleEnd": 2248320,
+     "conf": 0.65
+    },
+    {
+     "word": "my",
+     "sampleStart": 2248320,
+     "sampleEnd": 2257920,
+     "conf": 0.93
+    },
+    {
+     "word": "point",
+     "sampleStart": 2257920,
+     "sampleEnd": 2268480,
+     "conf": 0.99
+    },
+    {
+     "word": "of",
+     "sampleStart": 2268480,
+     "sampleEnd": 2275200,
+     "conf": 0.99
+    },
+    {
+     "word": "view",
+     "sampleStart": 2275200,
+     "sampleEnd": 2283840,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 2283840,
+     "sampleEnd": 2290560,
+     "conf": 0.95
+    },
+    {
+     "word": "Jedi",
+     "sampleStart": 2290560,
+     "sampleEnd": 2303040,
+     "conf": 0.88
+    },
+    {
+     "word": "are",
+     "sampleStart": 2303040,
+     "sampleEnd": 2315520,
+     "conf": 0.98
+    },
+    {
+     "word": "evil",
+     "sampleStart": 2315520,
+     "sampleEnd": 2331840,
+     "conf": 0.99
+    },
+    {
+     "word": "then",
+     "sampleStart": 2331840,
+     "sampleEnd": 2374080,
+     "conf": 0.69
+    },
+    {
+     "word": "you",
+     "sampleStart": 2374080,
+     "sampleEnd": 2382720,
+     "conf": 0.99
+    },
+    {
+     "word": "are",
+     "sampleStart": 2382720,
+     "sampleEnd": 2389440,
+     "conf": 0.99
+    },
+    {
+     "word": "lost",
+     "sampleStart": 2389440,
+     "sampleEnd": 2415360,
+     "conf": 0.99
+    },
+    {
+     "word": "this",
+     "sampleStart": 2415360,
+     "sampleEnd": 2467200,
+     "conf": 0.71,
+     "clamped": true
+    }
+   ],
+   "ln-0008": [
+    {
+     "word": "is",
+     "sampleStart": 2468160,
+     "sampleEnd": 2475840,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 2475840,
+     "sampleEnd": 2487360,
+     "conf": 1
+    },
+    {
+     "word": "for",
+     "sampleStart": 2487360,
+     "sampleEnd": 2502720,
+     "conf": 0
+    },
+    {
+     "word": "you",
+     "sampleStart": 2502720,
+     "sampleEnd": 2513280,
+     "conf": 0.97
+    },
+    {
+     "word": "my",
+     "sampleStart": 2513280,
+     "sampleEnd": 2524800,
+     "conf": 0.88
+    },
+    {
+     "word": "master",
+     "sampleStart": 2524800,
+     "sampleEnd": 2547840,
+     "conf": 0.97
+    },
+    {
+     "word": "it's",
+     "sampleStart": 2547840,
+     "sampleEnd": 2610240,
+     "conf": 0.85
+    }
+   ],
+   "ln-0009": [
+    {
+     "word": "over",
+     "sampleStart": 2611200,
+     "sampleEnd": 2624640,
+     "conf": 0.99,
+     "clamped": true
+    },
+    {
+     "word": "Anakin",
+     "sampleStart": 2624640,
+     "sampleEnd": 2647680,
+     "conf": 0.76
+    },
+    {
+     "word": "I",
+     "sampleStart": 2647680,
+     "sampleEnd": 2726400,
+     "conf": 0.81,
+     "clamped": true
+    }
+   ],
+   "ln-0010a": [
+    {
+     "word": "have",
+     "sampleStart": 2727360,
+     "sampleEnd": 2758080,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 2758080,
+     "sampleEnd": 2764800,
+     "conf": 1
+    },
+    {
+     "word": "high",
+     "sampleStart": 2764800,
+     "sampleEnd": 2775360,
+     "conf": 0.99
+    },
+    {
+     "word": "ground",
+     "sampleStart": 2775360,
+     "sampleEnd": 2794560,
+     "conf": 0.98
+    }
+   ],
+   "ln-0010b": [
+    {
+     "word": "you",
+     "sampleStart": 2800000,
+     "sampleEnd": 2826240,
+     "conf": null
+    },
+    {
+     "word": "underestimate",
+     "sampleStart": 2826240,
+     "sampleEnd": 2854080,
+     "conf": 0.99
+    },
+    {
+     "word": "my",
+     "sampleStart": 2854080,
+     "sampleEnd": 2879040,
+     "conf": 1
+    },
+    {
+     "word": "power",
+     "sampleStart": 2879040,
+     "sampleEnd": 2911680,
+     "conf": 1
+    }
+   ],
+   "ln-0010c": [
+    {
+     "word": "don't",
+     "sampleStart": 2911680,
+     "sampleEnd": 2953920,
+     "conf": 0.98
+    },
+    {
+     "word": "try",
+     "sampleStart": 2953920,
+     "sampleEnd": 2971200,
+     "conf": 0.99
+    },
+    {
+     "word": "it",
+     "sampleStart": 2971200,
+     "sampleEnd": 3009600,
+     "conf": 1
+    }
+   ],
+   "ln-0011a": [],
+   "ln-0011b": [
+    {
+     "word": "you",
+     "sampleStart": 3213600,
+     "sampleEnd": 3219840,
+     "conf": null
+    },
+    {
+     "word": "were",
+     "sampleStart": 3219840,
+     "sampleEnd": 3231360,
+     "conf": 0.63
+    },
+    {
+     "word": "the",
+     "sampleStart": 3231360,
+     "sampleEnd": 3240000,
+     "conf": 0.98
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 3240000,
+     "sampleEnd": 3268800,
+     "conf": 0.86
+    },
+    {
+     "word": "one",
+     "sampleStart": 3268800,
+     "sampleEnd": 3296640,
+     "conf": 0.69
+    },
+    {
+     "word": "what",
+     "sampleStart": 3296640,
+     "sampleEnd": 3328320,
+     "conf": 0.89
+    },
+    {
+     "word": "you",
+     "sampleStart": 3328320,
+     "sampleEnd": 3384000,
+     "conf": 0.98
+    },
+    {
+     "word": "were",
+     "sampleStart": 3384000,
+     "sampleEnd": 3395520,
+     "conf": 0.94
+    },
+    {
+     "word": "the",
+     "sampleStart": 3395520,
+     "sampleEnd": 3405120,
+     "conf": 1
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 3405120,
+     "sampleEnd": 3432000,
+     "conf": 0.97
+    },
+    {
+     "word": "one",
+     "sampleStart": 3432000,
+     "sampleEnd": 3463680,
+     "conf": 0.99
+    },
+    {
+     "word": "fuck",
+     "sampleStart": 3463680,
+     "sampleEnd": 3504960,
+     "conf": 0.95
+    },
+    {
+     "word": "really",
+     "sampleStart": 3504960,
+     "sampleEnd": 3524160,
+     "conf": 1
+    },
+    {
+     "word": "wait",
+     "sampleStart": 3524160,
+     "sampleEnd": 3551040,
+     "conf": 0.97
+    },
+    {
+     "word": "wait",
+     "sampleStart": 3551040,
+     "sampleEnd": 3595200,
+     "conf": 0.98
+    }
+   ],
+   "ln-0012": [
+    {
+     "word": "yes",
+     "sampleStart": 3597120,
+     "sampleEnd": 3622080,
+     "conf": 0.99
+    }
+   ],
+   "ln-0013": [
+    {
+     "word": "it",
+     "sampleStart": 3624000,
+     "sampleEnd": 3632640,
+     "conf": 1,
+     "clamped": true
+    },
+    {
+     "word": "was",
+     "sampleStart": 3632640,
+     "sampleEnd": 3640320,
+     "conf": 1
+    },
+    {
+     "word": "said",
+     "sampleStart": 3640320,
+     "sampleEnd": 3652800,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 3652800,
+     "sampleEnd": 3661440,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 3661440,
+     "sampleEnd": 3672960,
+     "conf": 1
+    },
+    {
+     "word": "would",
+     "sampleStart": 3672960,
+     "sampleEnd": 3679680,
+     "conf": 0.99
+    },
+    {
+     "word": "destroy",
+     "sampleStart": 3679680,
+     "sampleEnd": 3700800,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 3700800,
+     "sampleEnd": 3712320,
+     "conf": 0.98
+    },
+    {
+     "word": "Sith",
+     "sampleStart": 3712320,
+     "sampleEnd": 3725760,
+     "conf": 0.71
+    },
+    {
+     "word": "not",
+     "sampleStart": 3725760,
+     "sampleEnd": 3754560,
+     "conf": 1
+    },
+    {
+     "word": "join",
+     "sampleStart": 3754560,
+     "sampleEnd": 3768960,
+     "conf": 0.99
+    },
+    {
+     "word": "them",
+     "sampleStart": 3768960,
+     "sampleEnd": 3780480,
+     "conf": 1
+    },
+    {
+     "word": "You",
+     "sampleStart": 3780480,
+     "sampleEnd": 3788160,
+     "conf": 0.26
+    },
+    {
+     "word": "were",
+     "sampleStart": 3788160,
+     "sampleEnd": 3793920,
+     "conf": 0.89
+    },
+    {
+     "word": "to",
+     "sampleStart": 3793920,
+     "sampleEnd": 3803520,
+     "conf": 0.99
+    },
+    {
+     "word": "bring",
+     "sampleStart": 3803520,
+     "sampleEnd": 3812160,
+     "conf": 0.99
+    },
+    {
+     "word": "balance",
+     "sampleStart": 3812160,
+     "sampleEnd": 3825600,
+     "conf": 0.85
+    },
+    {
+     "word": "to",
+     "sampleStart": 3825600,
+     "sampleEnd": 3836160,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 3836160,
+     "sampleEnd": 3841920,
+     "conf": 0.99
+    },
+    {
+     "word": "force",
+     "sampleStart": 3841920,
+     "sampleEnd": 3854400,
+     "conf": 0.64
+    },
+    {
+     "word": "not",
+     "sampleStart": 3854400,
+     "sampleEnd": 3866880,
+     "conf": 0.51
+    },
+    {
+     "word": "to",
+     "sampleStart": 3866880,
+     "sampleEnd": 3875520,
+     "conf": 0.99
+    },
+    {
+     "word": "leave",
+     "sampleStart": 3875520,
+     "sampleEnd": 3883200,
+     "conf": 1
+    },
+    {
+     "word": "it",
+     "sampleStart": 3883200,
+     "sampleEnd": 3888960,
+     "conf": 0.99
+    },
+    {
+     "word": "in",
+     "sampleStart": 3888960,
+     "sampleEnd": 3895680,
+     "conf": 0.99
+    },
+    {
+     "word": "darkness",
+     "sampleStart": 3895680,
+     "sampleEnd": 3917760,
+     "conf": 0.98
+    }
+   ],
+   "ln-0014": [
+    {
+     "word": "Fuck",
+     "sampleStart": 3955200,
+     "sampleEnd": 3972480,
+     "conf": 0.03,
+     "clamped": true
+    }
+   ],
+   "ln-0015": [
+    {
+     "word": "What?",
+     "sampleStart": 3974400,
+     "sampleEnd": 4007040,
+     "conf": 0.44,
+     "clamped": true
+    }
+   ],
+   "ln-0016": [
+    {
+     "word": "I'm",
+     "sampleStart": 4070400,
+     "sampleEnd": 4074240,
+     "conf": 0.92,
+     "clamped": true
+    },
+    {
+     "word": "the",
+     "sampleStart": 4074240,
+     "sampleEnd": 4079040,
+     "conf": 0.97
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 4079040,
+     "sampleEnd": 4088640,
+     "conf": 0.93
+    },
+    {
+     "word": "one.",
+     "sampleStart": 4088640,
+     "sampleEnd": 4106880,
+     "conf": 1
+    },
+    {
+     "word": "Yes.",
+     "sampleStart": 4110720,
+     "sampleEnd": 4125120,
+     "conf": 0.93
+    },
+    {
+     "word": "Oh",
+     "sampleStart": 4148160,
+     "sampleEnd": 4163520,
+     "conf": 0.78
+    },
+    {
+     "word": "fuck.",
+     "sampleStart": 4163520,
+     "sampleEnd": 4183680,
+     "conf": 0.82
+    },
+    {
+     "word": "I",
+     "sampleStart": 4188480,
+     "sampleEnd": 4195200,
+     "conf": 1
+    },
+    {
+     "word": "was",
+     "sampleStart": 4195200,
+     "sampleEnd": 4212480,
+     "conf": 1
+    },
+    {
+     "word": "Cut",
+     "sampleStart": 4240320,
+     "sampleEnd": 4259520,
+     "conf": 0.03
+    },
+    {
+     "word": "those",
+     "sampleStart": 4259520,
+     "sampleEnd": 4266240,
+     "conf": 0.99
+    },
+    {
+     "word": "kids",
+     "sampleStart": 4266240,
+     "sampleEnd": 4273920,
+     "conf": 1
+    },
+    {
+     "word": "up",
+     "sampleStart": 4273920,
+     "sampleEnd": 4278720,
+     "conf": 0.73
+    },
+    {
+     "word": "like",
+     "sampleStart": 4278720,
+     "sampleEnd": 4282560,
+     "conf": 0.98
+    },
+    {
+     "word": "an",
+     "sampleStart": 4282560,
+     "sampleEnd": 4287360,
+     "conf": 0.99
+    },
+    {
+     "word": "hour",
+     "sampleStart": 4287360,
+     "sampleEnd": 4295040,
+     "conf": 1
+    },
+    {
+     "word": "ago.",
+     "sampleStart": 4295040,
+     "sampleEnd": 4308480,
+     "conf": 1
+    }
+   ],
+   "ln-0017": [
+    {
+     "word": "Oh",
+     "sampleStart": 4358400,
+     "sampleEnd": 4375680,
+     "conf": 0.94,
+     "clamped": true
+    }
+   ],
+   "ln-0018a": [
+    {
+     "word": "Okay,",
+     "sampleStart": 4445760,
+     "sampleEnd": 4464960,
+     "conf": 0.82
+    },
+    {
+     "word": "um",
+     "sampleStart": 4464960,
+     "sampleEnd": 4484160,
+     "conf": 0.97
+    },
+    {
+     "word": "Fuck",
+     "sampleStart": 4528320,
+     "sampleEnd": 4547520,
+     "conf": 0.96
+    },
+    {
+     "word": "wish",
+     "sampleStart": 4547520,
+     "sampleEnd": 4566720,
+     "conf": 0.83
+    },
+    {
+     "word": "I",
+     "sampleStart": 4566720,
+     "sampleEnd": 4574400,
+     "conf": 0.97
+    },
+    {
+     "word": "knew",
+     "sampleStart": 4574400,
+     "sampleEnd": 4580160,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 4580160,
+     "sampleEnd": 4595520,
+     "conf": 1
+    },
+    {
+     "word": "okay.",
+     "sampleStart": 4595520,
+     "sampleEnd": 4632960,
+     "conf": 0.35
+    },
+    {
+     "word": "Well,",
+     "sampleStart": 4632960,
+     "sampleEnd": 4651200,
+     "conf": 1
+    },
+    {
+     "word": "okay",
+     "sampleStart": 4651200,
+     "sampleEnd": 4676160,
+     "conf": 1
+    },
+    {
+     "word": "cool.",
+     "sampleStart": 4676160,
+     "sampleEnd": 4682880,
+     "conf": 0.59
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 4682880,
+     "sampleEnd": 4694400,
+     "conf": 1
+    },
+    {
+     "word": "down",
+     "sampleStart": 4694400,
+     "sampleEnd": 4701120,
+     "conf": 0.99
+    },
+    {
+     "word": "to",
+     "sampleStart": 4701120,
+     "sampleEnd": 4705920,
+     "conf": 1
+    },
+    {
+     "word": "be",
+     "sampleStart": 4705920,
+     "sampleEnd": 4709760,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 4709760,
+     "sampleEnd": 4713600,
+     "conf": 0.68
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 4713600,
+     "sampleEnd": 4721280,
+     "conf": 0.94
+    },
+    {
+     "word": "one.",
+     "sampleStart": 4721280,
+     "sampleEnd": 4730880,
+     "conf": 0.98
+    },
+    {
+     "word": "I'll",
+     "sampleStart": 4731840,
+     "sampleEnd": 4737600,
+     "conf": 0.99
+    },
+    {
+     "word": "go",
+     "sampleStart": 4737600,
+     "sampleEnd": 4741440,
+     "conf": 1
+    },
+    {
+     "word": "back.",
+     "sampleStart": 4741440,
+     "sampleEnd": 4749120,
+     "conf": 0.99
+    }
+   ],
+   "ln-0018b": [
+    {
+     "word": "No,",
+     "sampleStart": 4759680,
+     "sampleEnd": 4763520,
+     "conf": 1
+    },
+    {
+     "word": "it's",
+     "sampleStart": 4763520,
+     "sampleEnd": 4778880,
+     "conf": 1
+    },
+    {
+     "word": "too",
+     "sampleStart": 4778880,
+     "sampleEnd": 4790400,
+     "conf": 0.89
+    },
+    {
+     "word": "It's",
+     "sampleStart": 4790400,
+     "sampleEnd": 4806720,
+     "conf": 0.76
+    },
+    {
+     "word": "far",
+     "sampleStart": 4806720,
+     "sampleEnd": 4818240,
+     "conf": 1
+    },
+    {
+     "word": "too",
+     "sampleStart": 4818240,
+     "sampleEnd": 4829760,
+     "conf": 0.97
+    },
+    {
+     "word": "late.",
+     "sampleStart": 4829760,
+     "sampleEnd": 4841280,
+     "conf": 0.96
+    }
+   ],
+   "ln-0018c": [
+    {
+     "word": "No,",
+     "sampleStart": 4844160,
+     "sampleEnd": 4850880,
+     "conf": 0.99
+    },
+    {
+     "word": "it's",
+     "sampleStart": 4850880,
+     "sampleEnd": 4855680,
+     "conf": 0.99
+    },
+    {
+     "word": "not.",
+     "sampleStart": 4855680,
+     "sampleEnd": 4862400,
+     "conf": 0.94
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 4866240,
+     "sampleEnd": 4867200,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 4867200,
+     "sampleEnd": 4870080,
+     "conf": 0.99
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 4870080,
+     "sampleEnd": 4876800,
+     "conf": 0.74
+    },
+    {
+     "word": "one.",
+     "sampleStart": 4876800,
+     "sampleEnd": 4887360,
+     "conf": 0.97
+    },
+    {
+     "word": "Let",
+     "sampleStart": 4887360,
+     "sampleEnd": 4892160,
+     "conf": 0.99
+    },
+    {
+     "word": "me",
+     "sampleStart": 4892160,
+     "sampleEnd": 4895040,
+     "conf": 1
+    },
+    {
+     "word": "come",
+     "sampleStart": 4895040,
+     "sampleEnd": 4901760,
+     "conf": 0.99
+    },
+    {
+     "word": "back.",
+     "sampleStart": 4901760,
+     "sampleEnd": 4912320,
+     "conf": 1
+    }
+   ],
+   "ln-0018d": [
+    {
+     "word": "You",
+     "sampleStart": 4916160,
+     "sampleEnd": 4935360,
+     "conf": 0.98
+    },
+    {
+     "word": "can't",
+     "sampleStart": 4935360,
+     "sampleEnd": 4968000,
+     "conf": 0.99
+    }
+   ],
+   "ln-0018e": [
+    {
+     "word": "well",
+     "sampleStart": 4968000,
+     "sampleEnd": 4981440,
+     "conf": 0.81
+    },
+    {
+     "word": "I",
+     "sampleStart": 4981440,
+     "sampleEnd": 5002560,
+     "conf": 0.57
+    },
+    {
+     "word": "can",
+     "sampleStart": 5002560,
+     "sampleEnd": 5019840,
+     "conf": 1
+    },
+    {
+     "word": "just",
+     "sampleStart": 5019840,
+     "sampleEnd": 5037120,
+     "conf": 0.99
+    },
+    {
+     "word": "do",
+     "sampleStart": 5037120,
+     "sampleEnd": 5054400,
+     "conf": 0.99
+    },
+    {
+     "word": "me",
+     "sampleStart": 5054400,
+     "sampleEnd": 5060160,
+     "conf": 0.85
+    },
+    {
+     "word": "a",
+     "sampleStart": 5060160,
+     "sampleEnd": 5064000,
+     "conf": 1
+    },
+    {
+     "word": "favor",
+     "sampleStart": 5064000,
+     "sampleEnd": 5087040,
+     "conf": 1
+    },
+    {
+     "word": "Uh,",
+     "sampleStart": 5087040,
+     "sampleEnd": 5112960,
+     "conf": 0.04
+    },
+    {
+     "word": "people",
+     "sampleStart": 5136000,
+     "sampleEnd": 5146560,
+     "conf": 0.81
+    },
+    {
+     "word": "are",
+     "sampleStart": 5146560,
+     "sampleEnd": 5152320,
+     "conf": 0.76
+    },
+    {
+     "word": "gonna",
+     "sampleStart": 5152320,
+     "sampleEnd": 5156160,
+     "conf": 0.82,
+     "cutOff": true
+    },
+    {
+     "word": "-",
+     "sampleStart": 5156160,
+     "sampleEnd": 5156160,
+     "conf": 0.27
+    },
+    {
+     "word": "there's",
+     "sampleStart": 5180160,
+     "sampleEnd": 5212800,
+     "conf": 0.67
+    },
+    {
+     "word": "some",
+     "sampleStart": 5212800,
+     "sampleEnd": 5217600,
+     "conf": 0.99
+    },
+    {
+     "word": "stuff",
+     "sampleStart": 5217600,
+     "sampleEnd": 5227200,
+     "conf": 0.99
+    },
+    {
+     "word": "in",
+     "sampleStart": 5227200,
+     "sampleEnd": 5233920,
+     "conf": 0.93
+    },
+    {
+     "word": "my",
+     "sampleStart": 5233920,
+     "sampleEnd": 5239680,
+     "conf": 1
+    },
+    {
+     "word": "past",
+     "sampleStart": 5239680,
+     "sampleEnd": 5253120,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 5253120,
+     "sampleEnd": 5261760,
+     "conf": 0.47
+    },
+    {
+     "word": "just",
+     "sampleStart": 5261760,
+     "sampleEnd": 5272320,
+     "conf": 0.85
+    },
+    {
+     "word": "did,",
+     "sampleStart": 5272320,
+     "sampleEnd": 5289600,
+     "conf": 1
+    },
+    {
+     "word": "uh,",
+     "sampleStart": 5295360,
+     "sampleEnd": 5331840,
+     "conf": 0.7
+    },
+    {
+     "word": "and",
+     "sampleStart": 5347200,
+     "sampleEnd": 5362560,
+     "conf": 0.87
+    },
+    {
+     "word": "people",
+     "sampleStart": 5362560,
+     "sampleEnd": 5371200,
+     "conf": 0.97
+    },
+    {
+     "word": "would",
+     "sampleStart": 5371200,
+     "sampleEnd": 5379840,
+     "conf": 0.25
+    },
+    {
+     "word": "come",
+     "sampleStart": 5379840,
+     "sampleEnd": 5396160,
+     "conf": 0.96
+    },
+    {
+     "word": "out",
+     "sampleStart": 5396160,
+     "sampleEnd": 5403840,
+     "conf": 0.99
+    },
+    {
+     "word": "and",
+     "sampleStart": 5403840,
+     "sampleEnd": 5408640,
+     "conf": 0.96
+    },
+    {
+     "word": "talk",
+     "sampleStart": 5408640,
+     "sampleEnd": 5415360,
+     "conf": 1
+    },
+    {
+     "word": "about",
+     "sampleStart": 5415360,
+     "sampleEnd": 5425920,
+     "conf": 1
+    },
+    {
+     "word": "it,",
+     "sampleStart": 5425920,
+     "sampleEnd": 5431680,
+     "conf": 0.98
+    },
+    {
+     "word": "it's",
+     "sampleStart": 5432640,
+     "sampleEnd": 5438400,
+     "conf": 0.82
+    },
+    {
+     "word": "none",
+     "sampleStart": 5438400,
+     "sampleEnd": 5444160,
+     "conf": 0.72
+    },
+    {
+     "word": "of",
+     "sampleStart": 5444160,
+     "sampleEnd": 5449920,
+     "conf": 0.99
+    },
+    {
+     "word": "it's",
+     "sampleStart": 5449920,
+     "sampleEnd": 5455680,
+     "conf": 0.63
+    },
+    {
+     "word": "true.",
+     "sampleStart": 5455680,
+     "sampleEnd": 5464320,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 5484480,
+     "sampleEnd": 5493120,
+     "conf": 0.99
+    },
+    {
+     "word": "didn't",
+     "sampleStart": 5493120,
+     "sampleEnd": 5532480,
+     "conf": 1
+    },
+    {
+     "word": "cut,",
+     "sampleStart": 5532480,
+     "sampleEnd": 5542080,
+     "conf": 0.81
+    },
+    {
+     "word": "like,",
+     "sampleStart": 5543040,
+     "sampleEnd": 5554560,
+     "conf": 1
+    },
+    {
+     "word": "12",
+     "sampleStart": 5562240,
+     "sampleEnd": 5564160,
+     "conf": 0.62
+    },
+    {
+     "word": "kids",
+     "sampleStart": 5564160,
+     "sampleEnd": 5573760,
+     "conf": 1
+    },
+    {
+     "word": "in",
+     "sampleStart": 5573760,
+     "sampleEnd": 5581440,
+     "conf": 1
+    },
+    {
+     "word": "half.",
+     "sampleStart": 5581440,
+     "sampleEnd": 5592960,
+     "conf": 0.99
+    }
+   ],
+   "ln-0018f": [
+    {
+     "word": "You",
+     "sampleStart": 5627520,
+     "sampleEnd": 5631360,
+     "conf": 0.82
+    },
+    {
+     "word": "cut",
+     "sampleStart": 5631360,
+     "sampleEnd": 5640960,
+     "conf": 0.99
+    },
+    {
+     "word": "12",
+     "sampleStart": 5640960,
+     "sampleEnd": 5652480,
+     "conf": 0.92
+    },
+    {
+     "word": "kids",
+     "sampleStart": 5652480,
+     "sampleEnd": 5664000,
+     "conf": 1
+    },
+    {
+     "word": "in",
+     "sampleStart": 5664000,
+     "sampleEnd": 5670720,
+     "conf": 1
+    },
+    {
+     "word": "half?",
+     "sampleStart": 5670720,
+     "sampleEnd": 5681280,
+     "conf": 1
+    }
+   ],
+   "ln-0018g": [
+    {
+     "word": "Well,",
+     "sampleStart": 5696640,
+     "sampleEnd": 5709120,
+     "conf": 0.99
+    },
+    {
+     "word": "yes,",
+     "sampleStart": 5719680,
+     "sampleEnd": 5729280,
+     "conf": 0.99
+    },
+    {
+     "word": "yes,",
+     "sampleStart": 5742720,
+     "sampleEnd": 5750400,
+     "conf": 0.97
+    },
+    {
+     "word": "and",
+     "sampleStart": 5754240,
+     "sampleEnd": 5760960,
+     "conf": 0.99
+    },
+    {
+     "word": "I",
+     "sampleStart": 5760960,
+     "sampleEnd": 5765760,
+     "conf": 0.99
+    },
+    {
+     "word": "sewed",
+     "sampleStart": 5765760,
+     "sampleEnd": 5773440,
+     "conf": 0.92
+    },
+    {
+     "word": "their",
+     "sampleStart": 5773440,
+     "sampleEnd": 5779200,
+     "conf": 0.99
+    },
+    {
+     "word": "bodies",
+     "sampleStart": 5779200,
+     "sampleEnd": 5791680,
+     "conf": 1
+    },
+    {
+     "word": "back",
+     "sampleStart": 5791680,
+     "sampleEnd": 5817600,
+     "conf": 0.98
+    },
+    {
+     "word": "together.",
+     "sampleStart": 5817600,
+     "sampleEnd": 5835840,
+     "conf": 1
+    }
+   ],
+   "ln-0018h": [
+    {
+     "word": "Why'd",
+     "sampleStart": 5844480,
+     "sampleEnd": 5856000,
+     "conf": 0.94
+    },
+    {
+     "word": "you",
+     "sampleStart": 5856000,
+     "sampleEnd": 5861760,
+     "conf": 1
+    },
+    {
+     "word": "sew",
+     "sampleStart": 5861760,
+     "sampleEnd": 5871360,
+     "conf": 0.98
+    },
+    {
+     "word": "them",
+     "sampleStart": 5871360,
+     "sampleEnd": 5878080,
+     "conf": 1
+    },
+    {
+     "word": "back",
+     "sampleStart": 5878080,
+     "sampleEnd": 5885760,
+     "conf": 1
+    },
+    {
+     "word": "together?",
+     "sampleStart": 5885760,
+     "sampleEnd": 5897280,
+     "conf": 1
+    }
+   ],
+   "ln-0018i": [
+    {
+     "word": "Because",
+     "sampleStart": 5904960,
+     "sampleEnd": 5909760,
+     "conf": 0.34
+    },
+    {
+     "word": "I",
+     "sampleStart": 5909760,
+     "sampleEnd": 5914560,
+     "conf": 0.99
+    },
+    {
+     "word": "want",
+     "sampleStart": 5914560,
+     "sampleEnd": 5920320,
+     "conf": 0.67
+    },
+    {
+     "word": "to",
+     "sampleStart": 5920320,
+     "sampleEnd": 5924160,
+     "conf": 0.99
+    },
+    {
+     "word": "put",
+     "sampleStart": 5924160,
+     "sampleEnd": 5928000,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 5928000,
+     "sampleEnd": 5933760,
+     "conf": 0.99
+    },
+    {
+     "word": "short",
+     "sampleStart": 5933760,
+     "sampleEnd": 5941440,
+     "conf": 0.93
+    },
+    {
+     "word": "kids",
+     "sampleStart": 5941440,
+     "sampleEnd": 5950080,
+     "conf": 0.99
+    },
+    {
+     "word": "on",
+     "sampleStart": 5950080,
+     "sampleEnd": 5956800,
+     "conf": 0.85
+    },
+    {
+     "word": "the",
+     "sampleStart": 5956800,
+     "sampleEnd": 5961600,
+     "conf": 0.98
+    },
+    {
+     "word": "tall",
+     "sampleStart": 5961600,
+     "sampleEnd": 5969280,
+     "conf": 0.99
+    },
+    {
+     "word": "kids",
+     "sampleStart": 5969280,
+     "sampleEnd": 5976960,
+     "conf": 1
+    },
+    {
+     "word": "and",
+     "sampleStart": 5976960,
+     "sampleEnd": 5984640,
+     "conf": 0.77
+    },
+    {
+     "word": "the",
+     "sampleStart": 5984640,
+     "sampleEnd": 5989440,
+     "conf": 0.76
+    },
+    {
+     "word": "fat",
+     "sampleStart": 5989440,
+     "sampleEnd": 5996160,
+     "conf": 1
+    },
+    {
+     "word": "kids",
+     "sampleStart": 5996160,
+     "sampleEnd": 6001920,
+     "conf": 1
+    },
+    {
+     "word": "on",
+     "sampleStart": 6001920,
+     "sampleEnd": 6008640,
+     "conf": 0.64
+    },
+    {
+     "word": "the",
+     "sampleStart": 6008640,
+     "sampleEnd": 6012480,
+     "conf": 0.99
+    },
+    {
+     "word": "skinny",
+     "sampleStart": 6012480,
+     "sampleEnd": 6019200,
+     "conf": 1
+    },
+    {
+     "word": "kids",
+     "sampleStart": 6019200,
+     "sampleEnd": 6031680,
+     "conf": 1
+    },
+    {
+     "word": "and",
+     "sampleStart": 6031680,
+     "sampleEnd": 6040320,
+     "conf": 0.84
+    },
+    {
+     "word": "see",
+     "sampleStart": 6040320,
+     "sampleEnd": 6044160,
+     "conf": 1
+    },
+    {
+     "word": "what",
+     "sampleStart": 6044160,
+     "sampleEnd": 6048960,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 6048960,
+     "sampleEnd": 6053760,
+     "conf": 0.99
+    },
+    {
+     "word": "looked",
+     "sampleStart": 6053760,
+     "sampleEnd": 6060480,
+     "conf": 0.93
+    },
+    {
+     "word": "like.",
+     "sampleStart": 6060480,
+     "sampleEnd": 6083520,
+     "conf": 1
+    }
+   ],
+   "ln-0019": [
+    {
+     "word": "I",
+     "sampleStart": 6187200,
+     "sampleEnd": 6193920,
+     "conf": 0.87
+    },
+    {
+     "word": "made",
+     "sampleStart": 6193920,
+     "sampleEnd": 6200640,
+     "conf": 0.75
+    },
+    {
+     "word": "my",
+     "sampleStart": 6200640,
+     "sampleEnd": 6206400,
+     "conf": 0.31
+    },
+    {
+     "word": "little",
+     "sampleStart": 6206400,
+     "sampleEnd": 6216960,
+     "conf": 0.88
+    },
+    {
+     "word": "puppets.",
+     "sampleStart": 6216960,
+     "sampleEnd": 6238080,
+     "conf": 1
+    }
+   ],
+   "ln-0020": [
+    {
+     "word": "But",
+     "sampleStart": 6308160,
+     "sampleEnd": 6323520,
+     "conf": 0.96
+    },
+    {
+     "word": "I",
+     "sampleStart": 6323520,
+     "sampleEnd": 6326400,
+     "conf": 0.96
+    },
+    {
+     "word": "didn't",
+     "sampleStart": 6326400,
+     "sampleEnd": 6330240,
+     "conf": 1
+    },
+    {
+     "word": "know",
+     "sampleStart": 6330240,
+     "sampleEnd": 6334080,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 6334080,
+     "sampleEnd": 6338880,
+     "conf": 0.96
+    },
+    {
+     "word": "was",
+     "sampleStart": 6338880,
+     "sampleEnd": 6341760,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 6341760,
+     "sampleEnd": 6346560,
+     "conf": 0.96
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 6346560,
+     "sampleEnd": 6355200,
+     "conf": 0.95
+    },
+    {
+     "word": "one,",
+     "sampleStart": 6355200,
+     "sampleEnd": 6362880,
+     "conf": 0.97
+    },
+    {
+     "word": "I",
+     "sampleStart": 6363840,
+     "sampleEnd": 6365760,
+     "conf": 0.98
+    },
+    {
+     "word": "was",
+     "sampleStart": 6365760,
+     "sampleEnd": 6369600,
+     "conf": 0.99
+    },
+    {
+     "word": "pissed",
+     "sampleStart": 6369600,
+     "sampleEnd": 6374400,
+     "conf": 0.3,
+     "clamped": true
+    }
+   ],
+   "ln-0021": [
+    {
+     "word": "at",
+     "sampleStart": 6375360,
+     "sampleEnd": 6384960,
+     "conf": 0.38
+    },
+    {
+     "word": "it.",
+     "sampleStart": 6384960,
+     "sampleEnd": 6384960,
+     "conf": 0.96
+    },
+    {
+     "word": "You're",
+     "sampleStart": 6385920,
+     "sampleEnd": 6385920,
+     "conf": 0.98
+    },
+    {
+     "word": "about",
+     "sampleStart": 6385920,
+     "sampleEnd": 6391680,
+     "conf": 0.72,
+     "cutOff": true
+    },
+    {
+     "word": "-",
+     "sampleStart": 6391680,
+     "sampleEnd": 6398400,
+     "conf": 0.79
+    },
+    {
+     "word": "you're",
+     "sampleStart": 6398400,
+     "sampleEnd": 6407040,
+     "conf": 0.91
+    },
+    {
+     "word": "gonna",
+     "sampleStart": 6407040,
+     "sampleEnd": 6412800,
+     "conf": 0.91
+    },
+    {
+     "word": "bleed",
+     "sampleStart": 6412800,
+     "sampleEnd": 6429120,
+     "conf": 0.99
+    },
+    {
+     "word": "out",
+     "sampleStart": 6429120,
+     "sampleEnd": 6440640,
+     "conf": 1
+    },
+    {
+     "word": "and",
+     "sampleStart": 6440640,
+     "sampleEnd": 6446400,
+     "conf": 0.99
+    },
+    {
+     "word": "die",
+     "sampleStart": 6446400,
+     "sampleEnd": 6456000,
+     "conf": 1
+    },
+    {
+     "word": "here.",
+     "sampleStart": 6456000,
+     "sampleEnd": 6469440,
+     "conf": 0.99
+    },
+    {
+     "word": "No,",
+     "sampleStart": 6469440,
+     "sampleEnd": 6481920,
+     "conf": 0.77
+    }
+   ],
+   "ln-0022": [
+    {
+     "word": "dude.",
+     "sampleStart": 6489600,
+     "sampleEnd": 6489600,
+     "conf": 0.94,
+     "clamped": true
+    }
+   ],
+   "ln-0023": [
+    {
+     "word": "No,",
+     "sampleStart": 6504000,
+     "sampleEnd": 6514560,
+     "conf": 0.55
+    },
+    {
+     "word": "you",
+     "sampleStart": 6520320,
+     "sampleEnd": 6525120,
+     "conf": 0.86
+    },
+    {
+     "word": "think",
+     "sampleStart": 6525120,
+     "sampleEnd": 6538560,
+     "conf": 0.4
+    },
+    {
+     "word": "this",
+     "sampleStart": 6538560,
+     "sampleEnd": 6552960,
+     "conf": 0.9
+    },
+    {
+     "word": "is",
+     "sampleStart": 6552960,
+     "sampleEnd": 6572160,
+     "conf": 0.98
+    },
+    {
+     "word": "this",
+     "sampleStart": 6572160,
+     "sampleEnd": 6588480,
+     "conf": 0.17
+    },
+    {
+     "word": "is",
+     "sampleStart": 6588480,
+     "sampleEnd": 6597120,
+     "conf": 0.99
+    },
+    {
+     "word": "too",
+     "sampleStart": 6597120,
+     "sampleEnd": 6606720,
+     "conf": 0.99
+    },
+    {
+     "word": "far",
+     "sampleStart": 6606720,
+     "sampleEnd": 6616320,
+     "conf": 0.99
+    },
+    {
+     "word": "gone.",
+     "sampleStart": 6616320,
+     "sampleEnd": 6634560,
+     "conf": 0.99
+    },
+    {
+     "word": "I",
+     "sampleStart": 6645120,
+     "sampleEnd": 6656640,
+     "conf": 0.98
+    },
+    {
+     "word": "think",
+     "sampleStart": 6656640,
+     "sampleEnd": 6661440,
+     "conf": 0.99
+    },
+    {
+     "word": "I'll",
+     "sampleStart": 6661440,
+     "sampleEnd": 6665280,
+     "conf": 0.83
+    },
+    {
+     "word": "be",
+     "sampleStart": 6665280,
+     "sampleEnd": 6670080,
+     "conf": 1
+    },
+    {
+     "word": "alright.",
+     "sampleStart": 6670080,
+     "sampleEnd": 6680640,
+     "conf": 0.48
+    },
+    {
+     "word": "No,",
+     "sampleStart": 6689280,
+     "sampleEnd": 6706560,
+     "conf": 0.99
+    },
+    {
+     "word": "you",
+     "sampleStart": 6713280,
+     "sampleEnd": 6722880,
+     "conf": 1
+    },
+    {
+     "word": "have",
+     "sampleStart": 6722880,
+     "sampleEnd": 6730560,
+     "conf": 1
+    },
+    {
+     "word": "set",
+     "sampleStart": 6730560,
+     "sampleEnd": 6744000,
+     "conf": 0.98
+    },
+    {
+     "word": "the",
+     "sampleStart": 6744000,
+     "sampleEnd": 6752640,
+     "conf": 0.99
+    },
+    {
+     "word": "Jedi",
+     "sampleStart": 6752640,
+     "sampleEnd": 6763200,
+     "conf": 0.97
+    },
+    {
+     "word": "back",
+     "sampleStart": 6763200,
+     "sampleEnd": 6787200,
+     "conf": 0.99
+    },
+    {
+     "word": "Centuries",
+     "sampleStart": 6813120,
+     "sampleEnd": 6832320,
+     "conf": 0.6
+    },
+    {
+     "word": "you",
+     "sampleStart": 6832320,
+     "sampleEnd": 6844800,
+     "conf": 0.52
+    },
+    {
+     "word": "have",
+     "sampleStart": 6844800,
+     "sampleEnd": 6851520,
+     "conf": 1
+    },
+    {
+     "word": "given",
+     "sampleStart": 6851520,
+     "sampleEnd": 6863040,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 6863040,
+     "sampleEnd": 6870720,
+     "conf": 0.98
+    },
+    {
+     "word": "Sith",
+     "sampleStart": 6870720,
+     "sampleEnd": 6877440,
+     "conf": 0.95
+    },
+    {
+     "word": "the",
+     "sampleStart": 6877440,
+     "sampleEnd": 6887040,
+     "conf": 0.99
+    },
+    {
+     "word": "upper",
+     "sampleStart": 6887040,
+     "sampleEnd": 6896640,
+     "conf": 0.96
+    },
+    {
+     "word": "hand.",
+     "sampleStart": 6896640,
+     "sampleEnd": 6906240,
+     "conf": 0.76
+    },
+    {
+     "word": "Yeah,",
+     "sampleStart": 6906240,
+     "sampleEnd": 6916800,
+     "conf": 0.85
+    },
+    {
+     "word": "I",
+     "sampleStart": 6919680,
+     "sampleEnd": 6923520,
+     "conf": 1
+    },
+    {
+     "word": "mean",
+     "sampleStart": 6923520,
+     "sampleEnd": 6931200,
+     "conf": 1
+    },
+    {
+     "word": "we're",
+     "sampleStart": 6931200,
+     "sampleEnd": 6944640,
+     "conf": 0.89
+    },
+    {
+     "word": "fucked",
+     "sampleStart": 6944640,
+     "sampleEnd": 6970560,
+     "conf": 0.95
+    }
+   ],
+   "ln-0024": [
+    {
+     "word": "Did",
+     "sampleStart": 7012800,
+     "sampleEnd": 7031040,
+     "conf": 0.85,
+     "clamped": true
+    },
+    {
+     "word": "you",
+     "sampleStart": 7031040,
+     "sampleEnd": 7035840,
+     "conf": 1
+    },
+    {
+     "word": "guys",
+     "sampleStart": 7035840,
+     "sampleEnd": 7043520,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 7043520,
+     "sampleEnd": 7050240,
+     "conf": 0.99
+    },
+    {
+     "word": "vote",
+     "sampleStart": 7050240,
+     "sampleEnd": 7062720,
+     "conf": 0.32
+    },
+    {
+     "word": "me",
+     "sampleStart": 7062720,
+     "sampleEnd": 7075200,
+     "conf": 1
+    },
+    {
+     "word": "as",
+     "sampleStart": 7075200,
+     "sampleEnd": 7086720,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 7086720,
+     "sampleEnd": 7092480,
+     "conf": 0.99
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 7092480,
+     "sampleEnd": 7103040,
+     "conf": 0.82
+    },
+    {
+     "word": "one",
+     "sampleStart": 7103040,
+     "sampleEnd": 7112640,
+     "conf": 0.89
+    },
+    {
+     "word": "or",
+     "sampleStart": 7112640,
+     "sampleEnd": 7117440,
+     "conf": 0.87
+    },
+    {
+     "word": "like",
+     "sampleStart": 7117440,
+     "sampleEnd": 7123200,
+     "conf": 0.94
+    },
+    {
+     "word": "how",
+     "sampleStart": 7123200,
+     "sampleEnd": 7130880,
+     "conf": 0.56
+    },
+    {
+     "word": "does",
+     "sampleStart": 7130880,
+     "sampleEnd": 7134720,
+     "conf": 0.78
+    },
+    {
+     "word": "that",
+     "sampleStart": 7134720,
+     "sampleEnd": 7139520,
+     "conf": 0.66
+    },
+    {
+     "word": "work?",
+     "sampleStart": 7139520,
+     "sampleEnd": 7150080,
+     "conf": 1
+    }
+   ],
+   "ln-0025": [
+    {
+     "word": "It's",
+     "sampleStart": 7161600,
+     "sampleEnd": 7170240,
+     "conf": 0.97
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 7170240,
+     "sampleEnd": 7175040,
+     "conf": 0.79
+    },
+    {
+     "word": "just",
+     "sampleStart": 7175040,
+     "sampleEnd": 7178880,
+     "conf": 0.97
+    },
+    {
+     "word": "flattered",
+     "sampleStart": 7178880,
+     "sampleEnd": 7200000,
+     "conf": 0.94
+    },
+    {
+     "word": "I",
+     "sampleStart": 7200000,
+     "sampleEnd": 7206720,
+     "conf": 0.55
+    },
+    {
+     "word": "don't",
+     "sampleStart": 7206720,
+     "sampleEnd": 7211520,
+     "conf": 1
+    },
+    {
+     "word": "know",
+     "sampleStart": 7211520,
+     "sampleEnd": 7221120,
+     "conf": 1
+    },
+    {
+     "word": "it.",
+     "sampleStart": 7221120,
+     "sampleEnd": 7228800,
+     "conf": 0.82
+    },
+    {
+     "word": "Yes",
+     "sampleStart": 7240320,
+     "sampleEnd": 7245120,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 7245120,
+     "sampleEnd": 7254720,
+     "conf": 0.55
+    },
+    {
+     "word": "council.",
+     "sampleStart": 7254720,
+     "sampleEnd": 7272960,
+     "conf": 0.84
+    },
+    {
+     "word": "Well,",
+     "sampleStart": 7273920,
+     "sampleEnd": 7290240,
+     "conf": 0.99
+    },
+    {
+     "word": "there",
+     "sampleStart": 7290240,
+     "sampleEnd": 7296000,
+     "conf": 1
+    },
+    {
+     "word": "was",
+     "sampleStart": 7296000,
+     "sampleEnd": 7301760,
+     "conf": 0.99
+    },
+    {
+     "word": "some",
+     "sampleStart": 7301760,
+     "sampleEnd": 7309440,
+     "conf": 1
+    },
+    {
+     "word": "pushback",
+     "sampleStart": 7309440,
+     "sampleEnd": 7328640,
+     "conf": 0.96
+    },
+    {
+     "word": "you",
+     "sampleStart": 7328640,
+     "sampleEnd": 7344000,
+     "conf": 0.85
+    },
+    {
+     "word": "who",
+     "sampleStart": 7344000,
+     "sampleEnd": 7358400,
+     "conf": 0.9
+    },
+    {
+     "word": "pushed",
+     "sampleStart": 7358400,
+     "sampleEnd": 7368000,
+     "conf": 0.71
+    },
+    {
+     "word": "back.",
+     "sampleStart": 7368000,
+     "sampleEnd": 7383360,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 7393920,
+     "sampleEnd": 7413120,
+     "conf": 1
+    },
+    {
+     "word": "don't",
+     "sampleStart": 7413120,
+     "sampleEnd": 7418880,
+     "conf": 1
+    },
+    {
+     "word": "care",
+     "sampleStart": 7418880,
+     "sampleEnd": 7427520,
+     "conf": 1
+    },
+    {
+     "word": "But",
+     "sampleStart": 7427520,
+     "sampleEnd": 7436160,
+     "conf": 0.13
+    },
+    {
+     "word": "like",
+     "sampleStart": 7436160,
+     "sampleEnd": 7442880,
+     "conf": 0.9
+    },
+    {
+     "word": "who",
+     "sampleStart": 7442880,
+     "sampleEnd": 7448640,
+     "conf": 0.96
+    },
+    {
+     "word": "pushed",
+     "sampleStart": 7448640,
+     "sampleEnd": 7457280,
+     "conf": 0.9
+    },
+    {
+     "word": "back",
+     "sampleStart": 7457280,
+     "sampleEnd": 7467840,
+     "conf": 1
+    },
+    {
+     "word": "on",
+     "sampleStart": 7467840,
+     "sampleEnd": 7475520,
+     "conf": 1
+    },
+    {
+     "word": "it",
+     "sampleStart": 7475520,
+     "sampleEnd": 7501440,
+     "conf": 1
+    }
+   ],
+   "ln-0026": [
+    {
+     "word": "mace",
+     "sampleStart": 7552320,
+     "sampleEnd": 7571520,
+     "conf": 0.53
+    },
+    {
+     "word": "Windu",
+     "sampleStart": 7611840,
+     "sampleEnd": 7631040,
+     "conf": 0.64
+    },
+    {
+     "word": "didn't",
+     "sampleStart": 7631040,
+     "sampleEnd": 7650240,
+     "conf": 0.98
+    }
+   ],
+   "ln-0027": [
+    {
+     "word": "mace",
+     "sampleStart": 7651200,
+     "sampleEnd": 7663680,
+     "conf": 0.77,
+     "clamped": true
+    },
+    {
+     "word": "windu",
+     "sampleStart": 7663680,
+     "sampleEnd": 7689600,
+     "conf": 0.55
+    }
+   ],
+   "ln-0028": [
+    {
+     "word": "didn't",
+     "sampleStart": 7689600,
+     "sampleEnd": 7715520,
+     "conf": 0.97
+    },
+    {
+     "word": "see",
+     "sampleStart": 7715520,
+     "sampleEnd": 7725120,
+     "conf": 0.99
+    },
+    {
+     "word": "you",
+     "sampleStart": 7725120,
+     "sampleEnd": 7735680,
+     "conf": 0.98
+    },
+    {
+     "word": "as",
+     "sampleStart": 7735680,
+     "sampleEnd": 7747200,
+     "conf": 0.72
+    },
+    {
+     "word": "Just,",
+     "sampleStart": 7747200,
+     "sampleEnd": 7751040,
+     "conf": 0.02
+    },
+    {
+     "word": "what,",
+     "sampleStart": 7763520,
+     "sampleEnd": 7834560,
+     "conf": 0.7
+    },
+    {
+     "word": "careful.",
+     "sampleStart": 7849920,
+     "sampleEnd": 7859520,
+     "conf": 0.99
+    }
+   ],
+   "ln-0029": [
+    {
+     "word": "Nothing,",
+     "sampleStart": 7891200,
+     "sampleEnd": 7904640,
+     "conf": 0.45,
+     "clamped": true
+    },
+    {
+     "word": "no,",
+     "sampleStart": 7915200,
+     "sampleEnd": 7920960,
+     "conf": 0.92
+    },
+    {
+     "word": "I",
+     "sampleStart": 7923840,
+     "sampleEnd": 7925760,
+     "conf": 0.99
+    },
+    {
+     "word": "think",
+     "sampleStart": 7925760,
+     "sampleEnd": 7931520,
+     "conf": 1
+    },
+    {
+     "word": "it's",
+     "sampleStart": 7931520,
+     "sampleEnd": 7941120,
+     "conf": 0.99
+    },
+    {
+     "word": "cool.",
+     "sampleStart": 7941120,
+     "sampleEnd": 7949760,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 7956480,
+     "sampleEnd": 7957440,
+     "conf": 1
+    },
+    {
+     "word": "think",
+     "sampleStart": 7957440,
+     "sampleEnd": 7963200,
+     "conf": 1
+    },
+    {
+     "word": "he",
+     "sampleStart": 7963200,
+     "sampleEnd": 7969920,
+     "conf": 0.99
+    },
+    {
+     "word": "deserves",
+     "sampleStart": 7969920,
+     "sampleEnd": 7984320,
+     "conf": 1
+    },
+    {
+     "word": "a",
+     "sampleStart": 7984320,
+     "sampleEnd": 7992960,
+     "conf": 0.95
+    },
+    {
+     "word": "spot",
+     "sampleStart": 7992960,
+     "sampleEnd": 8001600,
+     "conf": 1
+    },
+    {
+     "word": "in",
+     "sampleStart": 8001600,
+     "sampleEnd": 8007360,
+     "conf": 0.9
+    },
+    {
+     "word": "the",
+     "sampleStart": 8007360,
+     "sampleEnd": 8011200,
+     "conf": 0.98
+    },
+    {
+     "word": "high",
+     "sampleStart": 8011200,
+     "sampleEnd": 8016000,
+     "conf": 0.66
+    },
+    {
+     "word": "council.",
+     "sampleStart": 8016000,
+     "sampleEnd": 8030400,
+     "conf": 0.95
+    }
+   ],
+   "ln-0030": [
+    {
+     "word": "So",
+     "sampleStart": 8097600,
+     "sampleEnd": 8099520,
+     "conf": 0.99
+    },
+    {
+     "word": "Mace",
+     "sampleStart": 8099520,
+     "sampleEnd": 8113920,
+     "conf": 0.5
+    },
+    {
+     "word": "Windo,",
+     "sampleStart": 8113920,
+     "sampleEnd": 8136000,
+     "conf": 0.68
+    },
+    {
+     "word": "okay,",
+     "sampleStart": 8150400,
+     "sampleEnd": 8150400,
+     "conf": 0.9
+    },
+    {
+     "word": "the",
+     "sampleStart": 8178240,
+     "sampleEnd": 8193600,
+     "conf": 0.98
+    },
+    {
+     "word": "janitor",
+     "sampleStart": 8193600,
+     "sampleEnd": 8208960,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 8208960,
+     "sampleEnd": 8222400,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 8222400,
+     "sampleEnd": 8232000,
+     "conf": 1
+    },
+    {
+     "word": "fucking",
+     "sampleStart": 8232000,
+     "sampleEnd": 8238720,
+     "conf": 0.93
+    },
+    {
+     "word": "high",
+     "sampleStart": 8238720,
+     "sampleEnd": 8252160,
+     "conf": 0.98
+    },
+    {
+     "word": "council",
+     "sampleStart": 8252160,
+     "sampleEnd": 8268480,
+     "conf": 0.99
+    },
+    {
+     "word": "did",
+     "sampleStart": 8268480,
+     "sampleEnd": 8278080,
+     "conf": 0.47
+    },
+    {
+     "word": "like",
+     "sampleStart": 8278080,
+     "sampleEnd": 8287680,
+     "conf": 0.92
+    },
+    {
+     "word": "my",
+     "sampleStart": 8287680,
+     "sampleEnd": 8298240,
+     "conf": 0.98
+    },
+    {
+     "word": "shit.",
+     "sampleStart": 8298240,
+     "sampleEnd": 8309760,
+     "conf": 0.99
+    },
+    {
+     "word": "He's",
+     "sampleStart": 8344320,
+     "sampleEnd": 8356800,
+     "conf": 0.77
+    },
+    {
+     "word": "got",
+     "sampleStart": 8356800,
+     "sampleEnd": 8362560,
+     "conf": 1
+    },
+    {
+     "word": "purple",
+     "sampleStart": 8362560,
+     "sampleEnd": 8374080,
+     "conf": 0.94
+    },
+    {
+     "word": "lightsaber,",
+     "sampleStart": 8374080,
+     "sampleEnd": 8390400,
+     "conf": 0.5
+    },
+    {
+     "word": "who",
+     "sampleStart": 8399040,
+     "sampleEnd": 8400000,
+     "conf": 0.83
+    },
+    {
+     "word": "gives",
+     "sampleStart": 8400000,
+     "sampleEnd": 8400000,
+     "conf": 0.81
+    },
+    {
+     "word": "a",
+     "sampleStart": 8400000,
+     "sampleEnd": 8400000,
+     "conf": 0.97
+    },
+    {
+     "word": "shit?",
+     "sampleStart": 8400000,
+     "sampleEnd": 8400000,
+     "conf": 0.99
+    },
+    {
+     "word": "He's",
+     "sampleStart": 8400000,
+     "sampleEnd": 8409600,
+     "conf": 0.92,
+     "clamped": true
+    }
+   ],
+   "ln-0031": [
+    {
+     "word": "extremely",
+     "sampleStart": 8411520,
+     "sampleEnd": 8433600,
+     "conf": 1,
+     "clamped": true
+    }
+   ],
+   "ln-0032": [
+    {
+     "word": "talented.",
+     "sampleStart": 8434560,
+     "sampleEnd": 8453760,
+     "conf": 0.96
+    }
+   ],
+   "ln-0033": [
+    {
+     "word": "He",
+     "sampleStart": 8469120,
+     "sampleEnd": 8478720,
+     "conf": 0.66
+    },
+    {
+     "word": "was",
+     "sampleStart": 8478720,
+     "sampleEnd": 8486400,
+     "conf": 1
+    },
+    {
+     "word": "kind",
+     "sampleStart": 8486400,
+     "sampleEnd": 8495040,
+     "conf": 0.87
+    },
+    {
+     "word": "of",
+     "sampleStart": 8495040,
+     "sampleEnd": 8500800,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 8500800,
+     "sampleEnd": 8504640,
+     "conf": 1
+    },
+    {
+     "word": "main",
+     "sampleStart": 8504640,
+     "sampleEnd": 8513280,
+     "conf": 0.99
+    },
+    {
+     "word": "one.",
+     "sampleStart": 8513280,
+     "sampleEnd": 8524800,
+     "conf": 1
+    }
+   ],
+   "ln-0034": [
+    {
+     "word": "That",
+     "sampleStart": 8529600,
+     "sampleEnd": 8533440,
+     "conf": 0.6,
+     "clamped": true
+    },
+    {
+     "word": "was",
+     "sampleStart": 8533440,
+     "sampleEnd": 8540160,
+     "conf": 0.54
+    },
+    {
+     "word": "the",
+     "sampleStart": 8540160,
+     "sampleEnd": 8544000,
+     "conf": 0.88
+    },
+    {
+     "word": "main",
+     "sampleStart": 8544000,
+     "sampleEnd": 8550720,
+     "conf": 0.99
+    },
+    {
+     "word": "one.",
+     "sampleStart": 8550720,
+     "sampleEnd": 8552640,
+     "conf": 1
+    },
+    {
+     "word": "And",
+     "sampleStart": 8553600,
+     "sampleEnd": 8553600,
+     "conf": 0.41
+    },
+    {
+     "word": "we",
+     "sampleStart": 8553600,
+     "sampleEnd": 8553600,
+     "conf": 0.99
+    },
+    {
+     "word": "need",
+     "sampleStart": 8553600,
+     "sampleEnd": 8559360,
+     "conf": 0.99
+    },
+    {
+     "word": "unanimous.",
+     "sampleStart": 8559360,
+     "sampleEnd": 8580480,
+     "conf": 0.93
+    },
+    {
+     "word": "So",
+     "sampleStart": 8584320,
+     "sampleEnd": 8592960,
+     "conf": 0.96
+    },
+    {
+     "word": "everyone",
+     "sampleStart": 8592960,
+     "sampleEnd": 8606400,
+     "conf": 0.9
+    },
+    {
+     "word": "else?",
+     "sampleStart": 8606400,
+     "sampleEnd": 8618880,
+     "conf": 1
+    }
+   ],
+   "ln-0035": [
+    {
+     "word": "It",
+     "sampleStart": 8637120,
+     "sampleEnd": 8648640,
+     "conf": 0.92
+    },
+    {
+     "word": "wasn't",
+     "sampleStart": 8648640,
+     "sampleEnd": 8662080,
+     "conf": 0.99
+    },
+    {
+     "word": "really,",
+     "sampleStart": 8662080,
+     "sampleEnd": 8671680,
+     "conf": 0.99
+    },
+    {
+     "word": "you",
+     "sampleStart": 8680320,
+     "sampleEnd": 8688000,
+     "conf": 0.69
+    },
+    {
+     "word": "can",
+     "sampleStart": 8688000,
+     "sampleEnd": 8710080,
+     "conf": 0.98
+    },
+    {
+     "word": "kind",
+     "sampleStart": 8710080,
+     "sampleEnd": 8715840,
+     "conf": 0.87
+    },
+    {
+     "word": "of",
+     "sampleStart": 8715840,
+     "sampleEnd": 8719680,
+     "conf": 1
+    },
+    {
+     "word": "feel",
+     "sampleStart": 8719680,
+     "sampleEnd": 8725440,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 8725440,
+     "sampleEnd": 8733120,
+     "conf": 0.99
+    },
+    {
+     "word": "force,",
+     "sampleStart": 8733120,
+     "sampleEnd": 8740800,
+     "conf": 0.92
+    },
+    {
+     "word": "you",
+     "sampleStart": 8747520,
+     "sampleEnd": 8748480,
+     "conf": 0.97
+    },
+    {
+     "word": "can",
+     "sampleStart": 8748480,
+     "sampleEnd": 8754240,
+     "conf": 0.99
+    },
+    {
+     "word": "kind",
+     "sampleStart": 8754240,
+     "sampleEnd": 8760960,
+     "conf": 0.95
+    },
+    {
+     "word": "of",
+     "sampleStart": 8760960,
+     "sampleEnd": 8765760,
+     "conf": 1
+    },
+    {
+     "word": "feel",
+     "sampleStart": 8765760,
+     "sampleEnd": 8775360,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 8775360,
+     "sampleEnd": 8786880,
+     "conf": 0.82,
+     "cutOff": true
+    }
+   ],
+   "ln-0036": [
+    {
+     "word": "-",
+     "sampleStart": 8788800,
+     "sampleEnd": 8788800,
+     "conf": 0.36,
+     "clamped": true
+    },
+    {
+     "word": "What",
+     "sampleStart": 8788800,
+     "sampleEnd": 8794560,
+     "conf": 0.99
+    },
+    {
+     "word": "did",
+     "sampleStart": 8794560,
+     "sampleEnd": 8797440,
+     "conf": 0.52
+    },
+    {
+     "word": "Yoda",
+     "sampleStart": 8797440,
+     "sampleEnd": 8803200,
+     "conf": 0.98
+    },
+    {
+     "word": "say?",
+     "sampleStart": 8803200,
+     "sampleEnd": 8817600,
+     "conf": 1
+    }
+   ],
+   "ln-0037": [
+    {
+     "word": "What?",
+     "sampleStart": 8832000,
+     "sampleEnd": 8837760,
+     "conf": 0.98,
+     "clamped": true
+    },
+    {
+     "word": "What",
+     "sampleStart": 8844480,
+     "sampleEnd": 8851200,
+     "conf": 0.99
+    },
+    {
+     "word": "did",
+     "sampleStart": 8851200,
+     "sampleEnd": 8856000,
+     "conf": 0.84
+    },
+    {
+     "word": "Yoda",
+     "sampleStart": 8856000,
+     "sampleEnd": 8865600,
+     "conf": 1
+    },
+    {
+     "word": "say?",
+     "sampleStart": 8865600,
+     "sampleEnd": 8879040,
+     "conf": 1
+    },
+    {
+     "word": "Like,",
+     "sampleStart": 8888640,
+     "sampleEnd": 8891520,
+     "conf": 0.43
+    },
+    {
+     "word": "I",
+     "sampleStart": 8898240,
+     "sampleEnd": 8900160,
+     "conf": 0.87
+    },
+    {
+     "word": "don't",
+     "sampleStart": 8900160,
+     "sampleEnd": 8904000,
+     "conf": 0.9
+    },
+    {
+     "word": "know,",
+     "sampleStart": 8904000,
+     "sampleEnd": 8907840,
+     "conf": 0.85
+    },
+    {
+     "word": "I",
+     "sampleStart": 8910720,
+     "sampleEnd": 8910720,
+     "conf": 0.99
+    },
+    {
+     "word": "don't",
+     "sampleStart": 8910720,
+     "sampleEnd": 8914560,
+     "conf": 0.7
+    },
+    {
+     "word": "give",
+     "sampleStart": 8914560,
+     "sampleEnd": 8919360,
+     "conf": 0.97
+    },
+    {
+     "word": "a",
+     "sampleStart": 8919360,
+     "sampleEnd": 8925120,
+     "conf": 1
+    },
+    {
+     "word": "fuck,",
+     "sampleStart": 8925120,
+     "sampleEnd": 8931840,
+     "conf": 1
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 8935680,
+     "sampleEnd": 8940480,
+     "conf": 0.91
+    },
+    {
+     "word": "just",
+     "sampleStart": 8940480,
+     "sampleEnd": 8945280,
+     "conf": 1
+    },
+    {
+     "word": "curious.",
+     "sampleStart": 8945280,
+     "sampleEnd": 8952000,
+     "conf": 1
+    },
+    {
+     "word": "Yoda",
+     "sampleStart": 8966400,
+     "sampleEnd": 8974080,
+     "conf": 0.98
+    },
+    {
+     "word": "sees",
+     "sampleStart": 8974080,
+     "sampleEnd": 8981760,
+     "conf": 0.97
+    },
+    {
+     "word": "potential",
+     "sampleStart": 8981760,
+     "sampleEnd": 8999040,
+     "conf": 0.99
+    },
+    {
+     "word": "in",
+     "sampleStart": 8999040,
+     "sampleEnd": 9004800,
+     "conf": 0.96
+    },
+    {
+     "word": "everyone",
+     "sampleStart": 9004800,
+     "sampleEnd": 9014400,
+     "conf": 0.99
+    },
+    {
+     "word": "and",
+     "sampleStart": 9014400,
+     "sampleEnd": 9026880,
+     "conf": 0.48
+    },
+    {
+     "word": "he",
+     "sampleStart": 9026880,
+     "sampleEnd": 9033600,
+     "conf": 0.99
+    },
+    {
+     "word": "saw",
+     "sampleStart": 9033600,
+     "sampleEnd": 9041280,
+     "conf": 0.99
+    },
+    {
+     "word": "high",
+     "sampleStart": 9041280,
+     "sampleEnd": 9051840,
+     "conf": 0.8
+    },
+    {
+     "word": "potential",
+     "sampleStart": 9051840,
+     "sampleEnd": 9063360,
+     "conf": 1
+    },
+    {
+     "word": "with",
+     "sampleStart": 9063360,
+     "sampleEnd": 9075840,
+     "conf": 0.95
+    },
+    {
+     "word": "you.",
+     "sampleStart": 9075840,
+     "sampleEnd": 9083520,
+     "conf": 1
+    },
+    {
+     "word": "What",
+     "sampleStart": 9099840,
+     "sampleEnd": 9109440,
+     "conf": 1
+    },
+    {
+     "word": "did",
+     "sampleStart": 9109440,
+     "sampleEnd": 9111360,
+     "conf": 0.59
+    },
+    {
+     "word": "he",
+     "sampleStart": 9111360,
+     "sampleEnd": 9115200,
+     "conf": 0.99
+    },
+    {
+     "word": "say,",
+     "sampleStart": 9115200,
+     "sampleEnd": 9122880,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 9128640,
+     "sampleEnd": 9129600,
+     "conf": 0.85
+    },
+    {
+     "word": "exactly?",
+     "sampleStart": 9129600,
+     "sampleEnd": 9144960,
+     "conf": 0.66
+    },
+    {
+     "word": "I",
+     "sampleStart": 9168960,
+     "sampleEnd": 9188160,
+     "conf": 0.2
+    },
+    {
+     "word": "came",
+     "sampleStart": 9188160,
+     "sampleEnd": 9203520,
+     "conf": 0.62
+    },
+    {
+     "word": "to",
+     "sampleStart": 9203520,
+     "sampleEnd": 9211200,
+     "conf": 0.99
+    },
+    {
+     "word": "him",
+     "sampleStart": 9211200,
+     "sampleEnd": 9217920,
+     "conf": 0.99
+    },
+    {
+     "word": "and",
+     "sampleStart": 9217920,
+     "sampleEnd": 9222720,
+     "conf": 0.93
+    },
+    {
+     "word": "I",
+     "sampleStart": 9222720,
+     "sampleEnd": 9229440,
+     "conf": 0.98
+    },
+    {
+     "word": "said",
+     "sampleStart": 9229440,
+     "sampleEnd": 9236160,
+     "conf": 0.98
+    },
+    {
+     "word": "I",
+     "sampleStart": 9236160,
+     "sampleEnd": 9242880,
+     "conf": 0.59
+    },
+    {
+     "word": "think",
+     "sampleStart": 9242880,
+     "sampleEnd": 9254400,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 9254400,
+     "sampleEnd": 9266880,
+     "conf": 0.97
+    },
+    {
+     "word": "I",
+     "sampleStart": 9266880,
+     "sampleEnd": 9295680,
+     "conf": 0.74
+    },
+    {
+     "word": "think",
+     "sampleStart": 9295680,
+     "sampleEnd": 9307200,
+     "conf": 0.99
+    },
+    {
+     "word": "that",
+     "sampleStart": 9307200,
+     "sampleEnd": 9314880,
+     "conf": 0.98
+    },
+    {
+     "word": "you",
+     "sampleStart": 9314880,
+     "sampleEnd": 9320640,
+     "conf": 0.98
+    },
+    {
+     "word": "were",
+     "sampleStart": 9320640,
+     "sampleEnd": 9323520,
+     "conf": 0.47
+    },
+    {
+     "word": "very",
+     "sampleStart": 9323520,
+     "sampleEnd": 9332160,
+     "conf": 0.99
+    },
+    {
+     "word": "powerful",
+     "sampleStart": 9332160,
+     "sampleEnd": 9344640,
+     "conf": 0.94
+    }
+   ],
+   "ln-0038": [
+    {
+     "word": "I",
+     "sampleStart": 9345600,
+     "sampleEnd": 9359040,
+     "conf": 0.12,
+     "clamped": true
+    },
+    {
+     "word": "set",
+     "sampleStart": 9359040,
+     "sampleEnd": 9365760,
+     "conf": 0.55
+    },
+    {
+     "word": "the",
+     "sampleStart": 9365760,
+     "sampleEnd": 9369600,
+     "conf": 0.82,
+     "clamped": true
+    }
+   ],
+   "ln-0039": [
+    {
+     "word": "scene",
+     "sampleStart": 9370560,
+     "sampleEnd": 9378240,
+     "conf": 0.97
+    },
+    {
+     "word": "what",
+     "sampleStart": 9378240,
+     "sampleEnd": 9384960,
+     "conf": 0.43
+    },
+    {
+     "word": "like",
+     "sampleStart": 9384960,
+     "sampleEnd": 9399360,
+     "conf": 0.93
+    },
+    {
+     "word": "how",
+     "sampleStart": 9399360,
+     "sampleEnd": 9404160,
+     "conf": 0.89
+    },
+    {
+     "word": "did",
+     "sampleStart": 9404160,
+     "sampleEnd": 9408960,
+     "conf": 0.99
+    },
+    {
+     "word": "you",
+     "sampleStart": 9408960,
+     "sampleEnd": 9412800,
+     "conf": 1
+    },
+    {
+     "word": "guys",
+     "sampleStart": 9412800,
+     "sampleEnd": 9419520,
+     "conf": 1
+    },
+    {
+     "word": "start",
+     "sampleStart": 9419520,
+     "sampleEnd": 9429120,
+     "conf": 0.99
+    },
+    {
+     "word": "talking",
+     "sampleStart": 9429120,
+     "sampleEnd": 9442560,
+     "conf": 0.99
+    },
+    {
+     "word": "about",
+     "sampleStart": 9442560,
+     "sampleEnd": 9449280,
+     "conf": 0.81
+    },
+    {
+     "word": "read",
+     "sampleStart": 9449280,
+     "sampleEnd": 9456960,
+     "conf": 0.56
+    },
+    {
+     "word": "the",
+     "sampleStart": 9456960,
+     "sampleEnd": 9463680,
+     "conf": 0.69
+    },
+    {
+     "word": "council?",
+     "sampleStart": 9463680,
+     "sampleEnd": 9478080,
+     "conf": 0.9
+    },
+    {
+     "word": "This",
+     "sampleStart": 9494400,
+     "sampleEnd": 9495360,
+     "conf": 0.99
+    },
+    {
+     "word": "is",
+     "sampleStart": 9495360,
+     "sampleEnd": 9501120,
+     "conf": 1
+    },
+    {
+     "word": "after",
+     "sampleStart": 9501120,
+     "sampleEnd": 9514560,
+     "conf": 1
+    },
+    {
+     "word": "mace",
+     "sampleStart": 9514560,
+     "sampleEnd": 9530880,
+     "conf": 0.64
+    },
+    {
+     "word": "had",
+     "sampleStart": 9530880,
+     "sampleEnd": 9537600,
+     "conf": 0.85
+    }
+   ],
+   "ln-0040": [
+    {
+     "word": "pushed",
+     "sampleStart": 9537600,
+     "sampleEnd": 9547200,
+     "conf": 0.71
+    },
+    {
+     "word": "back.",
+     "sampleStart": 9547200,
+     "sampleEnd": 9558720,
+     "conf": 0.9
+    }
+   ],
+   "ln-0041": [
+    {
+     "word": "So",
+     "sampleStart": 9576000,
+     "sampleEnd": 9579840,
+     "conf": 1,
+     "clamped": true
+    },
+    {
+     "word": "where",
+     "sampleStart": 9579840,
+     "sampleEnd": 9598080,
+     "conf": 0.73
+    },
+    {
+     "word": "are",
+     "sampleStart": 9598080,
+     "sampleEnd": 9601920,
+     "conf": 0.78
+    },
+    {
+     "word": "you",
+     "sampleStart": 9601920,
+     "sampleEnd": 9604800,
+     "conf": 1
+    },
+    {
+     "word": "sitting",
+     "sampleStart": 9604800,
+     "sampleEnd": 9612480,
+     "conf": 0.99
+    },
+    {
+     "word": "in",
+     "sampleStart": 9612480,
+     "sampleEnd": 9646080,
+     "conf": 0.9
+    },
+    {
+     "word": "my",
+     "sampleStart": 9646080,
+     "sampleEnd": 9657600,
+     "conf": 0.96
+    },
+    {
+     "word": "chair",
+     "sampleStart": 9657600,
+     "sampleEnd": 9672960,
+     "conf": 1
+    },
+    {
+     "word": "my",
+     "sampleStart": 9672960,
+     "sampleEnd": 9685440,
+     "conf": 0.65
+    },
+    {
+     "word": "seat?",
+     "sampleStart": 9685440,
+     "sampleEnd": 9696000,
+     "conf": 0.99
+    },
+    {
+     "word": "You've",
+     "sampleStart": 9696000,
+     "sampleEnd": 9708480,
+     "conf": 1
+    },
+    {
+     "word": "seen",
+     "sampleStart": 9708480,
+     "sampleEnd": 9714240,
+     "conf": 1
+    },
+    {
+     "word": "it",
+     "sampleStart": 9714240,
+     "sampleEnd": 9728640,
+     "conf": 1
+    },
+    {
+     "word": "Yeah,",
+     "sampleStart": 9728640,
+     "sampleEnd": 9753600,
+     "conf": 0.34
+    },
+    {
+     "word": "Yoda",
+     "sampleStart": 9763200,
+     "sampleEnd": 9769920,
+     "conf": 0.95
+    },
+    {
+     "word": "sitting",
+     "sampleStart": 9769920,
+     "sampleEnd": 9784320,
+     "conf": 0.71
+    },
+    {
+     "word": "in",
+     "sampleStart": 9784320,
+     "sampleEnd": 9793920,
+     "conf": 1
+    },
+    {
+     "word": "his",
+     "sampleStart": 9793920,
+     "sampleEnd": 9803520,
+     "conf": 1
+    },
+    {
+     "word": "seat.",
+     "sampleStart": 9803520,
+     "sampleEnd": 9816960,
+     "conf": 1
+    },
+    {
+     "word": "You've",
+     "sampleStart": 9816960,
+     "sampleEnd": 9836160,
+     "conf": 1
+    },
+    {
+     "word": "seen",
+     "sampleStart": 9836160,
+     "sampleEnd": 9842880,
+     "conf": 1
+    },
+    {
+     "word": "it.",
+     "sampleStart": 9842880,
+     "sampleEnd": 9852480,
+     "conf": 1
+    },
+    {
+     "word": "No,",
+     "sampleStart": 9852480,
+     "sampleEnd": 9865920,
+     "conf": 1
+    },
+    {
+     "word": "actually",
+     "sampleStart": 9865920,
+     "sampleEnd": 9878400,
+     "conf": 1
+    },
+    {
+     "word": "he",
+     "sampleStart": 9878400,
+     "sampleEnd": 9888000,
+     "conf": 0.98
+    },
+    {
+     "word": "hologrammed",
+     "sampleStart": 9888000,
+     "sampleEnd": 9911040,
+     "conf": 0.78
+    },
+    {
+     "word": "in",
+     "sampleStart": 9911040,
+     "sampleEnd": 9915840,
+     "conf": 0.99
+    },
+    {
+     "word": "for",
+     "sampleStart": 9915840,
+     "sampleEnd": 9922560,
+     "conf": 1
+    },
+    {
+     "word": "this.",
+     "sampleStart": 9922560,
+     "sampleEnd": 9930240,
+     "conf": 1
+    },
+    {
+     "word": "Oh",
+     "sampleStart": 9937920,
+     "sampleEnd": 9940800,
+     "conf": 0.94
+    },
+    {
+     "word": "shit",
+     "sampleStart": 9940800,
+     "sampleEnd": 9951360,
+     "conf": 0.97
+    },
+    {
+     "word": "Really",
+     "sampleStart": 9951360,
+     "sampleEnd": 9962880,
+     "conf": 0.12
+    },
+    {
+     "word": "cuz",
+     "sampleStart": 9962880,
+     "sampleEnd": 9977280,
+     "conf": 0.63
+    },
+    {
+     "word": "it",
+     "sampleStart": 9977280,
+     "sampleEnd": 9988800,
+     "conf": 0.99
+    },
+    {
+     "word": "was",
+     "sampleStart": 9988800,
+     "sampleEnd": 9993600,
+     "conf": 1
+    },
+    {
+     "word": "about",
+     "sampleStart": 9993600,
+     "sampleEnd": 10003200,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 10003200,
+     "sampleEnd": 10012800,
+     "conf": 1
+    },
+    {
+     "word": "he",
+     "sampleStart": 10012800,
+     "sampleEnd": 10020480,
+     "conf": 0.58
+    },
+    {
+     "word": "was",
+     "sampleStart": 10020480,
+     "sampleEnd": 10027200,
+     "conf": 0.98
+    }
+   ],
+   "ln-0042": [
+    {
+     "word": "busy,",
+     "sampleStart": 10027200,
+     "sampleEnd": 10034880,
+     "conf": 0.88
+    },
+    {
+     "word": "but",
+     "sampleStart": 10034880,
+     "sampleEnd": 10051200,
+     "conf": 1,
+     "clamped": true
+    }
+   ],
+   "ln-0043": [
+    {
+     "word": "he",
+     "sampleStart": 10053120,
+     "sampleEnd": 10083840,
+     "conf": 0.28
+    },
+    {
+     "word": "knew",
+     "sampleStart": 10083840,
+     "sampleEnd": 10104000,
+     "conf": 0.88
+    },
+    {
+     "word": "that",
+     "sampleStart": 10104000,
+     "sampleEnd": 10124160,
+     "conf": 0.57
+    },
+    {
+     "word": "you",
+     "sampleStart": 10124160,
+     "sampleEnd": 10144320,
+     "conf": 0.93
+    },
+    {
+     "word": "yeah,",
+     "sampleStart": 10144320,
+     "sampleEnd": 10168320,
+     "conf": 0.68
+    },
+    {
+     "word": "we're",
+     "sampleStart": 10168320,
+     "sampleEnd": 10181760,
+     "conf": 0.97
+    },
+    {
+     "word": "the",
+     "sampleStart": 10181760,
+     "sampleEnd": 10185600,
+     "conf": 1
+    },
+    {
+     "word": "topic",
+     "sampleStart": 10185600,
+     "sampleEnd": 10197120,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 10197120,
+     "sampleEnd": 10204800,
+     "conf": 1
+    },
+    {
+     "word": "discussion",
+     "sampleStart": 10204800,
+     "sampleEnd": 10224960,
+     "conf": 0.99
+    },
+    {
+     "word": "This",
+     "sampleStart": 10224960,
+     "sampleEnd": 10233600,
+     "conf": 0.52
+    }
+   ],
+   "ln-0044": [
+    {
+     "word": "is",
+     "sampleStart": 10233600,
+     "sampleEnd": 10239360,
+     "conf": 0.99
+    },
+    {
+     "word": "so",
+     "sampleStart": 10239360,
+     "sampleEnd": 10248000,
+     "conf": 1
+    },
+    {
+     "word": "crazy",
+     "sampleStart": 10248000,
+     "sampleEnd": 10258560,
+     "conf": 0.99
+    },
+    {
+     "word": "and",
+     "sampleStart": 10258560,
+     "sampleEnd": 10267200,
+     "conf": 0.6,
+     "clamped": true
+    }
+   ],
+   "ln-0045": [
+    {
+     "word": "I",
+     "sampleStart": 10268160,
+     "sampleEnd": 10274880,
+     "conf": 1
+    },
+    {
+     "word": "told",
+     "sampleStart": 10274880,
+     "sampleEnd": 10285440,
+     "conf": 1
+    },
+    {
+     "word": "him",
+     "sampleStart": 10285440,
+     "sampleEnd": 10303680,
+     "conf": 0.92
+    },
+    {
+     "word": "I",
+     "sampleStart": 10303680,
+     "sampleEnd": 10325760,
+     "conf": 0.54
+    },
+    {
+     "word": "told",
+     "sampleStart": 10325760,
+     "sampleEnd": 10334400,
+     "conf": 0.81
+    },
+    {
+     "word": "him",
+     "sampleStart": 10334400,
+     "sampleEnd": 10347840,
+     "conf": 0.98
+    },
+    {
+     "word": "I",
+     "sampleStart": 10347840,
+     "sampleEnd": 10359360,
+     "conf": 0.92
+    },
+    {
+     "word": "wanted",
+     "sampleStart": 10359360,
+     "sampleEnd": 10372800,
+     "conf": 0.93
+    },
+    {
+     "word": "to",
+     "sampleStart": 10372800,
+     "sampleEnd": 10387200,
+     "conf": 1
+    },
+    {
+     "word": "elevate",
+     "sampleStart": 10387200,
+     "sampleEnd": 10402560,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 10402560,
+     "sampleEnd": 10420800,
+     "conf": 1
+    },
+    {
+     "word": "to",
+     "sampleStart": 10420800,
+     "sampleEnd": 10446720,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 10446720,
+     "sampleEnd": 10451520,
+     "conf": 1
+    },
+    {
+     "word": "next",
+     "sampleStart": 10451520,
+     "sampleEnd": 10462080,
+     "conf": 1
+    },
+    {
+     "word": "level",
+     "sampleStart": 10462080,
+     "sampleEnd": 10486080,
+     "conf": 0.99
+    }
+   ],
+   "ln-0046": [
+    {
+     "word": "Mace",
+     "sampleStart": 10488000,
+     "sampleEnd": 10510080,
+     "conf": 0,
+     "clamped": true
+    },
+    {
+     "word": "pushback,",
+     "sampleStart": 10510080,
+     "sampleEnd": 10544640,
+     "conf": 0.8
+    },
+    {
+     "word": "bro.",
+     "sampleStart": 10555200,
+     "sampleEnd": 10555200,
+     "conf": 0.91
+    },
+    {
+     "word": "Wait",
+     "sampleStart": 10556160,
+     "sampleEnd": 10571520,
+     "conf": 0.97
+    },
+    {
+     "word": "real",
+     "sampleStart": 10571520,
+     "sampleEnd": 10581120,
+     "conf": 0.9
+    },
+    {
+     "word": "quick.",
+     "sampleStart": 10581120,
+     "sampleEnd": 10600320,
+     "conf": 0.99
+    },
+    {
+     "word": "Just",
+     "sampleStart": 10601280,
+     "sampleEnd": 10613760,
+     "conf": 0.97
+    },
+    {
+     "word": "want",
+     "sampleStart": 10613760,
+     "sampleEnd": 10619520,
+     "conf": 0.73
+    },
+    {
+     "word": "you",
+     "sampleStart": 10619520,
+     "sampleEnd": 10626240,
+     "conf": 0.93
+    },
+    {
+     "word": "to",
+     "sampleStart": 10626240,
+     "sampleEnd": 10630080,
+     "conf": 0.64
+    },
+    {
+     "word": "know",
+     "sampleStart": 10630080,
+     "sampleEnd": 10633920,
+     "conf": 0.94
+    },
+    {
+     "word": "that",
+     "sampleStart": 10633920,
+     "sampleEnd": 10638720,
+     "conf": 0.96
+    },
+    {
+     "word": "needs",
+     "sampleStart": 10638720,
+     "sampleEnd": 10665600,
+     "conf": 0.22
+    },
+    {
+     "word": "a",
+     "sampleStart": 10665600,
+     "sampleEnd": 10673280,
+     "conf": 0.81
+    },
+    {
+     "word": "lot",
+     "sampleStart": 10673280,
+     "sampleEnd": 10678080,
+     "conf": 0.99
+    },
+    {
+     "word": "to",
+     "sampleStart": 10678080,
+     "sampleEnd": 10682880,
+     "conf": 0.61
+    },
+    {
+     "word": "me.",
+     "sampleStart": 10682880,
+     "sampleEnd": 10689600,
+     "conf": 0.9
+    },
+    {
+     "word": "Of",
+     "sampleStart": 10689600,
+     "sampleEnd": 10699200,
+     "conf": 0.88,
+     "clamped": true
+    }
+   ],
+   "ln-0047": [
+    {
+     "word": "course",
+     "sampleStart": 10701120,
+     "sampleEnd": 10707840,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 10707840,
+     "sampleEnd": 10717440,
+     "conf": 0.45
+    },
+    {
+     "word": "mean",
+     "sampleStart": 10717440,
+     "sampleEnd": 10723200,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 10723200,
+     "sampleEnd": 10730880,
+     "conf": 0.68
+    },
+    {
+     "word": "deserve",
+     "sampleStart": 10730880,
+     "sampleEnd": 10744320,
+     "conf": 1
+    },
+    {
+     "word": "it",
+     "sampleStart": 10744320,
+     "sampleEnd": 10759680,
+     "conf": 1
+    },
+    {
+     "word": "Yoda.",
+     "sampleStart": 10759680,
+     "sampleEnd": 10785600,
+     "conf": 0.95
+    },
+    {
+     "word": "I",
+     "sampleStart": 10790400,
+     "sampleEnd": 10808640,
+     "conf": 1
+    },
+    {
+     "word": "told",
+     "sampleStart": 10808640,
+     "sampleEnd": 10818240,
+     "conf": 1
+    },
+    {
+     "word": "him",
+     "sampleStart": 10818240,
+     "sampleEnd": 10828800,
+     "conf": 0.96
+    },
+    {
+     "word": "everything",
+     "sampleStart": 10828800,
+     "sampleEnd": 10843200,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 10843200,
+     "sampleEnd": 10858560,
+     "conf": 0.8
+    },
+    {
+     "word": "told",
+     "sampleStart": 10858560,
+     "sampleEnd": 10865280,
+     "conf": 1
+    },
+    {
+     "word": "him",
+     "sampleStart": 10865280,
+     "sampleEnd": 10877760,
+     "conf": 0.86
+    },
+    {
+     "word": "about",
+     "sampleStart": 10877760,
+     "sampleEnd": 10893120,
+     "conf": 0.87
+    },
+    {
+     "word": "your",
+     "sampleStart": 10893120,
+     "sampleEnd": 10897920,
+     "conf": 0.99
+    },
+    {
+     "word": "training",
+     "sampleStart": 10897920,
+     "sampleEnd": 10914240,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 10914240,
+     "sampleEnd": 10925760,
+     "conf": 0.93
+    },
+    {
+     "word": "force",
+     "sampleStart": 10925760,
+     "sampleEnd": 10944960,
+     "conf": 0.93
+    },
+    {
+     "word": "would",
+     "sampleStart": 10944960,
+     "sampleEnd": 10962240,
+     "conf": 0.65
+    },
+    {
+     "word": "you",
+     "sampleStart": 10962240,
+     "sampleEnd": 10967040,
+     "conf": 1
+    },
+    {
+     "word": "say",
+     "sampleStart": 10967040,
+     "sampleEnd": 10972800,
+     "conf": 0.99
+    },
+    {
+     "word": "though?",
+     "sampleStart": 10972800,
+     "sampleEnd": 10995840,
+     "conf": 0.29
+    },
+    {
+     "word": "What",
+     "sampleStart": 11011200,
+     "sampleEnd": 11025600,
+     "conf": 0.77
+    },
+    {
+     "word": "so",
+     "sampleStart": 11025600,
+     "sampleEnd": 11049600,
+     "conf": 0.49
+    }
+   ],
+   "ln-0048": [
+    {
+     "word": "like",
+     "sampleStart": 11049600,
+     "sampleEnd": 11061120,
+     "conf": 0.99
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 11061120,
+     "sampleEnd": 11072640,
+     "conf": 0.98
+    },
+    {
+     "word": "good",
+     "sampleStart": 11072640,
+     "sampleEnd": 11081280,
+     "conf": 1
+    },
+    {
+     "word": "and",
+     "sampleStart": 11081280,
+     "sampleEnd": 11090880,
+     "conf": 0.7
+    },
+    {
+     "word": "shit.",
+     "sampleStart": 11090880,
+     "sampleEnd": 11102400,
+     "conf": 0.94
+    },
+    {
+     "word": "Yeah",
+     "sampleStart": 11103360,
+     "sampleEnd": 11112000,
+     "conf": 0.99,
+     "clamped": true
+    }
+   ],
+   "ln-0049": [
+    {
+     "word": "I",
+     "sampleStart": 11113920,
+     "sampleEnd": 11121600,
+     "conf": 0.33
+    },
+    {
+     "word": "said",
+     "sampleStart": 11121600,
+     "sampleEnd": 11133120,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 11133120,
+     "sampleEnd": 11144640,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 11144640,
+     "sampleEnd": 11160000,
+     "conf": 0.99
+    },
+    {
+     "word": "clearly",
+     "sampleStart": 11160000,
+     "sampleEnd": 11178240,
+     "conf": 0.99
+    },
+    {
+     "word": "have",
+     "sampleStart": 11178240,
+     "sampleEnd": 11202240,
+     "conf": 0.99
+    },
+    {
+     "word": "a",
+     "sampleStart": 11202240,
+     "sampleEnd": 11213760,
+     "conf": 1
+    },
+    {
+     "word": "lot",
+     "sampleStart": 11213760,
+     "sampleEnd": 11223360,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 11223360,
+     "sampleEnd": 11230080,
+     "conf": 1
+    },
+    {
+     "word": "drive",
+     "sampleStart": 11230080,
+     "sampleEnd": 11244480,
+     "conf": 0.71
+    },
+    {
+     "word": "to",
+     "sampleStart": 11244480,
+     "sampleEnd": 11255040,
+     "conf": 0.52
+    },
+    {
+     "word": "like",
+     "sampleStart": 11255040,
+     "sampleEnd": 11270400,
+     "conf": 0.38
+    },
+    {
+     "word": "you",
+     "sampleStart": 11270400,
+     "sampleEnd": 11278080,
+     "conf": 1
+    },
+    {
+     "word": "have",
+     "sampleStart": 11278080,
+     "sampleEnd": 11284800,
+     "conf": 1
+    },
+    {
+     "word": "passion",
+     "sampleStart": 11284800,
+     "sampleEnd": 11305920,
+     "conf": 0.97
+    },
+    {
+     "word": "I",
+     "sampleStart": 11305920,
+     "sampleEnd": 11317440,
+     "conf": 0.31
+    },
+    {
+     "word": "can",
+     "sampleStart": 11317440,
+     "sampleEnd": 11325120,
+     "conf": 1
+    },
+    {
+     "word": "see",
+     "sampleStart": 11325120,
+     "sampleEnd": 11348160,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 11348160,
+     "sampleEnd": 11356800,
+     "conf": 1
+    },
+    {
+     "word": "force",
+     "sampleStart": 11356800,
+     "sampleEnd": 11370240,
+     "conf": 0.97
+    },
+    {
+     "word": "you're",
+     "sampleStart": 11370240,
+     "sampleEnd": 11398080,
+     "conf": 0.78
+    },
+    {
+     "word": "kind",
+     "sampleStart": 11398080,
+     "sampleEnd": 11405760,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 11405760,
+     "sampleEnd": 11410560,
+     "conf": 1
+    },
+    {
+     "word": "an",
+     "sampleStart": 11410560,
+     "sampleEnd": 11415360,
+     "conf": 0.99
+    },
+    {
+     "word": "antenna",
+     "sampleStart": 11415360,
+     "sampleEnd": 11428800,
+     "conf": 0.96
+    },
+    {
+     "word": "for",
+     "sampleStart": 11428800,
+     "sampleEnd": 11443200,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 11443200,
+     "sampleEnd": 11450880,
+     "conf": 1
+    },
+    {
+     "word": "force",
+     "sampleStart": 11450880,
+     "sampleEnd": 11468160,
+     "conf": 0.96
+    },
+    {
+     "word": "and",
+     "sampleStart": 11468160,
+     "sampleEnd": 11480640,
+     "conf": 0.89
+    },
+    {
+     "word": "I",
+     "sampleStart": 11480640,
+     "sampleEnd": 11489280,
+     "conf": 1
+    },
+    {
+     "word": "think",
+     "sampleStart": 11489280,
+     "sampleEnd": 11503680,
+     "conf": 0.8
+    },
+    {
+     "word": "you",
+     "sampleStart": 11503680,
+     "sampleEnd": 11511360,
+     "conf": 1
+    },
+    {
+     "word": "feel",
+     "sampleStart": 11511360,
+     "sampleEnd": 11521920,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 11521920,
+     "sampleEnd": 11531520,
+     "conf": 1
+    },
+    {
+     "word": "too.",
+     "sampleStart": 11531520,
+     "sampleEnd": 11544000,
+     "conf": 0.81
+    },
+    {
+     "word": "You",
+     "sampleStart": 11544000,
+     "sampleEnd": 11553600,
+     "conf": 1
+    },
+    {
+     "word": "know",
+     "sampleStart": 11553600,
+     "sampleEnd": 11566080,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 11566080,
+     "sampleEnd": 11584320,
+     "conf": 0.97
+    }
+   ],
+   "ln-0050aaa": [
+    {
+     "word": "You",
+     "sampleStart": 11637425,
+     "sampleEnd": 11664122,
+     "conf": null
+    },
+    {
+     "word": "shouldn't",
+     "sampleStart": 11664122,
+     "sampleEnd": 11679696,
+     "conf": null
+    }
+   ],
+   "ln-0050aab": [
+    {
+     "word": "have",
+     "sampleStart": 11679696,
+     "sampleEnd": 11691120,
+     "conf": null
+    }
+   ],
+   "ln-0050ab": [
+    {
+     "word": "to",
+     "sampleStart": 11691120,
+     "sampleEnd": 11707049,
+     "conf": null
+    },
+    {
+     "word": "take",
+     "sampleStart": 11707049,
+     "sampleEnd": 11720702,
+     "conf": null
+    },
+    {
+     "word": "that",
+     "sampleStart": 11720702,
+     "sampleEnd": 11736631,
+     "conf": null
+    },
+    {
+     "word": "from",
+     "sampleStart": 11736631,
+     "sampleEnd": 11752560,
+     "conf": null
+    }
+   ],
+   "ln-0050b": [
+    {
+     "word": "me",
+     "sampleStart": 11752560,
+     "sampleEnd": 11763102,
+     "conf": null
+    },
+    {
+     "word": "and",
+     "sampleStart": 11763102,
+     "sampleEnd": 11777476,
+     "conf": null
+    },
+    {
+     "word": "Yoda",
+     "sampleStart": 11777476,
+     "sampleEnd": 11793768,
+     "conf": null
+    },
+    {
+     "word": "said",
+     "sampleStart": 11793768,
+     "sampleEnd": 11817726,
+     "conf": null
+    },
+    {
+     "word": "he",
+     "sampleStart": 11817726,
+     "sampleEnd": 11828267,
+     "conf": null
+    },
+    {
+     "word": "agreed",
+     "sampleStart": 11828267,
+     "sampleEnd": 11849350,
+     "conf": null
+    },
+    {
+     "word": "and",
+     "sampleStart": 11849350,
+     "sampleEnd": 11877142,
+     "conf": null
+    },
+    {
+     "word": "he",
+     "sampleStart": 11877142,
+     "sampleEnd": 11889600,
+     "conf": null
+    }
+   ],
+   "ln-0051": [
+    {
+     "word": "wanted",
+     "sampleStart": 11841600,
+     "sampleEnd": 11852160,
+     "conf": 0.17
+    },
+    {
+     "word": "to",
+     "sampleStart": 11852160,
+     "sampleEnd": 11864640,
+     "conf": 0.3
+    },
+    {
+     "word": "yes",
+     "sampleStart": 11864640,
+     "sampleEnd": 11889600,
+     "conf": 0.87,
+     "clamped": true
+    }
+   ],
+   "ln-0052": [
+    {
+     "word": "But",
+     "sampleStart": 11890560,
+     "sampleEnd": 11899200,
+     "conf": 0.16
+    },
+    {
+     "word": "he",
+     "sampleStart": 11899200,
+     "sampleEnd": 11903040,
+     "conf": 0.96
+    },
+    {
+     "word": "said",
+     "sampleStart": 11903040,
+     "sampleEnd": 11909760,
+     "conf": 1
+    },
+    {
+     "word": "he",
+     "sampleStart": 11909760,
+     "sampleEnd": 11915520,
+     "conf": 1
+    },
+    {
+     "word": "wanted",
+     "sampleStart": 11915520,
+     "sampleEnd": 11922240,
+     "conf": 1
+    },
+    {
+     "word": "to",
+     "sampleStart": 11922240,
+     "sampleEnd": 11931840,
+     "conf": 1
+    },
+    {
+     "word": "see",
+     "sampleStart": 11931840,
+     "sampleEnd": 11941440,
+     "conf": 1
+    },
+    {
+     "word": "it",
+     "sampleStart": 11941440,
+     "sampleEnd": 11946240,
+     "conf": 1
+    },
+    {
+     "word": "out.",
+     "sampleStart": 11946240,
+     "sampleEnd": 11960640,
+     "conf": 1
+    },
+    {
+     "word": "Okay,",
+     "sampleStart": 11982720,
+     "sampleEnd": 11982720,
+     "conf": 0.83
+    },
+    {
+     "word": "but",
+     "sampleStart": 11995200,
+     "sampleEnd": 12004800,
+     "conf": 1
+    },
+    {
+     "word": "again",
+     "sampleStart": 12004800,
+     "sampleEnd": 12020160,
+     "conf": 1
+    },
+    {
+     "word": "now",
+     "sampleStart": 12020160,
+     "sampleEnd": 12033600,
+     "conf": 0.93
+    },
+    {
+     "word": "you",
+     "sampleStart": 12033600,
+     "sampleEnd": 12042240,
+     "conf": 0.94
+    },
+    {
+     "word": "are",
+     "sampleStart": 12042240,
+     "sampleEnd": 12056640,
+     "conf": 1
+    },
+    {
+     "word": "legless",
+     "sampleStart": 12056640,
+     "sampleEnd": 12078720,
+     "conf": 0.95
+    },
+    {
+     "word": "and",
+     "sampleStart": 12078720,
+     "sampleEnd": 12085440,
+     "conf": 0.97
+    },
+    {
+     "word": "armless",
+     "sampleStart": 12085440,
+     "sampleEnd": 12103680,
+     "conf": 0.98
+    },
+    {
+     "word": "and",
+     "sampleStart": 12103680,
+     "sampleEnd": 12115200,
+     "conf": 0.58
+    },
+    {
+     "word": "with",
+     "sampleStart": 12115200,
+     "sampleEnd": 12131520,
+     "conf": 0.37
+    },
+    {
+     "word": "a",
+     "sampleStart": 12131520,
+     "sampleEnd": 12134400,
+     "conf": 0.64
+    },
+    {
+     "word": "guard",
+     "sampleStart": 12134400,
+     "sampleEnd": 12140160,
+     "conf": 0.22
+    },
+    {
+     "word": "like",
+     "sampleStart": 12140160,
+     "sampleEnd": 12147840,
+     "conf": 0.95
+    },
+    {
+     "word": "the",
+     "sampleStart": 12147840,
+     "sampleEnd": 12154560,
+     "conf": 0.99
+    },
+    {
+     "word": "big",
+     "sampleStart": 12154560,
+     "sampleEnd": 12162240,
+     "conf": 0.97
+    },
+    {
+     "word": "head",
+     "sampleStart": 12162240,
+     "sampleEnd": 12171840,
+     "conf": 0.9
+    },
+    {
+     "word": "Say",
+     "sampleStart": 12171840,
+     "sampleEnd": 12184320,
+     "conf": 0.01
+    },
+    {
+     "word": "the",
+     "sampleStart": 12184320,
+     "sampleEnd": 12210240,
+     "conf": 0.53
+    },
+    {
+     "word": "big",
+     "sampleStart": 12210240,
+     "sampleEnd": 12215040,
+     "conf": 0.95
+    },
+    {
+     "word": "wrinkly",
+     "sampleStart": 12215040,
+     "sampleEnd": 12230400,
+     "conf": 0.99
+    },
+    {
+     "word": "forehead",
+     "sampleStart": 12230400,
+     "sampleEnd": 12243840,
+     "conf": 0.97
+    },
+    {
+     "word": "say",
+     "sampleStart": 12243840,
+     "sampleEnd": 12265440,
+     "conf": 0.75,
+     "clamped": true
+    }
+   ],
+   "ln-0053": [
+    {
+     "word": "He",
+     "sampleStart": 12331200,
+     "sampleEnd": 12355200,
+     "conf": 0.59,
+     "clamped": true
+    }
+   ],
+   "ln-0054": [
+    {
+     "word": "O's",
+     "sampleStart": 12412800,
+     "sampleEnd": 12436800,
+     "conf": 0.51,
+     "clamped": true
+    },
+    {
+     "word": "out",
+     "sampleStart": 12436800,
+     "sampleEnd": 12447360,
+     "conf": 1
+    },
+    {
+     "word": "all",
+     "sampleStart": 12447360,
+     "sampleEnd": 12493440,
+     "conf": 0.97
+    },
+    {
+     "word": "that",
+     "sampleStart": 12493440,
+     "sampleEnd": 12501120,
+     "conf": 1
+    },
+    {
+     "word": "stuff",
+     "sampleStart": 12501120,
+     "sampleEnd": 12519360,
+     "conf": 1
+    },
+    {
+     "word": "from",
+     "sampleStart": 12519360,
+     "sampleEnd": 12553920,
+     "conf": 1
+    },
+    {
+     "word": "remember",
+     "sampleStart": 12553920,
+     "sampleEnd": 12610560,
+     "conf": 0.66
+    },
+    {
+     "word": "when",
+     "sampleStart": 12610560,
+     "sampleEnd": 12622080,
+     "conf": 1
+    },
+    {
+     "word": "he",
+     "sampleStart": 12622080,
+     "sampleEnd": 12628800,
+     "conf": 1
+    },
+    {
+     "word": "was",
+     "sampleStart": 12628800,
+     "sampleEnd": 12634560,
+     "conf": 1
+    },
+    {
+     "word": "going",
+     "sampleStart": 12634560,
+     "sampleEnd": 12647040,
+     "conf": 1
+    },
+    {
+     "word": "to",
+     "sampleStart": 12647040,
+     "sampleEnd": 12663360,
+     "conf": 1
+    }
+   ],
+   "ln-0055": [
+    {
+     "word": "Tattooine",
+     "sampleStart": 12748800,
+     "sampleEnd": 12771840,
+     "conf": 0.86,
+     "clamped": true
+    },
+    {
+     "word": "oh",
+     "sampleStart": 12771840,
+     "sampleEnd": 12791040,
+     "conf": 0.57
+    },
+    {
+     "word": "and",
+     "sampleStart": 12791040,
+     "sampleEnd": 12817920,
+     "conf": 0.67
+    },
+    {
+     "word": "the",
+     "sampleStart": 12817920,
+     "sampleEnd": 12824640,
+     "conf": 0.99
+    },
+    {
+     "word": "desert",
+     "sampleStart": 12824640,
+     "sampleEnd": 12848640,
+     "conf": 0.98
+    },
+    {
+     "word": "Came",
+     "sampleStart": 12888960,
+     "sampleEnd": 12913920,
+     "conf": 0.5
+    },
+    {
+     "word": "out",
+     "sampleStart": 12913920,
+     "sampleEnd": 12921600,
+     "conf": 1
+    },
+    {
+     "word": "to",
+     "sampleStart": 12921600,
+     "sampleEnd": 12926400,
+     "conf": 1
+    },
+    {
+     "word": "be",
+     "sampleStart": 12926400,
+     "sampleEnd": 12931200,
+     "conf": 1
+    },
+    {
+     "word": "true",
+     "sampleStart": 12931200,
+     "sampleEnd": 12945600,
+     "conf": 1
+    },
+    {
+     "word": "Like",
+     "sampleStart": 12984960,
+     "sampleEnd": 13009920,
+     "conf": 0.82
+    },
+    {
+     "word": "like",
+     "sampleStart": 13009920,
+     "sampleEnd": 13030080,
+     "conf": 0.99
+    },
+    {
+     "word": "all",
+     "sampleStart": 13030080,
+     "sampleEnd": 13046400,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 13046400,
+     "sampleEnd": 13052160,
+     "conf": 1
+    },
+    {
+     "word": "it",
+     "sampleStart": 13052160,
+     "sampleEnd": 13057920,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 13057920,
+     "sampleEnd": 13066560,
+     "conf": 0.97
+    },
+    {
+     "word": "everything",
+     "sampleStart": 13066560,
+     "sampleEnd": 13090560,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 13090560,
+     "sampleEnd": 13101120,
+     "conf": 0.98
+    },
+    {
+     "word": "heard",
+     "sampleStart": 13101120,
+     "sampleEnd": 13113600,
+     "conf": 1
+    },
+    {
+     "word": "oh",
+     "sampleStart": 13113600,
+     "sampleEnd": 13126080,
+     "conf": 0.58
+    },
+    {
+     "word": "Yeah,",
+     "sampleStart": 13150080,
+     "sampleEnd": 13175040,
+     "conf": 0.74
+    },
+    {
+     "word": "like",
+     "sampleStart": 13176000,
+     "sampleEnd": 13188480,
+     "conf": 1
+    },
+    {
+     "word": "literally",
+     "sampleStart": 13188480,
+     "sampleEnd": 13202880,
+     "conf": 1
+    },
+    {
+     "word": "everything",
+     "sampleStart": 13202880,
+     "sampleEnd": 13227840,
+     "conf": 0.98
+    },
+    {
+     "word": "you",
+     "sampleStart": 13227840,
+     "sampleEnd": 13237440,
+     "conf": 0.94
+    },
+    {
+     "word": "heard",
+     "sampleStart": 13237440,
+     "sampleEnd": 13248960,
+     "conf": 1
+    },
+    {
+     "word": "was",
+     "sampleStart": 13248960,
+     "sampleEnd": 13264320,
+     "conf": 1
+    },
+    {
+     "word": "true.",
+     "sampleStart": 13264320,
+     "sampleEnd": 13277760,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 13290240,
+     "sampleEnd": 13315200,
+     "conf": 1
+    },
+    {
+     "word": "could",
+     "sampleStart": 13315200,
+     "sampleEnd": 13320960,
+     "conf": 0.99
+    },
+    {
+     "word": "see",
+     "sampleStart": 13320960,
+     "sampleEnd": 13329600,
+     "conf": 0.99
+    },
+    {
+     "word": "it",
+     "sampleStart": 13329600,
+     "sampleEnd": 13329600,
+     "conf": 0.92
+    },
+    {
+     "word": "I",
+     "sampleStart": 13371840,
+     "sampleEnd": 13387200,
+     "conf": 0.18
+    },
+    {
+     "word": "can't",
+     "sampleStart": 13387200,
+     "sampleEnd": 13402560,
+     "conf": 0.82
+    },
+    {
+     "word": "I've",
+     "sampleStart": 13402560,
+     "sampleEnd": 13438080,
+     "conf": 0.64
+    },
+    {
+     "word": "known",
+     "sampleStart": 13438080,
+     "sampleEnd": 13442880,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 13442880,
+     "sampleEnd": 13449600,
+     "conf": 0.98
+    },
+    {
+     "word": "guy",
+     "sampleStart": 13449600,
+     "sampleEnd": 13455360,
+     "conf": 0.99
+    },
+    {
+     "word": "for",
+     "sampleStart": 13455360,
+     "sampleEnd": 13462080,
+     "conf": 1
+    },
+    {
+     "word": "20",
+     "sampleStart": 13462080,
+     "sampleEnd": 13472640,
+     "conf": 0.92
+    },
+    {
+     "word": "years.",
+     "sampleStart": 13472640,
+     "sampleEnd": 13484160,
+     "conf": 1
+    },
+    {
+     "word": "He's",
+     "sampleStart": 13488960,
+     "sampleEnd": 13494720,
+     "conf": 1
+    },
+    {
+     "word": "doing",
+     "sampleStart": 13494720,
+     "sampleEnd": 13501440,
+     "conf": 1
+    },
+    {
+     "word": "that",
+     "sampleStart": 13501440,
+     "sampleEnd": 13511040,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 13511040,
+     "sampleEnd": 13516800,
+     "conf": 0.99
+    },
+    {
+     "word": "whole",
+     "sampleStart": 13516800,
+     "sampleEnd": 13523520,
+     "conf": 1
+    },
+    {
+     "word": "time.",
+     "sampleStart": 13523520,
+     "sampleEnd": 13540800,
+     "conf": 1
+    }
+   ],
+   "ln-0056": [
+    {
+     "word": "He's",
+     "sampleStart": 13550400,
+     "sampleEnd": 13551360,
+     "conf": 0.89,
+     "clamped": true
+    },
+    {
+     "word": "like",
+     "sampleStart": 13551360,
+     "sampleEnd": 13558080,
+     "conf": 0.97
+    },
+    {
+     "word": "mad",
+     "sampleStart": 13558080,
+     "sampleEnd": 13582080,
+     "conf": 0.96
+    },
+    {
+     "word": "weird",
+     "sampleStart": 13582080,
+     "sampleEnd": 13593600,
+     "conf": 0.88
+    },
+    {
+     "word": "around",
+     "sampleStart": 13593600,
+     "sampleEnd": 13606080,
+     "conf": 0.99
+    },
+    {
+     "word": "Padme",
+     "sampleStart": 13606080,
+     "sampleEnd": 13625280,
+     "conf": 0.86
+    },
+    {
+     "word": "Like",
+     "sampleStart": 13651200,
+     "sampleEnd": 13666560,
+     "conf": 0.49
+    },
+    {
+     "word": "mad",
+     "sampleStart": 13666560,
+     "sampleEnd": 13680960,
+     "conf": 0.94
+    },
+    {
+     "word": "weird",
+     "sampleStart": 13680960,
+     "sampleEnd": 13694400,
+     "conf": 0.99
+    },
+    {
+     "word": "really",
+     "sampleStart": 13694400,
+     "sampleEnd": 13716480,
+     "conf": 0.66
+    },
+    {
+     "word": "yeah,",
+     "sampleStart": 13716480,
+     "sampleEnd": 13739520,
+     "conf": 0.68
+    },
+    {
+     "word": "I",
+     "sampleStart": 13739520,
+     "sampleEnd": 13747200,
+     "conf": 0.86
+    },
+    {
+     "word": "like",
+     "sampleStart": 13747200,
+     "sampleEnd": 13751040,
+     "conf": 0.99
+    },
+    {
+     "word": "hugging",
+     "sampleStart": 13751040,
+     "sampleEnd": 13760640,
+     "conf": 0.48
+    },
+    {
+     "word": "her",
+     "sampleStart": 13760640,
+     "sampleEnd": 13768320,
+     "conf": 0.75
+    },
+    {
+     "word": "and",
+     "sampleStart": 13768320,
+     "sampleEnd": 13772160,
+     "conf": 0.84
+    },
+    {
+     "word": "shit",
+     "sampleStart": 13772160,
+     "sampleEnd": 13780800,
+     "conf": 0.97
+    },
+    {
+     "word": "for",
+     "sampleStart": 13780800,
+     "sampleEnd": 13793280,
+     "conf": 0.87
+    },
+    {
+     "word": "like",
+     "sampleStart": 13793280,
+     "sampleEnd": 13799040,
+     "conf": 0.99
+    },
+    {
+     "word": "a",
+     "sampleStart": 13799040,
+     "sampleEnd": 13803840,
+     "conf": 1
+    },
+    {
+     "word": "little",
+     "sampleStart": 13803840,
+     "sampleEnd": 13808640,
+     "conf": 1
+    },
+    {
+     "word": "bit",
+     "sampleStart": 13808640,
+     "sampleEnd": 13815360,
+     "conf": 0.99
+    },
+    {
+     "word": "too",
+     "sampleStart": 13815360,
+     "sampleEnd": 13821120,
+     "conf": 0.99
+    },
+    {
+     "word": "long",
+     "sampleStart": 13821120,
+     "sampleEnd": 13836960,
+     "conf": 0.99,
+     "clamped": true
+    }
+   ],
+   "ln-0057": [
+    {
+     "word": "Well",
+     "sampleStart": 13896000,
+     "sampleEnd": 13909440,
+     "conf": 0.95,
+     "clamped": true
+    },
+    {
+     "word": "damn",
+     "sampleStart": 13909440,
+     "sampleEnd": 13920000,
+     "conf": 0.85
+    },
+    {
+     "word": "dude.",
+     "sampleStart": 13920000,
+     "sampleEnd": 13930560,
+     "conf": 0.74
+    },
+    {
+     "word": "I",
+     "sampleStart": 13955520,
+     "sampleEnd": 13970880,
+     "conf": 1
+    },
+    {
+     "word": "don't",
+     "sampleStart": 13970880,
+     "sampleEnd": 13976640,
+     "conf": 1
+    },
+    {
+     "word": "even",
+     "sampleStart": 13976640,
+     "sampleEnd": 13981440,
+     "conf": 0.89
+    },
+    {
+     "word": "know",
+     "sampleStart": 13981440,
+     "sampleEnd": 13987200,
+     "conf": 0.96
+    },
+    {
+     "word": "what",
+     "sampleStart": 13987200,
+     "sampleEnd": 13990080,
+     "conf": 0.8
+    },
+    {
+     "word": "to",
+     "sampleStart": 13990080,
+     "sampleEnd": 13994880,
+     "conf": 1
+    },
+    {
+     "word": "say.",
+     "sampleStart": 13994880,
+     "sampleEnd": 14002560,
+     "conf": 1
+    },
+    {
+     "word": "Thank",
+     "sampleStart": 14002560,
+     "sampleEnd": 14013120,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 14013120,
+     "sampleEnd": 14020800,
+     "conf": 1
+    },
+    {
+     "word": "though.",
+     "sampleStart": 14020800,
+     "sampleEnd": 14027520,
+     "conf": 0.66
+    },
+    {
+     "word": "Thank",
+     "sampleStart": 14027520,
+     "sampleEnd": 14042880,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 14042880,
+     "sampleEnd": 14048640,
+     "conf": 1
+    },
+    {
+     "word": "for",
+     "sampleStart": 14048640,
+     "sampleEnd": 14054400,
+     "conf": 0.62
+    },
+    {
+     "word": "like",
+     "sampleStart": 14054400,
+     "sampleEnd": 14065920,
+     "conf": 0.84
+    },
+    {
+     "word": "going",
+     "sampleStart": 14065920,
+     "sampleEnd": 14082240,
+     "conf": 0.97
+    },
+    {
+     "word": "to",
+     "sampleStart": 14082240,
+     "sampleEnd": 14087040,
+     "conf": 0.86
+    },
+    {
+     "word": "bat",
+     "sampleStart": 14087040,
+     "sampleEnd": 14091840,
+     "conf": 0.37
+    },
+    {
+     "word": "for",
+     "sampleStart": 14091840,
+     "sampleEnd": 14097600,
+     "conf": 0.2
+    },
+    {
+     "word": "me.",
+     "sampleStart": 14097600,
+     "sampleEnd": 14103360,
+     "conf": 0.28
+    },
+    {
+     "word": "It's",
+     "sampleStart": 14103360,
+     "sampleEnd": 14106240,
+     "conf": 0.97
+    },
+    {
+     "word": "too",
+     "sampleStart": 14106240,
+     "sampleEnd": 14112000,
+     "conf": 1
+    },
+    {
+     "word": "late.",
+     "sampleStart": 14112000,
+     "sampleEnd": 14132160,
+     "conf": 0.99
+    }
+   ],
+   "ln-0058": [
+    {
+     "word": "I",
+     "sampleStart": 14218560,
+     "sampleEnd": 14233920,
+     "conf": 0.95
+    },
+    {
+     "word": "Don't",
+     "sampleStart": 14233920,
+     "sampleEnd": 14238720,
+     "conf": 0.8
+    },
+    {
+     "word": "think",
+     "sampleStart": 14238720,
+     "sampleEnd": 14244480,
+     "conf": 0.98
+    },
+    {
+     "word": "so.",
+     "sampleStart": 14244480,
+     "sampleEnd": 14253120,
+     "conf": 0.75
+    },
+    {
+     "word": "Yeah,",
+     "sampleStart": 14255040,
+     "sampleEnd": 14259840,
+     "conf": 0.45
+    },
+    {
+     "word": "I",
+     "sampleStart": 14259840,
+     "sampleEnd": 14262720,
+     "conf": 0.99
+    },
+    {
+     "word": "think",
+     "sampleStart": 14262720,
+     "sampleEnd": 14267520,
+     "conf": 0.96
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 14267520,
+     "sampleEnd": 14273280,
+     "conf": 0.71
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 14273280,
+     "sampleEnd": 14280960,
+     "conf": 0.39
+    },
+    {
+     "word": "one",
+     "sampleStart": 14280960,
+     "sampleEnd": 14291520,
+     "conf": 0.6
+    },
+    {
+     "word": "still.",
+     "sampleStart": 14291520,
+     "sampleEnd": 14302080,
+     "conf": 0.92
+    },
+    {
+     "word": "What",
+     "sampleStart": 14307840,
+     "sampleEnd": 14318400,
+     "conf": 0.99
+    }
+   ],
+   "ln-0059": [
+    {
+     "word": "are",
+     "sampleStart": 14318400,
+     "sampleEnd": 14323200,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 14323200,
+     "sampleEnd": 14327040,
+     "conf": 1
+    },
+    {
+     "word": "gonna",
+     "sampleStart": 14327040,
+     "sampleEnd": 14331840,
+     "conf": 0.97
+    },
+    {
+     "word": "do?",
+     "sampleStart": 14331840,
+     "sampleEnd": 14346240,
+     "conf": 0.45
+    }
+   ],
+   "ln-0060": [
+    {
+     "word": "You",
+     "sampleStart": 14353920,
+     "sampleEnd": 14355840,
+     "conf": 0.95
+    },
+    {
+     "word": "have",
+     "sampleStart": 14355840,
+     "sampleEnd": 14362560,
+     "conf": 0.98
+    },
+    {
+     "word": "one",
+     "sampleStart": 14362560,
+     "sampleEnd": 14371200,
+     "conf": 0.92
+    },
+    {
+     "word": "arm",
+     "sampleStart": 14371200,
+     "sampleEnd": 14385600,
+     "conf": 0.63,
+     "clamped": true
+    }
+   ],
+   "ln-0061": [
+    {
+     "word": "robot",
+     "sampleStart": 14386560,
+     "sampleEnd": 14417280,
+     "conf": 0.67
+    }
+   ],
+   "ln-0062": [
+    {
+     "word": "arm",
+     "sampleStart": 14419200,
+     "sampleEnd": 14434560,
+     "conf": 0.66,
+     "clamped": true
+    },
+    {
+     "word": "robot",
+     "sampleStart": 14434560,
+     "sampleEnd": 14461440,
+     "conf": 0.84
+    },
+    {
+     "word": "arm",
+     "sampleStart": 14461440,
+     "sampleEnd": 14478720,
+     "conf": 0.95
+    },
+    {
+     "word": "already",
+     "sampleStart": 14478720,
+     "sampleEnd": 14490240,
+     "conf": 0.43
+    },
+    {
+     "word": "had",
+     "sampleStart": 14490240,
+     "sampleEnd": 14496960,
+     "conf": 0.95
+    },
+    {
+     "word": "a",
+     "sampleStart": 14496960,
+     "sampleEnd": 14500800,
+     "conf": 0.99
+    },
+    {
+     "word": "robot",
+     "sampleStart": 14500800,
+     "sampleEnd": 14510400,
+     "conf": 1
+    },
+    {
+     "word": "arm",
+     "sampleStart": 14510400,
+     "sampleEnd": 14520000,
+     "conf": 0.99
+    },
+    {
+     "word": "two",
+     "sampleStart": 14520000,
+     "sampleEnd": 14537280,
+     "conf": 0.45
+    },
+    {
+     "word": "robot",
+     "sampleStart": 14537280,
+     "sampleEnd": 14551680,
+     "conf": 0.95
+    },
+    {
+     "word": "arms",
+     "sampleStart": 14551680,
+     "sampleEnd": 14566080,
+     "conf": 0.99
+    },
+    {
+     "word": "fine",
+     "sampleStart": 14566080,
+     "sampleEnd": 14586240,
+     "conf": 0.82
+    },
+    {
+     "word": "with",
+     "sampleStart": 14586240,
+     "sampleEnd": 14592000,
+     "conf": 0.99
+    },
+    {
+     "word": "me",
+     "sampleStart": 14592000,
+     "sampleEnd": 14604480,
+     "conf": 1
+    },
+    {
+     "word": "Actually,",
+     "sampleStart": 14633280,
+     "sampleEnd": 14648640,
+     "conf": 0.62
+    },
+    {
+     "word": "I",
+     "sampleStart": 14649600,
+     "sampleEnd": 14655360,
+     "conf": 1
+    },
+    {
+     "word": "still",
+     "sampleStart": 14655360,
+     "sampleEnd": 14662080,
+     "conf": 1
+    },
+    {
+     "word": "have",
+     "sampleStart": 14662080,
+     "sampleEnd": 14670720,
+     "conf": 0.98
+    },
+    {
+     "word": "an",
+     "sampleStart": 14670720,
+     "sampleEnd": 14674560,
+     "conf": 0.99
+    },
+    {
+     "word": "arm",
+     "sampleStart": 14674560,
+     "sampleEnd": 14680320,
+     "conf": 0.95
+    },
+    {
+     "word": "with",
+     "sampleStart": 14680320,
+     "sampleEnd": 14686080,
+     "conf": 0.49
+    },
+    {
+     "word": "me.",
+     "sampleStart": 14686080,
+     "sampleEnd": 14694720,
+     "conf": 0.89
+    }
+   ],
+   "ln-0063": [
+    {
+     "word": "I",
+     "sampleStart": 14745600,
+     "sampleEnd": 14759040,
+     "conf": 0.98,
+     "clamped": true
+    },
+    {
+     "word": "I",
+     "sampleStart": 14759040,
+     "sampleEnd": 14759040,
+     "conf": 0.27
+    },
+    {
+     "word": "lost",
+     "sampleStart": 14759040,
+     "sampleEnd": 14765760,
+     "conf": 0.83
+    },
+    {
+     "word": "my",
+     "sampleStart": 14765760,
+     "sampleEnd": 14772480,
+     "conf": 0.99
+    },
+    {
+     "word": "legs.",
+     "sampleStart": 14772480,
+     "sampleEnd": 14785920,
+     "conf": 0.94
+    }
+   ],
+   "ln-0064": [
+    {
+     "word": "Yeah,",
+     "sampleStart": 14872320,
+     "sampleEnd": 14880960,
+     "conf": 0.92
+    },
+    {
+     "word": "legs",
+     "sampleStart": 14889600,
+     "sampleEnd": 14892480,
+     "conf": 0.77
+    },
+    {
+     "word": "are",
+     "sampleStart": 14892480,
+     "sampleEnd": 14898240,
+     "conf": 0.99
+    },
+    {
+     "word": "gone.",
+     "sampleStart": 14898240,
+     "sampleEnd": 14906880,
+     "conf": 1
+    },
+    {
+     "word": "This",
+     "sampleStart": 14947200,
+     "sampleEnd": 14948160,
+     "conf": 0.34
+    },
+    {
+     "word": "actually",
+     "sampleStart": 14948160,
+     "sampleEnd": 14962560,
+     "conf": 0.97
+    },
+    {
+     "word": "might",
+     "sampleStart": 14962560,
+     "sampleEnd": 14973120,
+     "conf": 0.99
+    },
+    {
+     "word": "be",
+     "sampleStart": 14973120,
+     "sampleEnd": 14982720,
+     "conf": 1
+    },
+    {
+     "word": "a",
+     "sampleStart": 14982720,
+     "sampleEnd": 14987520,
+     "conf": 1
+    },
+    {
+     "word": "good",
+     "sampleStart": 14987520,
+     "sampleEnd": 14993280,
+     "conf": 1
+    },
+    {
+     "word": "thing,",
+     "sampleStart": 14993280,
+     "sampleEnd": 15018240,
+     "conf": 1
+    },
+    {
+     "word": "low",
+     "sampleStart": 15036480,
+     "sampleEnd": 15041280,
+     "conf": 0.86
+    },
+    {
+     "word": "-key.",
+     "sampleStart": 15041280,
+     "sampleEnd": 15049920,
+     "conf": 0.68
+    }
+   ],
+   "ln-0065": [
+    {
+     "word": "I",
+     "sampleStart": 15067200,
+     "sampleEnd": 15075840,
+     "conf": 0.74,
+     "clamped": true
+    },
+    {
+     "word": "don't",
+     "sampleStart": 15075840,
+     "sampleEnd": 15079680,
+     "conf": 0.98
+    },
+    {
+     "word": "think",
+     "sampleStart": 15079680,
+     "sampleEnd": 15087360,
+     "conf": 1
+    },
+    {
+     "word": "so.",
+     "sampleStart": 15087360,
+     "sampleEnd": 15101760,
+     "conf": 1
+    },
+    {
+     "word": "This",
+     "sampleStart": 15131520,
+     "sampleEnd": 15140160,
+     "conf": 0.98
+    },
+    {
+     "word": "isn't",
+     "sampleStart": 15140160,
+     "sampleEnd": 15153600,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 15153600,
+     "sampleEnd": 15162240,
+     "conf": 0.97
+    },
+    {
+     "word": "when",
+     "sampleStart": 15162240,
+     "sampleEnd": 15177600,
+     "conf": 0.97
+    },
+    {
+     "word": "basketball",
+     "sampleStart": 15177600,
+     "sampleEnd": 15211200,
+     "conf": 0.99
+    },
+    {
+     "word": "players,",
+     "sampleStart": 15211200,
+     "sampleEnd": 15230400,
+     "conf": 1
+    },
+    {
+     "word": "they",
+     "sampleStart": 15236160,
+     "sampleEnd": 15237120,
+     "conf": 0.99
+    },
+    {
+     "word": "tear",
+     "sampleStart": 15237120,
+     "sampleEnd": 15245760,
+     "conf": 0.83
+    },
+    {
+     "word": "their",
+     "sampleStart": 15245760,
+     "sampleEnd": 15252480,
+     "conf": 0.91
+    },
+    {
+     "word": "ACL,",
+     "sampleStart": 15252480,
+     "sampleEnd": 15263040,
+     "conf": 0.98
+    },
+    {
+     "word": "they",
+     "sampleStart": 15272640,
+     "sampleEnd": 15273600,
+     "conf": 0.99
+    },
+    {
+     "word": "say",
+     "sampleStart": 15273600,
+     "sampleEnd": 15281280,
+     "conf": 1
+    },
+    {
+     "word": "they're",
+     "sampleStart": 15281280,
+     "sampleEnd": 15289920,
+     "conf": 0.98
+    },
+    {
+     "word": "going",
+     "sampleStart": 15289920,
+     "sampleEnd": 15291840,
+     "conf": 0.68
+    },
+    {
+     "word": "to",
+     "sampleStart": 15291840,
+     "sampleEnd": 15297600,
+     "conf": 1
+    },
+    {
+     "word": "come",
+     "sampleStart": 15297600,
+     "sampleEnd": 15302400,
+     "conf": 0.99
+    },
+    {
+     "word": "back",
+     "sampleStart": 15302400,
+     "sampleEnd": 15309120,
+     "conf": 1
+    },
+    {
+     "word": "stronger.",
+     "sampleStart": 15309120,
+     "sampleEnd": 15320640,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 15329280,
+     "sampleEnd": 15333120,
+     "conf": 1
+    },
+    {
+     "word": "don't",
+     "sampleStart": 15333120,
+     "sampleEnd": 15339840,
+     "conf": 1
+    },
+    {
+     "word": "think",
+     "sampleStart": 15339840,
+     "sampleEnd": 15344640,
+     "conf": 1
+    },
+    {
+     "word": "this",
+     "sampleStart": 15344640,
+     "sampleEnd": 15353280,
+     "conf": 1
+    },
+    {
+     "word": "is",
+     "sampleStart": 15353280,
+     "sampleEnd": 15362880,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 15362880,
+     "sampleEnd": 15372480,
+     "conf": 0.99
+    },
+    {
+     "word": "that.",
+     "sampleStart": 15372480,
+     "sampleEnd": 15384000,
+     "conf": 0.99
+    },
+    {
+     "word": "I",
+     "sampleStart": 15412800,
+     "sampleEnd": 15420480,
+     "conf": 0.99
+    },
+    {
+     "word": "think",
+     "sampleStart": 15420480,
+     "sampleEnd": 15427200,
+     "conf": 1
+    },
+    {
+     "word": "this",
+     "sampleStart": 15427200,
+     "sampleEnd": 15435840,
+     "conf": 0.99
+    },
+    {
+     "word": "is",
+     "sampleStart": 15435840,
+     "sampleEnd": 15443520,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 15443520,
+     "sampleEnd": 15451200,
+     "conf": 0.7
+    },
+    {
+     "word": "for",
+     "sampleStart": 15451200,
+     "sampleEnd": 15465600,
+     "conf": 0.63
+    },
+    {
+     "word": "sure",
+     "sampleStart": 15465600,
+     "sampleEnd": 15480000,
+     "conf": 1
+    },
+    {
+     "word": "it's",
+     "sampleStart": 15480000,
+     "sampleEnd": 15492480,
+     "conf": 0.74
+    },
+    {
+     "word": "like",
+     "sampleStart": 15492480,
+     "sampleEnd": 15502080,
+     "conf": 0.9
+    },
+    {
+     "word": "career",
+     "sampleStart": 15502080,
+     "sampleEnd": 15525120,
+     "conf": 0.89
+    },
+    {
+     "word": "ending.",
+     "sampleStart": 15525120,
+     "sampleEnd": 15545280,
+     "conf": 0.95
+    },
+    {
+     "word": "Sorry,",
+     "sampleStart": 15586560,
+     "sampleEnd": 15595200,
+     "conf": 0.52
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 15600000,
+     "sampleEnd": 15601920,
+     "conf": 0.87
+    },
+    {
+     "word": "just",
+     "sampleStart": 15601920,
+     "sampleEnd": 15606720,
+     "conf": 0.99
+    },
+    {
+     "word": "like",
+     "sampleStart": 15606720,
+     "sampleEnd": 15656160,
+     "conf": 0.99,
+     "clamped": true
+    }
+   ],
+   "ln-0066": [
+    {
+     "word": "fucking",
+     "sampleStart": 15668160,
+     "sampleEnd": 15761280,
+     "conf": 0.31
+    },
+    {
+     "word": "Yoda",
+     "sampleStart": 15761280,
+     "sampleEnd": 15779520,
+     "conf": 0.98
+    },
+    {
+     "word": "thinks",
+     "sampleStart": 15779520,
+     "sampleEnd": 15795840,
+     "conf": 0.91
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 15795840,
+     "sampleEnd": 15807360,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 15807360,
+     "sampleEnd": 15809280,
+     "conf": 0.97
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 15809280,
+     "sampleEnd": 15814080,
+     "conf": 0.96
+    }
+   ],
+   "ln-0067": [
+    {
+     "word": "one.",
+     "sampleStart": 15816000,
+     "sampleEnd": 15819840,
+     "conf": 0.81,
+     "clamped": true
+    },
+    {
+     "word": "I",
+     "sampleStart": 15820800,
+     "sampleEnd": 15821760,
+     "conf": 0.91
+    },
+    {
+     "word": "know,",
+     "sampleStart": 15821760,
+     "sampleEnd": 15829440,
+     "conf": 1
+    },
+    {
+     "word": "it's",
+     "sampleStart": 15837120,
+     "sampleEnd": 15850560,
+     "conf": 0.78
+    },
+    {
+     "word": "cool.",
+     "sampleStart": 15850560,
+     "sampleEnd": 15867840,
+     "conf": 0.99
+    },
+    {
+     "word": "I",
+     "sampleStart": 15875520,
+     "sampleEnd": 15876480,
+     "conf": 0.99
+    },
+    {
+     "word": "mean,",
+     "sampleStart": 15876480,
+     "sampleEnd": 15880320,
+     "conf": 0.88
+    },
+    {
+     "word": "I've",
+     "sampleStart": 15884160,
+     "sampleEnd": 15912960,
+     "conf": 0.99
+    },
+    {
+     "word": "been",
+     "sampleStart": 15912960,
+     "sampleEnd": 15918720,
+     "conf": 1
+    },
+    {
+     "word": "in",
+     "sampleStart": 15918720,
+     "sampleEnd": 15924480,
+     "conf": 1
+    },
+    {
+     "word": "your",
+     "sampleStart": 15924480,
+     "sampleEnd": 15931200,
+     "conf": 1
+    },
+    {
+     "word": "shoes.",
+     "sampleStart": 15931200,
+     "sampleEnd": 15943680,
+     "conf": 1
+    },
+    {
+     "word": "I",
+     "sampleStart": 15969600,
+     "sampleEnd": 15975360,
+     "conf": 0.44
+    },
+    {
+     "word": "remember",
+     "sampleStart": 15975360,
+     "sampleEnd": 16000320,
+     "conf": 1
+    },
+    {
+     "word": "when",
+     "sampleStart": 16000320,
+     "sampleEnd": 16012800,
+     "conf": 0.99
+    },
+    {
+     "word": "Qui",
+     "sampleStart": 16012800,
+     "sampleEnd": 16020480,
+     "conf": 0.84
+    },
+    {
+     "word": "-Gon",
+     "sampleStart": 16020480,
+     "sampleEnd": 16027200,
+     "conf": 0.8
+    },
+    {
+     "word": "Jinn",
+     "sampleStart": 16027200,
+     "sampleEnd": 16037760,
+     "conf": 0.88
+    },
+    {
+     "word": "spoke",
+     "sampleStart": 16037760,
+     "sampleEnd": 16066560,
+     "conf": 0.99
+    },
+    {
+     "word": "up",
+     "sampleStart": 16066560,
+     "sampleEnd": 16075200,
+     "conf": 1
+    },
+    {
+     "word": "for",
+     "sampleStart": 16075200,
+     "sampleEnd": 16082880,
+     "conf": 0.97
+    }
+   ],
+   "ln-0068": [
+    {
+     "word": "me.",
+     "sampleStart": 16084800,
+     "sampleEnd": 16090560,
+     "conf": 0.99,
+     "clamped": true
+    },
+    {
+     "word": "That's",
+     "sampleStart": 16093440,
+     "sampleEnd": 16093440,
+     "conf": 0.84
+    },
+    {
+     "word": "different",
+     "sampleStart": 16093440,
+     "sampleEnd": 16104960,
+     "conf": 1
+    },
+    {
+     "word": "though,",
+     "sampleStart": 16104960,
+     "sampleEnd": 16116480,
+     "conf": 0.67
+    },
+    {
+     "word": "because",
+     "sampleStart": 16138560,
+     "sampleEnd": 16146240,
+     "conf": 0.82
+    },
+    {
+     "word": "you're",
+     "sampleStart": 16146240,
+     "sampleEnd": 16152960,
+     "conf": 1
+    },
+    {
+     "word": "not",
+     "sampleStart": 16152960,
+     "sampleEnd": 16157760,
+     "conf": 1
+    },
+    {
+     "word": "the",
+     "sampleStart": 16157760,
+     "sampleEnd": 16163520,
+     "conf": 1
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 16163520,
+     "sampleEnd": 16171200,
+     "conf": 1
+    },
+    {
+     "word": "one.",
+     "sampleStart": 16171200,
+     "sampleEnd": 16182720,
+     "conf": 1
+    },
+    {
+     "word": "So",
+     "sampleStart": 16182720,
+     "sampleEnd": 16192320,
+     "conf": 0.6
+    },
+    {
+     "word": "you",
+     "sampleStart": 16192320,
+     "sampleEnd": 16196160,
+     "conf": 0.95
+    },
+    {
+     "word": "really",
+     "sampleStart": 16196160,
+     "sampleEnd": 16207680,
+     "conf": 0.98
+    },
+    {
+     "word": "wouldn't",
+     "sampleStart": 16207680,
+     "sampleEnd": 16218240,
+     "conf": 0.94
+    },
+    {
+     "word": "even",
+     "sampleStart": 16218240,
+     "sampleEnd": 16224960,
+     "conf": 0.98
+    },
+    {
+     "word": "know",
+     "sampleStart": 16224960,
+     "sampleEnd": 16230720,
+     "conf": 1
+    },
+    {
+     "word": "what",
+     "sampleStart": 16230720,
+     "sampleEnd": 16234560,
+     "conf": 0.98
+    },
+    {
+     "word": "that",
+     "sampleStart": 16234560,
+     "sampleEnd": 16240320,
+     "conf": 0.99
+    },
+    {
+     "word": "feels",
+     "sampleStart": 16240320,
+     "sampleEnd": 16248000,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 16248000,
+     "sampleEnd": 16258560,
+     "conf": 1
+    },
+    {
+     "word": "to",
+     "sampleStart": 16258560,
+     "sampleEnd": 16262400,
+     "conf": 0.94
+    },
+    {
+     "word": "be",
+     "sampleStart": 16262400,
+     "sampleEnd": 16278720,
+     "conf": 0.91
+    },
+    {
+     "word": "the",
+     "sampleStart": 16278720,
+     "sampleEnd": 16293120,
+     "conf": 0.86
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 16293120,
+     "sampleEnd": 16305600,
+     "conf": 0.91
+    },
+    {
+     "word": "one",
+     "sampleStart": 16305600,
+     "sampleEnd": 16322880,
+     "conf": 0.97,
+     "clamped": true
+    }
+   ],
+   "ln-0069": [
+    {
+     "word": "You're",
+     "sampleStart": 16464000,
+     "sampleEnd": 16483200,
+     "conf": 0.87,
+     "clamped": true
+    },
+    {
+     "word": "good",
+     "sampleStart": 16483200,
+     "sampleEnd": 16494720,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 16494720,
+     "sampleEnd": 16509120,
+     "conf": 0.75
+    },
+    {
+     "word": "killed",
+     "sampleStart": 16509120,
+     "sampleEnd": 16518720,
+     "conf": 0.87
+    },
+    {
+     "word": "Darth",
+     "sampleStart": 16518720,
+     "sampleEnd": 16528320,
+     "conf": 0.88
+    },
+    {
+     "word": "Maul",
+     "sampleStart": 16528320,
+     "sampleEnd": 16537920,
+     "conf": 0.98
+    },
+    {
+     "word": "good",
+     "sampleStart": 16537920,
+     "sampleEnd": 16554240,
+     "conf": 0.96
+    },
+    {
+     "word": "for",
+     "sampleStart": 16554240,
+     "sampleEnd": 16561920,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 16561920,
+     "sampleEnd": 16571520,
+     "conf": 1
+    },
+    {
+     "word": "Yeah,",
+     "sampleStart": 16571520,
+     "sampleEnd": 16584000,
+     "conf": 0.46,
+     "clamped": true
+    }
+   ],
+   "ln-0070": [
+    {
+     "word": "but",
+     "sampleStart": 16584960,
+     "sampleEnd": 16592640,
+     "conf": 1
+    },
+    {
+     "word": "you're",
+     "sampleStart": 16592640,
+     "sampleEnd": 16600320,
+     "conf": 1
+    },
+    {
+     "word": "kind",
+     "sampleStart": 16600320,
+     "sampleEnd": 16608000,
+     "conf": 0.95
+    },
+    {
+     "word": "of",
+     "sampleStart": 16608000,
+     "sampleEnd": 16612800,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 16612800,
+     "sampleEnd": 16624320,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 16624320,
+     "sampleEnd": 16639680,
+     "conf": 0.99
+    },
+    {
+     "word": "were",
+     "sampleStart": 16639680,
+     "sampleEnd": 16644480,
+     "conf": 0.99
+    },
+    {
+     "word": "kind",
+     "sampleStart": 16644480,
+     "sampleEnd": 16653120,
+     "conf": 1
+    },
+    {
+     "word": "of",
+     "sampleStart": 16653120,
+     "sampleEnd": 16657920,
+     "conf": 1
+    },
+    {
+     "word": "like",
+     "sampleStart": 16657920,
+     "sampleEnd": 16664640,
+     "conf": 1
+    },
+    {
+     "word": "a",
+     "sampleStart": 16664640,
+     "sampleEnd": 16671360,
+     "conf": 1
+    },
+    {
+     "word": "bust",
+     "sampleStart": 16671360,
+     "sampleEnd": 16688640,
+     "conf": 0.93
+    },
+    {
+     "word": "chosen",
+     "sampleStart": 16688640,
+     "sampleEnd": 16704960,
+     "conf": 0.88
+    },
+    {
+     "word": "one",
+     "sampleStart": 16704960,
+     "sampleEnd": 16719360,
+     "conf": 0.97
+    },
+    {
+     "word": "though.",
+     "sampleStart": 16719360,
+     "sampleEnd": 16728000,
+     "conf": 0.68
+    },
+    {
+     "word": "Not",
+     "sampleStart": 16752000,
+     "sampleEnd": 16772160,
+     "conf": 0.66
+    },
+    {
+     "word": "yet,",
+     "sampleStart": 16772160,
+     "sampleEnd": 16784640,
+     "conf": 1
+    },
+    {
+     "word": "though",
+     "sampleStart": 16784640,
+     "sampleEnd": 16813440,
+     "conf": 1
+    },
+    {
+     "word": "Mmm,",
+     "sampleStart": 16834560,
+     "sampleEnd": 16854720,
+     "conf": 0.58
+    },
+    {
+     "word": "look",
+     "sampleStart": 16856640,
+     "sampleEnd": 16870080,
+     "conf": 0.99
+    },
+    {
+     "word": "down",
+     "sampleStart": 16870080,
+     "sampleEnd": 16880640,
+     "conf": 1
+    },
+    {
+     "word": "look",
+     "sampleStart": 16880640,
+     "sampleEnd": 16916160,
+     "conf": 0.81
+    },
+    {
+     "word": "up.",
+     "sampleStart": 16916160,
+     "sampleEnd": 16931520,
+     "conf": 0.99
+    },
+    {
+     "word": "See",
+     "sampleStart": 16944000,
+     "sampleEnd": 16964160,
+     "conf": 0.99
+    },
+    {
+     "word": "where",
+     "sampleStart": 16964160,
+     "sampleEnd": 16969920,
+     "conf": 0.94
+    },
+    {
+     "word": "you",
+     "sampleStart": 16969920,
+     "sampleEnd": 16973760,
+     "conf": 0.8
+    },
+    {
+     "word": "are.",
+     "sampleStart": 16973760,
+     "sampleEnd": 16991040,
+     "conf": 0.92
+    },
+    {
+     "word": "Remember",
+     "sampleStart": 16991040,
+     "sampleEnd": 17011200,
+     "conf": 0.75
+    },
+    {
+     "word": "how",
+     "sampleStart": 17011200,
+     "sampleEnd": 17017920,
+     "conf": 0.93
+    },
+    {
+     "word": "we",
+     "sampleStart": 17017920,
+     "sampleEnd": 17022720,
+     "conf": 0.99
+    },
+    {
+     "word": "got",
+     "sampleStart": 17022720,
+     "sampleEnd": 17028480,
+     "conf": 1
+    },
+    {
+     "word": "here",
+     "sampleStart": 17028480,
+     "sampleEnd": 17045760,
+     "conf": 1
+    },
+    {
+     "word": "All",
+     "sampleStart": 17072640,
+     "sampleEnd": 17092800,
+     "conf": 0.17
+    },
+    {
+     "word": "right",
+     "sampleStart": 17092800,
+     "sampleEnd": 17112960,
+     "conf": 1
+    },
+    {
+     "word": "The",
+     "sampleStart": 17156160,
+     "sampleEnd": 17176320,
+     "conf": 0.95
+    },
+    {
+     "word": "high",
+     "sampleStart": 17176320,
+     "sampleEnd": 17184000,
+     "conf": 0.79
+    },
+    {
+     "word": "tides",
+     "sampleStart": 17184000,
+     "sampleEnd": 17196480,
+     "conf": 0.77
+    },
+    {
+     "word": "coming.",
+     "sampleStart": 17196480,
+     "sampleEnd": 17215680,
+     "conf": 1
+    },
+    {
+     "word": "Yeah,",
+     "sampleStart": 17242560,
+     "sampleEnd": 17262720,
+     "conf": 1
+    },
+    {
+     "word": "she's",
+     "sampleStart": 17262720,
+     "sampleEnd": 17288640,
+     "conf": 0.99
+    },
+    {
+     "word": "probably",
+     "sampleStart": 17288640,
+     "sampleEnd": 17295360,
+     "conf": 0.98
+    },
+    {
+     "word": "gonna",
+     "sampleStart": 17295360,
+     "sampleEnd": 17304000,
+     "conf": 0.96
+    },
+    {
+     "word": "burn",
+     "sampleStart": 17304000,
+     "sampleEnd": 17312640,
+     "conf": 0.99
+    },
+    {
+     "word": "you",
+     "sampleStart": 17312640,
+     "sampleEnd": 17320320,
+     "conf": 0.95
+    },
+    {
+     "word": "to",
+     "sampleStart": 17320320,
+     "sampleEnd": 17328000,
+     "conf": 0.91
+    },
+    {
+     "word": "death",
+     "sampleStart": 17328000,
+     "sampleEnd": 17336640,
+     "conf": 1
+    },
+    {
+     "word": "unless",
+     "sampleStart": 17336640,
+     "sampleEnd": 17350080,
+     "conf": 0.71
+    },
+    {
+     "word": "you",
+     "sampleStart": 17350080,
+     "sampleEnd": 17355840,
+     "conf": 0.69
+    },
+    {
+     "word": "happen",
+     "sampleStart": 17355840,
+     "sampleEnd": 17366400,
+     "conf": 0.13,
+     "clamped": true
+    }
+   ],
+   "ln-0071": [
+    {
+     "word": "teens",
+     "sampleStart": 17368320,
+     "sampleEnd": 17377920,
+     "conf": 0.43
+    }
+   ],
+   "ln-0072": [
+    {
+     "word": "gonna",
+     "sampleStart": 17377920,
+     "sampleEnd": 17387520,
+     "conf": 0.96
+    },
+    {
+     "word": "come",
+     "sampleStart": 17387520,
+     "sampleEnd": 17396160,
+     "conf": 0.99
+    },
+    {
+     "word": "scoop.",
+     "sampleStart": 17396160,
+     "sampleEnd": 17408640,
+     "conf": 0.98
+    },
+    {
+     "word": "Pardon.",
+     "sampleStart": 17413440,
+     "sampleEnd": 17433600,
+     "conf": 0.99
+    },
+    {
+     "word": "Papal",
+     "sampleStart": 17452800,
+     "sampleEnd": 17460480,
+     "conf": 0.3
+    },
+    {
+     "word": "teen",
+     "sampleStart": 17460480,
+     "sampleEnd": 17471040,
+     "conf": 0.38
+    },
+    {
+     "word": "He's",
+     "sampleStart": 17471040,
+     "sampleEnd": 17501760,
+     "conf": 0.56
+    },
+    {
+     "word": "coming",
+     "sampleStart": 17501760,
+     "sampleEnd": 17512320,
+     "conf": 0.96
+    },
+    {
+     "word": "here.",
+     "sampleStart": 17512320,
+     "sampleEnd": 17528640,
+     "conf": 0.98
+    }
+   ],
+   "ln-0073": [
+    {
+     "word": "Mm",
+     "sampleStart": 17534400,
+     "sampleEnd": 17541120,
+     "conf": 0.52
+    },
+    {
+     "word": "-hmm,",
+     "sampleStart": 17541120,
+     "sampleEnd": 17550720,
+     "conf": 0.93
+    },
+    {
+     "word": "Cassidy's",
+     "sampleStart": 17551680,
+     "sampleEnd": 17570880,
+     "conf": 0.42
+    },
+    {
+     "word": "coming,",
+     "sampleStart": 17570880,
+     "sampleEnd": 17576640,
+     "conf": 0.51
+    },
+    {
+     "word": "Scoop,",
+     "sampleStart": 17588160,
+     "sampleEnd": 17594880,
+     "conf": 0.82
+    },
+    {
+     "word": "if",
+     "sampleStart": 17602560,
+     "sampleEnd": 17607360,
+     "conf": 0.91
+    },
+    {
+     "word": "you",
+     "sampleStart": 17607360,
+     "sampleEnd": 17609280,
+     "conf": 1
+    },
+    {
+     "word": "want",
+     "sampleStart": 17609280,
+     "sampleEnd": 17614080,
+     "conf": 0.54
+    },
+    {
+     "word": "to",
+     "sampleStart": 17614080,
+     "sampleEnd": 17620800,
+     "conf": 0.97
+    },
+    {
+     "word": "chill.",
+     "sampleStart": 17620800,
+     "sampleEnd": 17635200,
+     "conf": 0.96
+    }
+   ],
+   "ln-0074": [
+    {
+     "word": "Do",
+     "sampleStart": 17769600,
+     "sampleEnd": 17779200,
+     "conf": 0.94,
+     "clamped": true
+    },
+    {
+     "word": "you",
+     "sampleStart": 17779200,
+     "sampleEnd": 17783040,
+     "conf": 1
+    },
+    {
+     "word": "want",
+     "sampleStart": 17783040,
+     "sampleEnd": 17785920,
+     "conf": 1
+    },
+    {
+     "word": "me",
+     "sampleStart": 17785920,
+     "sampleEnd": 17790720,
+     "conf": 1
+    },
+    {
+     "word": "to",
+     "sampleStart": 17790720,
+     "sampleEnd": 17796480,
+     "conf": 1
+    },
+    {
+     "word": "help",
+     "sampleStart": 17796480,
+     "sampleEnd": 17801280,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 17801280,
+     "sampleEnd": 17808000,
+     "conf": 1
+    },
+    {
+     "word": "out?",
+     "sampleStart": 17808000,
+     "sampleEnd": 17820480,
+     "conf": 1
+    }
+   ],
+   "ln-0075": [
+    {
+     "word": "I",
+     "sampleStart": 17870400,
+     "sampleEnd": 17883840,
+     "conf": 0.72,
+     "clamped": true
+    },
+    {
+     "word": "feel",
+     "sampleStart": 17883840,
+     "sampleEnd": 17887680,
+     "conf": 0.98
+    },
+    {
+     "word": "like",
+     "sampleStart": 17887680,
+     "sampleEnd": 17892480,
+     "conf": 0.99
+    },
+    {
+     "word": "if",
+     "sampleStart": 17892480,
+     "sampleEnd": 17896320,
+     "conf": 0.97
+    },
+    {
+     "word": "I",
+     "sampleStart": 17896320,
+     "sampleEnd": 17902080,
+     "conf": 0.99
+    },
+    {
+     "word": "come",
+     "sampleStart": 17902080,
+     "sampleEnd": 17907840,
+     "conf": 1
+    },
+    {
+     "word": "down",
+     "sampleStart": 17907840,
+     "sampleEnd": 17915520,
+     "conf": 1
+    },
+    {
+     "word": "there,",
+     "sampleStart": 17915520,
+     "sampleEnd": 17923200,
+     "conf": 0.99
+    },
+    {
+     "word": "you're",
+     "sampleStart": 17927040,
+     "sampleEnd": 17930880,
+     "conf": 0.93
+    },
+    {
+     "word": "going",
+     "sampleStart": 17930880,
+     "sampleEnd": 17930880,
+     "conf": 0.38
+    },
+    {
+     "word": "to",
+     "sampleStart": 17930880,
+     "sampleEnd": 17933760,
+     "conf": 1
+    },
+    {
+     "word": "swing",
+     "sampleStart": 17933760,
+     "sampleEnd": 17943360,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 17943360,
+     "sampleEnd": 17950080,
+     "conf": 0.98
+    },
+    {
+     "word": "lightsaber",
+     "sampleStart": 17950080,
+     "sampleEnd": 17962560,
+     "conf": 0.9
+    },
+    {
+     "word": "at",
+     "sampleStart": 17962560,
+     "sampleEnd": 17973120,
+     "conf": 0.99
+    },
+    {
+     "word": "me.",
+     "sampleStart": 17973120,
+     "sampleEnd": 17985120,
+     "conf": 1,
+     "clamped": true
+    }
+   ],
+   "ln-0076": [
+    {
+     "word": "Nope.",
+     "sampleStart": 18144000,
+     "sampleEnd": 18157440,
+     "conf": 0.93,
+     "clamped": true
+    }
+   ],
+   "ln-0077": [
+    {
+     "word": "Swear",
+     "sampleStart": 18220800,
+     "sampleEnd": 18234240,
+     "conf": 0.81,
+     "clamped": true
+    },
+    {
+     "word": "to",
+     "sampleStart": 18234240,
+     "sampleEnd": 18240000,
+     "conf": 1
+    },
+    {
+     "word": "God?",
+     "sampleStart": 18240000,
+     "sampleEnd": 18245760,
+     "conf": 0.84
+    },
+    {
+     "word": "Swear",
+     "sampleStart": 18249600,
+     "sampleEnd": 18254400,
+     "conf": 0.99
+    },
+    {
+     "word": "to",
+     "sampleStart": 18254400,
+     "sampleEnd": 18259200,
+     "conf": 1
+    },
+    {
+     "word": "God.",
+     "sampleStart": 18259200,
+     "sampleEnd": 18267840,
+     "conf": 1
+    }
+   ],
+   "ln-0078": [
+    {
+     "word": "Do",
+     "sampleStart": 18370560,
+     "sampleEnd": 18385920,
+     "conf": 0.99
+    },
+    {
+     "word": "you",
+     "sampleStart": 18385920,
+     "sampleEnd": 18390720,
+     "conf": 1
+    },
+    {
+     "word": "have",
+     "sampleStart": 18390720,
+     "sampleEnd": 18395520,
+     "conf": 1
+    },
+    {
+     "word": "your",
+     "sampleStart": 18395520,
+     "sampleEnd": 18402240,
+     "conf": 1
+    },
+    {
+     "word": "lightsaber",
+     "sampleStart": 18402240,
+     "sampleEnd": 18415680,
+     "conf": 0.99
+    },
+    {
+     "word": "on",
+     "sampleStart": 18415680,
+     "sampleEnd": 18426240,
+     "conf": 1
+    },
+    {
+     "word": "you?",
+     "sampleStart": 18426240,
+     "sampleEnd": 18433920,
+     "conf": 1
+    }
+   ],
+   "ln-0079": [
+    {
+     "word": "No.",
+     "sampleStart": 18528960,
+     "sampleEnd": 18544320,
+     "conf": 0.99
+    }
+   ],
+   "ln-0080": [
+    {
+     "word": "It's",
+     "sampleStart": 18630720,
+     "sampleEnd": 18646080,
+     "conf": 0.95
+    },
+    {
+     "word": "in",
+     "sampleStart": 18646080,
+     "sampleEnd": 18649920,
+     "conf": 0.99
+    },
+    {
+     "word": "the",
+     "sampleStart": 18649920,
+     "sampleEnd": 18657600,
+     "conf": 1
+    },
+    {
+     "word": "lava.",
+     "sampleStart": 18657600,
+     "sampleEnd": 18666240,
+     "conf": 0.99
+    },
+    {
+     "word": "You",
+     "sampleStart": 18679680,
+     "sampleEnd": 18688320,
+     "conf": 0.95
+    },
+    {
+     "word": "promise?",
+     "sampleStart": 18688320,
+     "sampleEnd": 18699840,
+     "conf": 0.97
+    },
+    {
+     "word": "Promise.",
+     "sampleStart": 18715200,
+     "sampleEnd": 18722880,
+     "conf": 0.87
+    },
+    {
+     "word": "OK,",
+     "sampleStart": 18751680,
+     "sampleEnd": 18767040,
+     "conf": 0.22
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 18768960,
+     "sampleEnd": 18774720,
+     "conf": 1
+    },
+    {
+     "word": "going",
+     "sampleStart": 18774720,
+     "sampleEnd": 18777600,
+     "conf": 0.94
+    },
+    {
+     "word": "to",
+     "sampleStart": 18777600,
+     "sampleEnd": 18781440,
+     "conf": 1
+    },
+    {
+     "word": "help",
+     "sampleStart": 18781440,
+     "sampleEnd": 18788160,
+     "conf": 1
+    },
+    {
+     "word": "you",
+     "sampleStart": 18788160,
+     "sampleEnd": 18795840,
+     "conf": 1
+    },
+    {
+     "word": "out.",
+     "sampleStart": 18795840,
+     "sampleEnd": 18806400,
+     "conf": 1
+    },
+    {
+     "word": "OK.",
+     "sampleStart": 18811200,
+     "sampleEnd": 18820800,
+     "conf": 0.82
+    },
+    {
+     "word": "All",
+     "sampleStart": 18828480,
+     "sampleEnd": 18835200,
+     "conf": 0.89
+    },
+    {
+     "word": "right?",
+     "sampleStart": 18835200,
+     "sampleEnd": 18841920,
+     "conf": 1
+    },
+    {
+     "word": "OK.",
+     "sampleStart": 18848640,
+     "sampleEnd": 18858240,
+     "conf": 0.97
+    },
+    {
+     "word": "I'm",
+     "sampleStart": 18875520,
+     "sampleEnd": 18891840,
+     "conf": 0.86
+    },
+    {
+     "word": "gonna",
+     "sampleStart": 18891840,
+     "sampleEnd": 18896640,
+     "conf": 0.82
+    },
+    {
+     "word": "come",
+     "sampleStart": 18896640,
+     "sampleEnd": 18905280,
+     "conf": 0.99
+    },
+    {
+     "word": "reach",
+     "sampleStart": 18905280,
+     "sampleEnd": 18913920,
+     "conf": 0.96
+    },
+    {
+     "word": "for",
+     "sampleStart": 18913920,
+     "sampleEnd": 18921600,
+     "conf": 0.99
+    },
+    {
+     "word": "your",
+     "sampleStart": 18921600,
+     "sampleEnd": 18925440,
+     "conf": 0.99
+    },
+    {
+     "word": "hand,",
+     "sampleStart": 18925440,
+     "sampleEnd": 18933120,
+     "conf": 0.99
+    },
+    {
+     "word": "okay?",
+     "sampleStart": 18936000,
+     "sampleEnd": 18944640,
+     "conf": 0.92
+    }
+   ],
+   "ln-0081": [
+    {
+     "word": "Thank",
+     "sampleStart": 19000320,
+     "sampleEnd": 19016640,
+     "conf": 0.94
+    },
+    {
+     "word": "you",
+     "sampleStart": 19016640,
+     "sampleEnd": 19022400,
+     "conf": 1
+    },
+    {
+     "word": "so",
+     "sampleStart": 19022400,
+     "sampleEnd": 19029120,
+     "conf": 0.99
+    },
+    {
+     "word": "much",
+     "sampleStart": 19029120,
+     "sampleEnd": 19056960,
+     "conf": 1
+    }
+   ]
+  }
+ },
+ "revisionNotes": "v0004 (2026-12-19): the v0002 export (the newer one, with word times, real audio hashes for ln-0018a-i and ln-0071 trimmed so it no longer overlaps Will) with the splits AF_LipSync_v0006 uses: ln-0010a-c and ln-0011a-b (Percy by ear, 2026-12-19) and ln-0050aaa/aab/ab/b. 95 lines, same ids and speakers as AF_LipSync_v0006. New split lines have hash null (it needs the real audio) and splitFrom. Replaces v0003, which was built from the older v0001 and lacked the ln-0018 hashes and word times."
+}

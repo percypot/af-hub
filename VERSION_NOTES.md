@@ -3,7 +3,7 @@
 ## Lip sync (AF_LipSync)
 - v0002 (2026-12-18): built from Soundtrack Source v0002 (that export is not in the hub yet; only v0001 was found on Drive).
 - v0003: no file found on Drive.
-- v0004 (2026-12-19): v0002 with line 50 split to match Soundtrack Source v0001. Liam ln-0010 test: only 1 of 3 closed mouths lands (M in "underestimate" and P in "power" never close; "my" flutters three times).
+- v0004 (2026-12-19): v0002 with line 50 split to match Soundtrack Source v0001. Its mouth shapes come from a real Rhubarb Lip Sync 1.14.0 run on each line's clip (line 18's pieces kept from the by-ear split), as its readme says. Liam ln-0010 test: only 1 of 3 closed mouths lands (M in "underestimate" and P in "power" never close; "my" flutters three times).
 - v0005 (2026-12-19): Liam ln-0010 only. Closed mouth forced on M in "underestimate" (frames 66-68), "my" held closed (frames 71-74), P in "power" closed (frames 83-85). Minimum 3-frame closed holds at 24 fps. Other lines unchanged. To watch: a 2-frame open gap between "underestimate" and "my".
 - v0006 (2026-12-19): the v0005 closed-mouth rule on every line, Liam and Will. Every word with an M, B or P sound has a closed mouth for at least 3 frames at 24 fps (Rhubarb's own closed cue kept where it had one, otherwise forced in at an estimated spot inside the word). Closed-open-closed flutters with an opening under 2 frames merged into one hold unless a vowel shape sits in the opening. ln-0010 split by Percy's ear: ln-0010a Will "have the high ground", ln-0010b Liam "you underestimate my power" (v0005 cues kept), ln-0010c Will "don't try it". ln-0011 split: ln-0011a Liam's scream (end estimated at 66.95 s from the cues), ln-0011b Will "you were the chosen one...". 95 lines. Line times unchanged. Not rendered yet. Built by scripts/build_lipsync_v0006.py.
 - v0001: not found on Drive.
@@ -12,9 +12,11 @@
 - v0001 (2026-12-18): 81 lines with speaker, words and timings. No audio inside.
 - v0002: exists outside the hub (with word timings); not added here.
 - v0003 (2026-12-19): v0001 with every split the lip sync uses, so both list the same 95 line ids and speakers: ln-0010a-c, ln-0011a-b, ln-0018a-i, ln-0050aaa/aab/ab/b. Split lines carry splitFrom and a null hash (the hash needs the real audio). Unsplit lines exactly as v0001.
+- v0004 (2026-12-19): replaces v0003. Built from the newer v0002 export (word times, real audio hashes for ln-0018a-i, ln-0071 trimmed so it no longer overlaps Will) with the same splits as lip sync v0006: ln-0010a-c, ln-0011a-b, ln-0050aaa/aab/ab/b. 95 lines, same ids and speakers as lip sync v0006. New split lines have hash null and splitFrom. The only time difference from lip sync v0006 is ln-0071's end (lip sync still has the untrimmed 362.1 s).
 
 ## Tools
 - Storyboard Study v0.10 and v0.11, Sketchbook Studio v0.5, Screenplay Stage v0.1, Soundtrack Source (unnumbered Drive copy, dated 2026-12-18).
+- 2026-12-19, 95-line versions: Soundtrack Source v3, Storyboard Study v0.12, Sketchbook Studio v0.6, Screenplay Stage v0.2. Each reads the same 95 lines as Source export v0004 and lip sync v0006 and is otherwise unchanged. Each keeps the older version's saved work: Soundtrack Source carries trims and cuts across; the Study and the Stage move anything saved on the old lines 10, 11, 50 (and 18 in the Stage) to one piece and mark it to be checked. Built by scripts/tools_95_lines/. Checked in a simulated browser (jsdom): no script errors, 95 lines listed.
 
 ## Added 2026-12-19 (second release)
 - Locked character art: Liam v05 (model sheet, full body, bust) and Will v01 (full body), taken from the Production Studio V3 starter.
