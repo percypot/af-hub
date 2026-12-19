@@ -19,7 +19,7 @@ GROUPS=[
  ("files/context/project-state/director-review-v10/","Project state","Director Review project save","V10","2026-12-18","Saved project state from Director Review V10 (turns, beats, acts). Load into the V10 build."),
  ("files/renders/liam-ln0010/v0005/","Renders and stills","Liam ln-0010 test","v0005","2026-12-19","Liam ln-0010 rendered with lip sync v0005, and its M/B/P still sheet."),
  ("files/renders/liam-ln0010/v0004/","Renders and stills","Liam ln-0010 test","v0004","2026-12-19","The failing v0004 test: render, contact sheet and timing note."),
- ("files/art/locked-characters/liam/v06/","Locked character art","Liam (locked look)","v06","2026-12-19","Current locked Liam, with the AF cap: the bust and the cap from five angles. Percy confirmed this set on 2026-12-19. Same files as in the round 3 kit."),
+ ("files/art/locked-characters/liam/v06/","Locked character art","Liam (locked look)","v06","2026-12-19","Current locked Liam, with the AF cap: the bust, the cap from five angles, and two mouth sheets (front and angled, shapes A to H and X). Percy confirmed this set on 2026-12-19. The mouth sheets are locked shapes but lean happy, so they need a neutral redraw. Same images as in the round 3 kit."),
  ("files/art/locked-characters/liam/v05/","Locked character art","Liam (outdated look)","v05","2026-12-18","OUTDATED, replaced by v06: this Liam wears the old HAT logo cap. Kept for the record only; don't use it for new art."),
  ("files/art/locked-characters/will/v01/","Locked character art","Will (locked look)","v01","2026-12-18","Locked Will full body."),
  ("files/art/image-rounds/round3-kit/","Image rounds","Round 3 kit","round 3","2026-12-18","Round 3 kit: character turnarounds and poses, mouth sheets A-X, eyes, hands, props, sets."),

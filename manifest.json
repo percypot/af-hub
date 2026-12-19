@@ -4,7 +4,7 @@
  "base_url": "https://af-hub-4at.pages.dev",
  "files_base_url": "https://raw.githubusercontent.com/percypot/af-hub/main",
  "github_repo": "https://github.com/percypot/af-hub",
- "updated": "2026-12-19T12:25:33Z",
+ "updated": "2026-12-19T12:32:23Z",
  "status": {
   "summary": "Lip sync v0009 and Soundtrack Source v0007 share the same 97 lines: line 11 split by Percy's ear, and Will's 'yes' joined into his line 13. All four tools match, and Soundtrack Source v6 can now switch speakers and join lines.",
   "watch": "Not rendered yet. Will comes back at 69.99 s in line 11 where Percy heard about 70.2 s, about 5 frames apart: worth a listen on the first render.",
@@ -17,7 +17,7 @@
   "No raw or full podcast audio, no zips.",
   "Every version kept in its own folder; files are never overwritten."
  ],
- "file_count": 283,
+ "file_count": 285,
  "files": [
   {
    "path": "files/art/boards/2026-12-18/Almost Friday pipeline Soundtrack Source, Storyboard Study, Sketchbook Studio, Screenplay Stage.png",
@@ -2901,7 +2901,7 @@
    "sha256": "573bbbba1b06d883b6b34914c05cd3f4578da8b893da34babfa94161ca501326",
    "mime": "image/jpeg",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v06/P1_liam_cap_5_angles.jpeg",
-   "description": "Current locked Liam, with the AF cap: the bust and the cap from five angles. Percy confirmed this set on 2026-12-19. Same files as in the round 3 kit."
+   "description": "Current locked Liam, with the AF cap: the bust, the cap from five angles, and two mouth sheets (front and angled, shapes A to H and X). Percy confirmed this set on 2026-12-19. The mouth sheets are locked shapes but lean happy, so they need a neutral redraw. Same images as in the round 3 kit."
   },
   {
    "path": "files/art/locked-characters/liam/v06/P2a_liam_bust.jpeg",
@@ -2915,7 +2915,35 @@
    "sha256": "fa0ae2ffcc86abe14d8066169772a98b485beb641413abd6bd9fcf33ad728963",
    "mime": "image/jpeg",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v06/P2a_liam_bust.jpeg",
-   "description": "Current locked Liam, with the AF cap: the bust and the cap from five angles. Percy confirmed this set on 2026-12-19. Same files as in the round 3 kit."
+   "description": "Current locked Liam, with the AF cap: the bust, the cap from five angles, and two mouth sheets (front and angled, shapes A to H and X). Percy confirmed this set on 2026-12-19. The mouth sheets are locked shapes but lean happy, so they need a neutral redraw. Same images as in the round 3 kit."
+  },
+  {
+   "path": "files/art/locked-characters/liam/v06/liam_v06_mouth_sheet_angled.jpeg",
+   "name": "liam_v06_mouth_sheet_angled.jpeg",
+   "section": "Locked character art",
+   "group": "Liam (locked look)",
+   "version": "v06",
+   "date": "2026-12-19",
+   "bytes": 1754446,
+   "size": "1.7 MB",
+   "sha256": "abeae177526f94237e5a35c50da6f74b8795c996eec7f575d003af68a7364b50",
+   "mime": "image/jpeg",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v06/liam_v06_mouth_sheet_angled.jpeg",
+   "description": "Current locked Liam, with the AF cap: the bust, the cap from five angles, and two mouth sheets (front and angled, shapes A to H and X). Percy confirmed this set on 2026-12-19. The mouth sheets are locked shapes but lean happy, so they need a neutral redraw. Same images as in the round 3 kit."
+  },
+  {
+   "path": "files/art/locked-characters/liam/v06/liam_v06_mouth_sheet_front.jpeg",
+   "name": "liam_v06_mouth_sheet_front.jpeg",
+   "section": "Locked character art",
+   "group": "Liam (locked look)",
+   "version": "v06",
+   "date": "2026-12-19",
+   "bytes": 1796719,
+   "size": "1.7 MB",
+   "sha256": "be76c8304447456fa862a18ca3a7d12c19abfdbffd8090c708261a65a13b011a",
+   "mime": "image/jpeg",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v06/liam_v06_mouth_sheet_front.jpeg",
+   "description": "Current locked Liam, with the AF cap: the bust, the cap from five angles, and two mouth sheets (front and angled, shapes A to H and X). Percy confirmed this set on 2026-12-19. The mouth sheets are locked shapes but lean happy, so they need a neutral redraw. Same images as in the round 3 kit."
   },
   {
    "path": "files/art/locked-characters/will/v01/will_v01_full_body.png",
@@ -3998,9 +4026,9 @@
    "group": "Version notes",
    "version": "rolling",
    "date": "2026-12-19",
-   "bytes": 8028,
-   "size": "7.8 KB",
-   "sha256": "f44eda599c053173c8dc1dba0b49a75f6540915d8e32b3d05ed6335e2bdafbec",
+   "bytes": 8873,
+   "size": "8.7 KB",
+   "sha256": "bf3cb8ffd01fd3578397fed840d68b86abf6f27873f56453c4b863b92dbf4b22",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/VERSION_NOTES.md",
    "description": "What changed in each version, and what is left out of the hub."

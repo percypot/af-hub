@@ -35,10 +35,16 @@
 
 ## Locked character art
 - Liam v06 (2026-12-19): the current locked Liam, with the AF cap. Files: P2a_liam_bust.jpeg and P1_liam_cap_5_angles.jpeg, the same files as in the round 3 kit. Percy confirmed this set on 2026-12-19.
+- Liam v06 mouth sheets (2026-12-19): liam_v06_mouth_sheet_front.jpeg (copy of Gemini_Generated_Image_61f073ed63cbf524.jpeg, front on, even jaw) and liam_v06_mouth_sheet_angled.jpeg (copy of Gemini_Generated_Image_61f073ed63cbf524_1.jpeg, turned, uneven jaw). Percy locked both. Status: locked shapes, need neutral redraw (see the art rule below).
 - Liam v05: OUTDATED. It wears the old HAT logo cap. Its files stay in files/art/locked-characters/liam/v05/ for the record, unchanged. Don't use them for new art.
 - The Production Studio V3 starter's locked-art/liam_v05_bust.png is the same outdated HAT-cap Liam.
 - Needs AF cap update (still drawn with the HAT cap), in the round 3 kit: Gemini_Generated_Image_5fa8347a432985e8.jpeg (expression sheet), Gemini_Generated_Image_36367cc4470db290.jpeg (poses: running, sitting, lying down) and Gemini_Generated_Image_36367cc4470db290_1.jpeg (full body). No art has been changed.
 - Checked with the same message and fine as they are: Gemini_Generated_Image_92f2d75c59ce0b6f.jpeg (studio with both hosts) already shows the AF cap. AF Studio BG.jpeg (empty studio), the two mouth sheets (Gemini_Generated_Image_61f073ed63cbf524.jpeg and _1) and the eye sheet (Gemini_Generated_Image_1237b37d431f7b3f (3).jpeg) show no cap.
+
+## Art rule: expressions (Percy, 2026-12-19)
+- Neutral is the default talking face. Liam and Will don't talk while smiling by default.
+- Smiling should be rarer than angry. Use a smiling mouth only on lines marked happy.
+- The locked mouth sheets lean happy: the rest mouth (X) curves up, B and G read as grins, and the open shapes (C, D, E, H) have upturned corners. Still needed: a neutral mouth set with level corners as the default, plus an angry or serious set. No art has been changed yet.
 
 ## Left out of the hub on purpose
 - All raw and full podcast audio (the 07 Audio source files folder), and every zip (contents unzipped where included).
