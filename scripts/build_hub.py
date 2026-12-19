@@ -3,9 +3,11 @@ root, base, fbase = sys.argv[1], sys.argv[2].rstrip('/'), sys.argv[3].rstrip('/'
 MIME={'.json':'application/json','.mp4':'video/mp4','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp','.txt':'text/plain','.html':'text/html','.md':'text/markdown','.js':'text/javascript','.css':'text/css','.py':'text/x-python','.sh':'text/x-shellscript','.bat':'text/plain','.docx':'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
 # (prefix, section, kind, version, date, description)
 GROUPS=[
- ("files/lipsync/v0005/","Project state","Lip sync JSON","v0005","2026-12-19","Current lip sync. Liam ln-0010 fixed: forced closed mouth on M in 'underestimate' and P in 'power', 3-frame closed holds. Other lines same as v0004."),
+ ("files/lipsync/v0006/","Project state","Lip sync JSON","v0006","2026-12-19","Current lip sync. Closed-mouth rule on every line, Liam and Will: every M/B/P word closes for at least 3 frames, flutters merged. ln-0010 split (Will / Liam / Will) and ln-0011 split (Liam's scream / Will). 95 lines."),
+ ("files/lipsync/v0005/","Project state","Lip sync JSON","v0005","2026-12-19","Previous lip sync. Liam ln-0010 fixed: forced closed mouth on M in 'underestimate' and P in 'power', 3-frame closed holds. Other lines same as v0004."),
  ("files/lipsync/v0004/","Project state","Lip sync JSON","v0004","2026-12-19","Previous lip sync. Line 50 split to match Soundtrack Source v0001. ln-0010 closed mouths fail here."),
  ("files/lipsync/v0002/","Project state","Lip sync JSON","v0002","2026-12-18","Earlier lip sync, built from Soundtrack Source v0002."),
+ ("files/soundtrack/v0003/","Project state","Soundtrack Source export","v0003","2026-12-19","Matches lip sync v0006: 95 lines, with the ln-0010, ln-0011, ln-0018 and ln-0050 splits. Split lines have no audio hash. No audio inside."),
  ("files/soundtrack/v0001/","Project state","Soundtrack Source export","v0001","2026-12-18","81 lines with speaker assignments, words and sample timings. No audio inside."),
  ("files/context/project-state/director-review-v10/","Project state","Director Review project save","V10","2026-12-18","Saved project state from Director Review V10 (turns, beats, acts). Load into the V10 build."),
  ("files/renders/liam-ln0010/v0005/","Renders and stills","Liam ln-0010 test","v0005","2026-12-19","Liam ln-0010 rendered with lip sync v0005, and its M/B/P still sheet."),
@@ -46,10 +48,10 @@ for p in paths:
     if ext=='.html': it['open_url']=f"{base}/{q}"
     items.append(it)
 now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-status={"summary":"Lip sync v0005 for Liam line ln-0010 is done.",
- "watch":"A 2-frame mouth opening between 'underestimate' and 'my' (after frame 68, before frame 71) still to check.",
- "pending":"Rhubarb Lip Sync download is waiting on Percy's yes.",
- "next":"Retest the same line, then carry the M/B/P fix to the other lines."}
+status={"summary":"Lip sync v0006 is done: the closed-mouth fix is on every line for Liam and Will, and line 10 is split by speaker.",
+ "watch":"Not rendered yet. 33 spots in fast speech where a 3-frame closure shortened a vowel shape; the scream's end (66.95 s) is an estimate.",
+ "pending":"Soundtrack Source, Screenplay Stage, Storyboard Study and Sketchbook Studio still have their old line lists (81 or 89 lines) and need updating to read 95.",
+ "next":"Render a test line from v0006 on the laptop and watch it."}
 manifest={"hub":"AF Hub","project":"Almost Friday animation test","base_url":base,"files_base_url":fbase,
  "github_repo":"https://github.com/percypot/af-hub","updated":now,"status":status,
  "how_to_read":"Every entry's url is a direct raw download. HTML tools also have open_url, which opens them as a working page.",
