@@ -4,7 +4,7 @@
  "base_url": "https://af-hub-4at.pages.dev",
  "files_base_url": "https://raw.githubusercontent.com/percypot/af-hub/main",
  "github_repo": "https://github.com/percypot/af-hub",
- "updated": "2026-12-19T12:32:23Z",
+ "updated": "2026-12-19T14:22:40Z",
  "status": {
   "summary": "Lip sync v0009 and Soundtrack Source v0007 share the same 97 lines: line 11 split by Percy's ear, and Will's 'yes' joined into his line 13. All four tools match, and Soundtrack Source v6 can now switch speakers and join lines.",
   "watch": "Not rendered yet. Will comes back at 69.99 s in line 11 where Percy heard about 70.2 s, about 5 frames apart: worth a listen on the first render.",
@@ -17,7 +17,7 @@
   "No raw or full podcast audio, no zips.",
   "Every version kept in its own folder; files are never overwritten."
  ],
- "file_count": 285,
+ "file_count": 287,
  "files": [
   {
    "path": "files/art/boards/2026-12-18/Almost Friday pipeline Soundtrack Source, Storyboard Study, Sketchbook Studio, Screenplay Stage.png",
@@ -4032,6 +4032,34 @@
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/VERSION_NOTES.md",
    "description": "What changed in each version, and what is left out of the hub."
+  },
+  {
+   "path": "files/art/mouth-drafts/liam/2026-12-19/05_Liam_mouth_neutral_angled_draft1.jpg",
+   "name": "05_Liam_mouth_neutral_angled_draft1.jpg",
+   "section": "Image rounds",
+   "group": "Liam mouth drafts",
+   "version": "draft1",
+   "date": "2026-12-19",
+   "bytes": 1384339,
+   "size": "1351.9 KB",
+   "sha256": "d47c5c862f4d9cb0f8295ef7e9caa1b6c8a3fba90ed5d1fe2504f20ef2bffc05",
+   "mime": "image/jpeg",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/mouth-drafts/liam/2026-12-19/05_Liam_mouth_neutral_angled_draft1.jpg",
+   "description": "Liam neutral mouth shapes, angled view. Draft for review."
+  },
+  {
+   "path": "files/art/mouth-drafts/liam/2026-12-19/06_Liam_mouth_serious_front_draft1.jpg",
+   "name": "06_Liam_mouth_serious_front_draft1.jpg",
+   "section": "Image rounds",
+   "group": "Liam mouth drafts",
+   "version": "draft1",
+   "date": "2026-12-19",
+   "bytes": 1571465,
+   "size": "1534.6 KB",
+   "sha256": "e16136b63c338b8c1d294c147511fe239996c2546c4288eb1f641cda07f85c25",
+   "mime": "image/jpeg",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/mouth-drafts/liam/2026-12-19/06_Liam_mouth_serious_front_draft1.jpg",
+   "description": "Liam serious mouth shapes, front view. Draft for review."
   }
  ]
 }
