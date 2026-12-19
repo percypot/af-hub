@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soundtrack Source v4</title>
+<meta name="claude:search" content="A cream-coloured audio line editor for one podcast skit. Every spoken line of the full 6:39 recording sits on a strip with its speaker, times and words. Load the audio to hear each line, trim its edges, cut a stumble, split or join lines, and undo. A small timeline editor in the style of Audacity.">
+<meta name="claude:search" content="A calm cream page for an audio workspace that so far holds one thing: a strip of every spoken line of a clip in order. Each line card shows who speaks, a small sound wave with its start and end times, and the words. A thin two-lane timeline above shows where each speaker talks. Each line has a play button, and the chosen line shows below at a larger size with handles to trim its start and end. A clip loader at the top plays the real audio file in the browser. Like a transcript timeline or a dialogue strip. You can also drag across a stretch inside the line, such as a stumble or a cough, and cut it out; cut stretches show dashed and greyed, Play skips them, and each can be put back. The page title and the three section headings, Clip, Line strip and Selected line, sit centred on one spine with their descriptions, with a faint grey line dividing each section. A line can also be split into two lines at a point you click, and joined back. Undo and Redo buttons step back and forward through every edit, and edits save in the browser so a reload keeps them.">
+<style>
+:root{color-scheme:light;--bg:#f3efe4;--card:#fdfcfa;--line:#dcd8cd;--ink:#1a171e;--dim:#7a746c;--faint:#b4afa9;--liam:#d29a2e;--will:#4a86c5;--serif:Georgia,"Times New Roman",serif;--sans:Inter,"Segoe UI",system-ui,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--serif);overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:40px 24px 64px}
+h1{font:700 52px/1.05 var(--serif);margin:0;text-align:center}
+hr.div{border:0;border-top:1px solid #e4dfd3;margin:32px 0}
+h2{font:700 26px/1.2 var(--serif);margin:0 0 6px;text-align:center}
+.what{color:var(--dim);margin:0 auto 4px;max-width:70ch;text-align:center}
+.sample{color:var(--faint);font-size:13px;margin:0 auto 18px;max-width:70ch;text-align:center}
+.track{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;align-items:center;margin-bottom:14px}
+.track span{font-size:13px;color:var(--dim);text-align:right}
+.lane{position:relative;height:16px;background:var(--card);border:1px solid var(--line);border-radius:3px}
+.lane i{position:absolute;top:2px;bottom:2px;border-radius:2px;cursor:pointer;opacity:.75}
+.lane i.on{opacity:1;outline:2px solid var(--ink);outline-offset:1px}
+.times{grid-column:2;display:flex;justify-content:space-between;font-size:13px;color:var(--faint)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scroll-padding:2px}
+.card{flex:0 0 230px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.play{width:36px;height:36px;border-radius:50%;border:1px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0;flex:none}
+.play:hover{background:var(--bg)}
+.play.on{background:var(--ink);color:var(--card)}
+.play:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.play svg{width:14px;height:14px;fill:currentColor}
+.rt{display:flex;align-items:center;gap:8px}
+.big{margin-top:0}
+.clip{margin-bottom:0}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;min-height:120px;background:var(--card);border:1px dashed #cfc9bb;border-radius:6px;padding:14px 16px}
+.drop.over{border-color:var(--ink);border-style:solid}
+.drop button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--card);font:600 14px var(--sans);cursor:pointer}
+.drop button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.finfo{font-size:15px;color:var(--dim)}
+.finfo b{font-weight:400;color:var(--ink)}
+.warn{color:#a33a33}
+.bigbox{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.bighead{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.bighead .play{width:48px;height:48px}
+.bighead .play svg{width:18px;height:18px}
+.bigtitle{font-size:17px}
+.hist{display:flex;gap:8px}
+.hist button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:var(--card);color:var(--ink);font:600 13px var(--sans);cursor:pointer}
+.hist button:disabled{opacity:.35;cursor:default}
+.hist button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.savenote{text-align:center;font-size:13px;color:var(--faint);margin:10px 0 0}
+.clock{margin-left:auto;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}
+#bigwave{height:130px}
+.ruler{display:flex;justify-content:space-between;font-size:13px;color:var(--faint);margin-top:4px;font-variant-numeric:tabular-nums}
+.bigwords{margin-top:10px;font-size:16px}
+#bigwave{touch-action:none}
+.trim{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:15px;font-variant-numeric:tabular-nums}
+.trim .was{color:var(--faint);font-size:13px}
+.trim button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--ink);background:var(--card);color:var(--ink);font:600 13px var(--sans);cursor:pointer}
+.trim button[hidden]{display:none}
+.trim .cutbtn{background:var(--ink);color:var(--card)}
+.cuts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:8px;font-size:14px;font-variant-numeric:tabular-nums}
+.cuts:empty{display:none}
+.cuts span{display:inline-flex;align-items:center;gap:8px;background:var(--bg);border:1px dashed #b4afa9;border-radius:999px;padding:2px 4px 2px 12px}
+.cuts button{min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--ink);background:var(--card);color:var(--ink);font:600 12px var(--sans);cursor:pointer}
+.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.card.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.num{font-size:13px;color:var(--dim)}
+.who{font:600 13px var(--sans);color:#fff;padding:2px 10px;border-radius:999px}
+.who.LIAM{background:var(--liam)}.who.WILL{background:var(--will)}
+canvas{display:block;width:100%;height:40px}
+.tm{font-size:13px;color:var(--dim);margin:6px 0 6px;font-variant-numeric:tabular-nums}
+.tm b{font-weight:400;color:var(--faint)}
+.words{font-size:15px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.over{font-size:13px;color:var(--dim);margin-top:6px}
+.nav{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.nav button{min-height:44px;min-width:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--card);color:var(--ink);font:600 14px var(--sans);cursor:pointer}
+.nav button:hover{background:var(--bg)}
+.nav button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.nav .pos{font-size:14px;color:var(--dim);margin:0 10px}
+.tg{all:unset;display:inline-grid;place-items:center;width:28px;height:28px;margin-left:8px;border-radius:50%;cursor:pointer;color:var(--dim);font:14px var(--sans);vertical-align:middle;transition:transform .15s}
+.tg:hover{background:var(--card)}.tg:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.tg[aria-expanded=true]{transform:rotate(90deg)}
+.info[hidden]{display:none}.info{margin-top:6px}
+.lk{flex:0 0 18px;align-self:center;margin:0 -12px;border-top:2px solid var(--ink)}.lk.g{border-top:2px dotted var(--dim)}
+.card[draggable=true]{cursor:grab}.card.drag{opacity:.4}.card.db{box-shadow:-6px 0 0 -2px var(--ink)}.card.da{box-shadow:6px 0 0 -2px var(--ink)}
+.ord{margin-top:6px}.ord button{background:var(--ink)!important;color:var(--card)!important}
+.exbox{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:8px}
+.exbox button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--card);font:600 14px var(--sans);cursor:pointer}
+.exbox button:disabled{opacity:.35;cursor:default}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Soundtrack Source</h1>
+<hr class="div">
+<section class="clip" aria-labelledby="cl">
+  <h2 id="cl">Clip</h2>
+  <p class="what">Load the skit's audio so Play plays the real sound and the waves show the real recording.</p>
+  <p class="sample">Load Video_Project_18m4a.wav. It stays in your browser.</p>
+  <div class="drop" id="drop"><button id="pick">Choose audio file</button><span class="finfo" id="finfo">or drop it here. No file loaded yet.</span><input type="file" id="file" accept="audio/*,video/*" hidden></div>
+</section>
+<hr class="div">
+<section aria-labelledby="ls">
+  <h2 id="ls">Line strip</h2>
+  <p class="what">Every line of the skit in order, with who says it, its times and its words. Drag a card, or press Shift with the arrow keys, to move a line. A link between two cards is solid black where that order is locked and grey dotted where it is not. Lock order confirms the new order.</p>
+  <p class="sample">98 lines from a local Whisper pass, times tightened against the recording, not yet checked by ear. Lines 10, 11, 18 and 50 are split into short lines to match lip sync v7 and Source export v0005; lines 10, 11 and 18 were split by ear.</p>
+  <div class="track" id="track">
+    <span>Liam</span><div class="lane" id="laneLIAM"></div>
+    <span>Will</span><div class="lane" id="laneWILL"></div>
+    <div class="times" id="times"></div>
+  </div>
+  <div class="strip" id="strip"></div>
+  <div class="nav"><button id="prev" aria-label="Previous line">Previous</button><span class="pos" id="pos"></span><button id="next" aria-label="Next line">Next</button></div>
+  <div class="nav ord"><span class="pos" id="ordst"></span><button id="lockbtn" hidden>Lock order</button></div>
+</section>
+<hr class="div">
+<section class="big" aria-labelledby="bl">
+  <h2 id="bl">Selected line</h2>
+  <p class="what">Drag the two dark handles to trim. Drag across the wave and press Cut this stretch to skip a stumble. Click a point and press Split line here to make two lines; Join back undoes it. Undo, Redo and Ctrl+Z cover every edit, and edits save in this browser.</p>
+  <p class="sample" id="bignote">No audio is loaded yet, so Play only moves the red line across the wave at the line's real length.</p>
+  <div class="bigbox">
+    <div class="bighead"><button class="play" id="bigplay" aria-label="Play"></button><span class="bigtitle" id="bigtitle"></span><span class="clock" id="clock"></span><span class="hist"><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button></span></div>
+    <canvas id="bigwave"></canvas>
+    <div class="ruler"><span id="rs"></span><span id="re"></span></div>
+    <div class="trim"><span>Start <b id="ts"></b></span><span>End <b id="te"></b></span><span class="was" id="was"></span><button id="cutbtn" class="cutbtn" hidden>Cut this stretch</button><button id="splitbtn" class="cutbtn" hidden>Split line here</button><button id="joinbtn" hidden>Join back into one line</button><button id="reset" hidden>Reset this line</button></div>
+    <div class="cuts" id="cuts" aria-label="Cut stretches"></div>
+    <div class="bigwords" id="bigwords"></div>
+  </div>
+  <p class="savenote" id="savenote" role="status"></p>
+</section>
+<hr class="div">
+<section aria-labelledby="ex">
+  <h2 id="ex">Export</h2>
+  <p class="what">Saves the lines in their current order for the Storyboard Study: an ID, speaker, words, sample range and a hash of the real audio for each. It needs the audio loaded.</p>
+  <div class="exbox"><button id="exbtn" disabled>Export lines</button><span class="finfo" id="exst">Load the audio first.</span></div>
+</section>
+</main>
+<script>
+{
+const L=[{"id":"L001","s":0.0,"e":1.12,"spk":"LIAM","text":"Alright, we can do mine.","w":[],"x":false},{"id":"L002","s":2.5,"e":8.9,"spk":"LIAM","text":"Okay, wait, let me let me grab something for real quick. Okay, you are","w":[],"x":false},{"id":"L003","s":8.9,"e":18.75,"spk":"LIAM","text":"Obi -Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith. Okay, I'm Anakin. You're Obi. Okay,","w":[],"x":false},{"id":"L004","s":19.2,"e":21.0,"spk":"WILL","text":"ready? Yep.","w":[],"x":false},{"id":"L005","s":21.0,"e":35.5,"spk":"WILL","text":"Your new empire don't make me kill you. Anakin my allegiance is to the Republic to democracy if you're not with me then you're my enemy only a Sith deals in absolutes I will do what I must you","w":[],"x":false},{"id":"L006","s":35.5,"e":39.2,"spk":"LIAM","text":"will try I","w":[],"x":false},{"id":"L007","s":39.2,"e":51.4,"spk":"WILL","text":"have failed you Anakin I have failed you Anakin Chancellor Palpatine is evil from my point of view the Jedi are evil then you are lost this","w":[],"x":false},{"id":"L008","s":51.4,"e":54.4,"spk":"LIAM","text":"is the for you my master it's","w":[],"x":false},{"id":"L009","s":54.4,"e":56.8,"spk":"WILL","text":"over Anakin I","w":[],"x":false},{"id":"L010a","s":56.8,"e":58.33333,"spk":"WILL","text":"have the high ground","w":[],"x":false},{"id":"L010b","s":58.33333,"e":60.66,"spk":"LIAM","text":"you underestimate my power","w":[],"x":false},{"id":"L010c","s":60.66,"e":62.7,"spk":"WILL","text":"don't try it","w":[],"x":false},{"id":"L011a","s":62.7,"e":66.7,"spk":"LIAM","text":"(scream)","w":[],"x":false},{"id":"L011b","s":66.7,"e":68.97,"spk":"WILL","text":"you were the chosen one","w":[],"x":false},{"id":"L011c","s":68.97,"e":69.99,"spk":"LIAM","text":"what","w":[],"x":false},{"id":"L011d","s":69.99,"e":72.6,"spk":"WILL","text":"you were the chosen one","w":[],"x":false},{"id":"L011e","s":72.6,"e":74.9,"spk":"LIAM","text":"fuck really wait wait","w":[],"x":false},{"id":"L012","s":74.9,"e":75.5,"spk":"LIAM","text":"yes","w":[],"x":false},{"id":"L013","s":75.5,"e":82.4,"spk":"WILL","text":"it was said that you would destroy the Sith not join them You were to bring balance to the force not to leave it in darkness","w":[],"x":false},{"id":"L014","s":82.4,"e":82.8,"spk":"LIAM","text":"Fuck","w":[],"x":false},{"id":"L015","s":82.8,"e":84.8,"spk":"WILL","text":"What?","w":[],"x":false},{"id":"L016","s":84.8,"e":90.8,"spk":"LIAM","text":"I'm the chosen one. Yes. Oh fuck. I was Cut those kids up like an hour ago.","w":[],"x":false},{"id":"L017","s":90.8,"e":92.25,"spk":"LIAM","text":"Oh","w":[],"x":false},{"id":"L018a","s":92.6,"e":99.05,"spk":"LIAM","text":"Okay, um Fuck wish I knew that okay. Well, okay cool. I'm down to be the chosen one. I'll go back.","w":[],"x":false},{"id":"L018b","s":99.05,"e":100.89,"spk":"WILL","text":"No, it's too It's far too late.","w":[],"x":false},{"id":"L018c","s":100.89,"e":102.38,"spk":"LIAM","text":"No, it's not. I'm the chosen one. Let me come back.","w":[],"x":false},{"id":"L018d","s":102.38,"e":103.5,"spk":"WILL","text":"You can't","w":[],"x":false},{"id":"L018e","s":103.5,"e":116.88,"spk":"LIAM","text":"well I can just do me a favor Uh, people are gonna - there's some stuff in my past I just did, uh, and people would come out and talk about it, it's none of it's true. I didn't cut, like, 12 kids in half.","w":[],"x":false},{"id":"L018f","s":116.88,"e":118.52,"spk":"WILL","text":"You cut 12 kids in half?","w":[],"x":false},{"id":"L018g","s":118.52,"e":121.67,"spk":"LIAM","text":"Well, yes, yes, and I sewed their bodies back together.","w":[],"x":false},{"id":"L018h","s":121.67,"e":122.94,"spk":"WILL","text":"Why'd you sew them back together?","w":[],"x":false},{"id":"L018i","s":122.94,"e":126.74,"spk":"LIAM","text":"Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like.","w":[],"x":false},{"id":"L019","s":128.9,"e":130.24,"spk":"WILL","text":"I made my little puppets.","w":[],"x":false},{"id":"L020","s":131.4,"e":132.8,"spk":"LIAM","text":"But I didn't know I was the chosen one, I was pissed","w":[],"x":false},{"id":"L021","s":132.8,"e":135.2,"spk":"WILL","text":"at it. You're about - you're gonna bleed out and die here. No,","w":[],"x":false},{"id":"L022","s":135.2,"e":135.5,"spk":"LIAM","text":"dude.","w":[],"x":false},{"id":"L023","s":135.5,"e":145.53,"spk":"WILL","text":"No, you think this is this is too far gone. I think I'll be alright. No, you have set the Jedi back Centuries you have given the Sith the upper hand. Yeah, I mean we're fucked","w":[],"x":false},{"id":"L024","s":146.1,"e":149.2,"spk":"LIAM","text":"Did you guys like vote me as the chosen one or like how does that work?","w":[],"x":false},{"id":"L025","s":149.2,"e":157.3,"spk":"WILL","text":"It's I'm just flattered I don't know it. Yes the council. Well, there was some pushback you who pushed back. I don't care But like who pushed back on it","w":[],"x":false},{"id":"L026","s":157.3,"e":159.4,"spk":"WILL","text":"mace Windu didn't","w":[],"x":false},{"id":"L027","s":159.4,"e":160.2,"spk":"LIAM","text":"mace windu","w":[],"x":false},{"id":"L028","s":160.2,"e":164.4,"spk":"WILL","text":"didn't see you as Just, what, careful.","w":[],"x":false},{"id":"L029","s":164.4,"e":168.7,"spk":"LIAM","text":"Nothing, no, I think it's cool. I think he deserves a spot in the high council.","w":[],"x":false},{"id":"L030","s":168.7,"e":175.2,"spk":"LIAM","text":"So Mace Windo, okay, the janitor of the fucking high council did like my shit. He's got purple lightsaber, who gives a shit? He's","w":[],"x":false},{"id":"L031","s":175.2,"e":175.7,"spk":"WILL","text":"extremely","w":[],"x":false},{"id":"L032","s":175.7,"e":176.4,"spk":"LIAM","text":"talented.","w":[],"x":false},{"id":"L033","s":176.4,"e":177.7,"spk":"WILL","text":"He was kind of the main one.","w":[],"x":false},{"id":"L034","s":177.7,"e":179.79,"spk":"LIAM","text":"That was the main one. And we need unanimous. So everyone else?","w":[],"x":false},{"id":"L035","s":179.9,"e":183.1,"spk":"WILL","text":"It wasn't really, you can kind of feel the force, you can kind of feel the","w":[],"x":false},{"id":"L036","s":183.1,"e":183.86,"spk":"LIAM","text":"- What did Yoda say?","w":[],"x":false},{"id":"L037","s":184.0,"e":194.7,"spk":"WILL","text":"What? What did Yoda say? Like, I don't know, I don't give a fuck, I'm just curious. Yoda sees potential in everyone and he saw high potential with you. What did he say, like exactly? I came to him and I said I think that I think that you were very powerful","w":[],"x":false},{"id":"L038","s":194.7,"e":195.2,"spk":"LIAM","text":"I set the","w":[],"x":false},{"id":"L039","s":195.2,"e":198.7,"spk":"WILL","text":"scene what like how did you guys start talking about read the council? This is after mace had","w":[],"x":false},{"id":"L040","s":198.7,"e":199.5,"spk":"LIAM","text":"pushed back.","w":[],"x":false},{"id":"L041","s":199.5,"e":208.9,"spk":"WILL","text":"So where are you sitting in my chair my seat? You've seen it Yeah, Yoda sitting in his seat. You've seen it. No, actually he hologrammed in for this. Oh shit Really cuz it was about you he was","w":[],"x":false},{"id":"L042","s":208.9,"e":209.4,"spk":"LIAM","text":"busy, but","w":[],"x":false},{"id":"L043","s":209.4,"e":213.2,"spk":"WILL","text":"he knew that you yeah, we're the topic of discussion This","w":[],"x":false},{"id":"L044","s":213.2,"e":213.9,"spk":"LIAM","text":"is so crazy and","w":[],"x":false},{"id":"L045","s":213.9,"e":218.5,"spk":"WILL","text":"I told him I told him I wanted to elevate you to the next level","w":[],"x":false},{"id":"L046","s":218.5,"e":222.9,"spk":"LIAM","text":"Mace pushback, bro. Wait real quick. Just want you to know that needs a lot to me. Of","w":[],"x":false},{"id":"L047","s":222.9,"e":230.2,"spk":"WILL","text":"course I mean you deserve it Yoda. I told him everything I told him about your training the force would you say though? What so","w":[],"x":false},{"id":"L048","s":230.2,"e":231.5,"spk":"LIAM","text":"like I'm good and shit. Yeah","w":[],"x":false},{"id":"L049","s":231.5,"e":242.4,"spk":"WILL","text":"I said that you clearly have a lot of drive to like you have passion I can see the force you're kind of an antenna for the force and I think you feel that too. You know that","w":[],"x":false},{"id":"L050aaa","s":242.4,"e":243.327,"spk":"WILL","text":"You shouldn't","w":[],"x":false},{"id":"L050aab","s":243.327,"e":243.565,"spk":"WILL","text":"have","w":[],"x":false},{"id":"L050ab","s":243.565,"e":244.845,"spk":"WILL","text":"to take that from","w":[],"x":false},{"id":"L050b","s":244.845,"e":247.7,"spk":"WILL","text":"me and Yoda said he agreed and he","w":[],"x":true},{"id":"L051","s":246.7,"e":247.7,"spk":"LIAM","text":"wanted to yes","w":[],"x":false},{"id":"L052","s":247.7,"e":255.53,"spk":"WILL","text":"But he said he wanted to see it out. Okay, but again now you are legless and armless and with a guard like the big head Say the big wrinkly forehead say","w":[],"x":false},{"id":"L053","s":256.9,"e":257.64,"spk":"WILL","text":"He","w":[],"x":false},{"id":"L054","s":258.6,"e":265.6,"spk":"WILL","text":"O's out all that stuff from remember when he was going to","w":[],"x":false},{"id":"L055","s":265.6,"e":282.3,"spk":"WILL","text":"Tattooine oh and the desert Came out to be true Like like all of it like everything you heard oh Yeah, like literally everything you heard was true. I could see it I can't I've known the guy for 20 years. He's doing that the whole time.","w":[],"x":false},{"id":"L056","s":282.3,"e":288.27,"spk":"LIAM","text":"He's like mad weird around Padme Like mad weird really yeah, I like hugging her and shit for like a little bit too long","w":[],"x":false},{"id":"L057","s":289.5,"e":294.61,"spk":"LIAM","text":"Well damn dude. I don't even know what to say. Thank you though. Thank you for like going to bat for me. It's too late.","w":[],"x":false},{"id":"L058","s":296.2,"e":298.3,"spk":"LIAM","text":"I Don't think so. Yeah, I think I'm chosen one still. What","w":[],"x":false},{"id":"L059","s":298.3,"e":299.0,"spk":"WILL","text":"are you gonna do?","w":[],"x":false},{"id":"L060","s":299.0,"e":299.7,"spk":"LIAM","text":"You have one arm","w":[],"x":false},{"id":"L061","s":299.7,"e":300.4,"spk":"WILL","text":"robot","w":[],"x":false},{"id":"L062","s":300.4,"e":306.18,"spk":"LIAM","text":"arm robot arm already had a robot arm two robot arms fine with me Actually, I still have an arm with me.","w":[],"x":false},{"id":"L063","s":307.2,"e":308.24,"spk":"LIAM","text":"I I lost my legs.","w":[],"x":false},{"id":"L064","s":309.8,"e":313.69,"spk":"LIAM","text":"Yeah, legs are gone. This actually might be a good thing, low -key.","w":[],"x":false},{"id":"L065","s":313.9,"e":326.17,"spk":"WILL","text":"I don't think so. This isn't like when basketball players, they tear their ACL, they say they're going to come back stronger. I don't think this is like that. I think this is like for sure it's like career ending. Sorry, I'm just like","w":[],"x":false},{"id":"L066","s":326.4,"e":329.5,"spk":"LIAM","text":"fucking Yoda thinks I'm the chosen","w":[],"x":false},{"id":"L067","s":329.5,"e":335.1,"spk":"WILL","text":"one. I know, it's cool. I mean, I've been in your shoes. I remember when Qui -Gon Jinn spoke up for","w":[],"x":false},{"id":"L068","s":335.1,"e":340.06,"spk":"LIAM","text":"me. That's different though, because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one","w":[],"x":false},{"id":"L069","s":343.0,"e":345.5,"spk":"LIAM","text":"You're good you killed Darth Maul good for you Yeah,","w":[],"x":false},{"id":"L070","s":345.5,"e":361.8,"spk":"WILL","text":"but you're kind of like you were kind of like a bust chosen one though. Not yet, though Mmm, look down look up. See where you are. Remember how we got here All right The high tides coming. Yeah, she's probably gonna burn you to death unless you happen","w":[],"x":false},{"id":"L071","s":361.8,"e":362.0,"spk":"LIAM","text":"teens","w":[],"x":false},{"id":"L072","s":362.0,"e":365.3,"spk":"WILL","text":"gonna come scoop. Pardon. Papal teen He's coming here.","w":[],"x":false},{"id":"L073","s":365.3,"e":368.76,"spk":"LIAM","text":"Mm -hmm, Cassidy's coming, Scoop, if you want to chill.","w":[],"x":false},{"id":"L074","s":370.2,"e":371.37,"spk":"WILL","text":"Do you want me to help you out?","w":[],"x":false},{"id":"L075","s":372.3,"e":374.69,"spk":"WILL","text":"I feel like if I come down there, you're going to swing the lightsaber at me.","w":[],"x":false},{"id":"L076","s":378.0,"e":378.39,"spk":"WILL","text":"Nope.","w":[],"x":false},{"id":"L077","s":379.6,"e":380.77,"spk":"WILL","text":"Swear to God? Swear to God.","w":[],"x":false},{"id":"L078","s":382.7,"e":384.15,"spk":"WILL","text":"Do you have your lightsaber on you?","w":[],"x":false},{"id":"L079","s":386.0,"e":386.46,"spk":"WILL","text":"No.","w":[],"x":false},{"id":"L080","s":388.1,"e":394.86,"spk":"WILL","text":"It's in the lava. You promise? Promise. OK, I'm going to help you out. OK. All right? OK. I'm gonna come reach for your hand, okay?","w":[],"x":false},{"id":"L081","s":395.8,"e":398.72,"spk":"WILL","text":"Thank you so much","w":[],"x":false}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const name={LIAM:'Liam',WILL:'Will'}, col={LIAM:'#d29a2e',WILL:'#4a86c5'};
+const dur=Math.ceil(L[L.length-1].e/5)*5;
+let cur=0, playing=-1, pt0=0, ph=0, raf=0, ac=null, buf=null, node=null, pk=null; const PPS=200;
+const PLAY='<svg viewBox="0 0 14 14"><path d="M3 1.5v11l9.5-5.5z"/></svg>', STOP='<svg viewBox="0 0 14 14"><rect x="2.5" y="2.5" width="9" height="9" rx="1"/></svg>';
+let cards=[], blocks=[], audioName='';
+const nextMap=()=>{ const m={}; L.forEach((l,i)=>{ if(i<L.length-1) m[l.id]=L[i+1].id; }); return m; };
+let locked=nextMap();
+const isLocked=i=>locked[L[i-1].id]===L[i].id;
+const lk=i=>`<i class="lk${isLocked(i)?'':' g'}" title="${isLocked(i)?'Order locked':'Order not locked yet'}"></i>`;
+function ordState(){ const n=L.filter((l,i)=>i&&!isLocked(i)).length; $('ordst').textContent=n?`${n} link${n>1?'s':''} not locked yet`:'Order locked'; $('lockbtn').hidden=!n; if(buf) exReady(); }
+function moveLine(from,to){ if(to===from||to===from+1||to<0||to>L.length) return; if(playing!==-1) stop(); save('move'); const [m]=L.splice(from,1); L.splice(to>from?to-1:to,0,m); build(); drawWaves(); pick(L.indexOf(m),true); }
+function wireDnD(){ let from=-1; cards.forEach((c,i)=>{ c.ondragstart=e=>{ from=i; c.classList.add('drag'); e.dataTransfer.effectAllowed='move'; e.dataTransfer.setData('text/plain',String(i)); }; c.ondragend=()=>{ from=-1; cards.forEach(x=>x.classList.remove('drag','db','da')); }; c.ondragover=e=>{ if(from<0) return; e.preventDefault(); const r=c.getBoundingClientRect(), after=e.clientX>r.left+r.width/2; cards.forEach(x=>x.classList.remove('db','da')); if(i!==from) c.classList.add(after?'da':'db'); c.dataset.after=after?1:0; }; c.ondrop=e=>{ e.preventDefault(); if(from<0||i===from) return; const to=i+(c.dataset.after==='1'?1:0), f=from; from=-1; moveLine(f,to); }; }); }
+
+$('times').innerHTML=[0,.25,.5,.75,1].map(f=>{ const t=Math.round(f*dur); return `<span>${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}</span>`; }).join('');
+
+function wave(c,l,i,S=l.s,E=l.e){ const r=c.getBoundingClientRect(), d=devicePixelRatio||1; c.width=r.width*d; c.height=r.height*d; const g=c.getContext('2d'); g.setTransform(d,0,0,d,0,0);
+  let seed=11+i*131; const rnd=()=>((seed=(seed*16807)%2147483647)/2147483647); const w=r.width,h=r.height;
+  if(pk){ g.fillStyle=col[l.spk]; g.globalAlpha=.9; for(let x=0;x<w;x+=2){ const a0=Math.floor((S+x/w*(E-S))*PPS), a1=Math.max(a0+1,Math.floor((S+(x+2)/w*(E-S))*PPS)); let m=0; for(let k=a0;k<a1&&k<pk.length;k++) m=Math.max(m,pk[k]); const a=Math.min(1,m); g.fillRect(x,h/2-a*h/2,1.5,Math.max(1,a*h)); } g.globalAlpha=1; return; }
+  g.fillStyle=col[l.spk]; for(let x=0;x<w;x+=3){ const t=S+x/w*(E-S); const on=l.w.some(p=>t>=p[0]&&t<=p[1]); const a=on?(.3+.65*rnd()):(.04+.05*rnd()); g.globalAlpha=on?.9:.4; g.fillRect(x,h/2-a*h/2,2,Math.max(1,a*h)); } g.globalAlpha=1; }
+function cardWave(i){ const c=cards[i].querySelector('canvas'), l=L[i]; wave(c,l,i); if(!l.cuts.length) return; const r=c.getBoundingClientRect(), g=c.getContext('2d'); g.fillStyle='rgba(253,252,250,.82)'; l.cuts.forEach(k=>{ const a=(k[0]-l.s)/(l.e-l.s)*r.width, b=(k[1]-l.s)/(l.e-l.s)*r.width; g.fillRect(a,0,b-a,r.height); g.fillStyle='#7a746c'; g.fillRect(a,r.height/2-.5,b-a,1); g.fillStyle='rgba(253,252,250,.82)'; }); }
+function build(){ $('strip').innerHTML=L.map((l,i)=>`${i?lk(i):''}<div class="card" draggable="true" tabindex="0" data-i="${i}" aria-label="Line ${i+1}, ${name[l.spk]}"><div class="top"><span class="num">Line ${i+1}</span><span class="rt"><span class="who ${l.spk}">${name[l.spk]}</span><button class="play" data-p="${i}" aria-label="Play line ${i+1}">${PLAY}</button></span></div><canvas></canvas><div class="tm">${tmHTML(l)}</div><div class="words">${esc(l.text)}</div>${l.x?'<div class="over">Overlaps the other speaker</div>':''}</div>`).join('');
+  ['LIAM','WILL'].forEach(s=>{ $('lane'+s).innerHTML=L.map((l,i)=>l.spk===s?`<i data-i="${i}" title="Line ${i+1}" style="left:${l.s/dur*100}%;width:${Math.max(.4,(l.e-l.s)/dur*100)}%;background:${col[s]}"></i>`:'').join(''); });
+  cards=[...document.querySelectorAll('.card')]; blocks=[...document.querySelectorAll('.lane i')];
+  cards.forEach(c=>{ c.onclick=e=>{ if(e.target.closest('[data-p]')) return; pick(+c.dataset.i,true); }; c.onkeydown=e=>{ if(e.key==='Enter'&&e.target===c){ e.preventDefault(); pick(+c.dataset.i,true); } }; });
+  document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>play(+b.dataset.p));
+  blocks.forEach(b=>b.onclick=()=>pick(+b.dataset.i,true)); ordState(); wireDnD(); }
+function drawWaves(){ cards.forEach((c,i)=>cardWave(i)); drawBig(); }
+let bv=null, dragH=null;
+L.forEach(l=>{ l.os=l.s; l.oe=l.e; l.cuts=[]; });
+let sel=null, selA=null, spl=null, hist=[], fut=[];
+const snap=lab=>({lab, cur, lk:{...locked}, L:L.map(o=>[o,o.s,o.e,o.cuts.map(c=>c.slice())])});
+const KEY='af-soundtrack-source-full-v3', BASE=L.map(l=>l.id).join('|'), OLDKEY='af-soundtrack-source-full-v1', OLDS=[['af-soundtrack-source-full-v2',"L001|L002|L003|L004|L005|L006|L007|L008|L009|L010a|L010b|L010c|L011a|L011b|L012|L013|L014|L015|L016|L017|L018a|L018b|L018c|L018d|L018e|L018f|L018g|L018h|L018i|L019|L020|L021|L022|L023|L024|L025|L026|L027|L028|L029|L030|L031|L032|L033|L034|L035|L036|L037|L038|L039|L040|L041|L042|L043|L044|L045|L046|L047|L048|L049|L050aaa|L050aab|L050ab|L050b|L051|L052|L053|L054|L055|L056|L057|L058|L059|L060|L061|L062|L063|L064|L065|L066|L067|L068|L069|L070|L071|L072|L073|L074|L075|L076|L077|L078|L079|L080|L081",'95-line'],['af-soundtrack-source-full-v1',"L001|L002|L003|L004|L005|L006|L007|L008|L009|L010|L011|L012|L013|L014|L015|L016|L017|L018|L019|L020|L021|L022|L023|L024|L025|L026|L027|L028|L029|L030|L031|L032|L033|L034|L035|L036|L037|L038|L039|L040|L041|L042|L043|L044|L045|L046|L047|L048|L049|L050|L051|L052|L053|L054|L055|L056|L057|L058|L059|L060|L061|L062|L063|L064|L065|L066|L067|L068|L069|L070|L071|L072|L073|L074|L075|L076|L077|L078|L079|L080|L081",'81-line']];
+function ser(o){ return {id:o.id,s:o.s,e:o.e,os:o.os,oe:o.oe,spk:o.spk,x:o.x,text:o.text,w:o.w,cuts:o.cuts,j:o.joined?ser(o.joined):null}; }
+function persist(){ try{ localStorage.setItem(KEY,JSON.stringify({base:BASE,at:Date.now(),lk:locked,L:L.map(ser)})); $('savenote').textContent='Saved in this browser at '+new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+'.'; }catch(e){ $('savenote').textContent='This page could not save in this browser, so edits will be lost on reload.'; } }
+function migrateOld(){ try{ if(localStorage.getItem(KEY)) return false; let d=null, from=''; for(const [k,b,nm] of OLDS){ const x=JSON.parse(localStorage.getItem(k)||'null'); if(x&&x.base===b&&Array.isArray(x.L)){ d=x; from=nm; break; } } if(!d) return false; const by={}; d.L.forEach(x=>{ by[x.id]=x; }); let n=0; const dropped=[]; d.L.forEach(x=>{ const edited=Math.abs(x.s-x.os)>.004||Math.abs(x.e-x.oe)>.004||(x.cuts&&x.cuts.length); if(!edited) return; const l=L.find(o=>o.id===x.id); if(!l){ dropped.push(x.id); return; } if(Math.abs(l.os-x.os)>.004||Math.abs(l.oe-x.oe)>.004){ dropped.push(x.id); return; } l.s=x.s; l.e=x.e; l.cuts=(x.cuts||[]).map(c=>c.slice()); n++; }); persist(); $('savenote').textContent='This is the 98-line version. '+(n?n+' trimmed or cut line'+(n>1?'s':'')+' carried over from the '+from+' version. ':'')+(dropped.length?'Not carried over (these lines are now split or retimed): '+dropped.join(', ')+'. ':'')+'The '+from+' version keeps its own saved edits.'; return true; }catch(e){ return false; } } function revive(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||'null'); if(!d||d.base!==BASE||!Array.isArray(d.L)) return false; const memo={}; const de=x=>{ if(memo[x.id]) return memo[x.id]; const o={id:x.id,s:x.s,e:x.e,os:x.os,oe:x.oe,spk:x.spk,x:x.x,text:x.text,w:x.w,cuts:x.cuts||[]}; memo[x.id]=o; if(x.j) o.joined=de(x.j); return o; }; const n=d.L.map(de); L.length=0; n.forEach(o=>L.push(o)); if(d.lk) locked=d.lk; $('savenote').textContent='Your saved edits from '+new Date(d.at).toLocaleString([], {day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})+' are back. Undo history starts fresh after a reload.'; return true; }catch(e){ return false; } }
+function save(lab){ setTimeout(persist,0); hist.push(snap(lab)); if(hist.length>200) hist.shift(); fut=[]; histBtns(); }
+function histBtns(){ const u=$('undo'), r=$('redo'); if(!u) return; u.disabled=!hist.length; r.disabled=!fut.length; u.textContent=hist.length?'Undo '+hist[hist.length-1].lab:'Undo'; r.textContent=fut.length?'Redo '+fut[fut.length-1].lab:'Redo'; }
+function restore(x){ setTimeout(persist,0); if(playing!==-1) stop(); if(x.lk) locked={...x.lk}; L.length=0; x.L.forEach(([o,S,E,C])=>{ o.s=S; o.e=E; o.cuts=C.map(c=>c.slice()); L.push(o); }); sel=null; spl=null; build(); drawWaves(); pick(Math.min(x.cur,L.length-1),true); histBtns(); }
+function undo(){ if(!hist.length) return; const x=hist.pop(); fut.push(snap(x.lab)); restore(x); }
+function redo(){ if(!fut.length) return; const x=fut.pop(); hist.push(snap(x.lab)); restore(x); }
+const keeps=l=>{ const k=[]; let t=l.s; l.cuts.forEach(c=>{ if(c[0]>t) k.push([t,c[0]]); t=Math.max(t,c[1]); }); if(l.e>t) k.push([t,l.e]); return k; };
+const kept=l=>keeps(l).reduce((a,k)=>a+k[1]-k[0],0);
+const srcAt=(l,p)=>{ for(const k of keeps(l)){ const n=k[1]-k[0]; if(p<=n) return k[0]+p; p-=n; } return l.e; };
+const cutLen=l=>l.cuts.reduce((a,c)=>a+c[1]-c[0],0);
+const maxT=()=>buf?buf.duration:L[L.length-1].e+5;
+function setView(){ const l=L[cur], a=Math.min(l.os,l.s), b=Math.max(l.oe,l.e), pad=Math.max(.6,(b-a)*.3); bv={s:Math.max(0,a-pad), e:Math.min(maxT(),b+pad)}; }
+const tx=(t,w)=>(t-bv.s)/(bv.e-bv.s)*w;
+function drawBig(){ const c=$('bigwave'), l=L[cur]; if(!bv) setView(); wave(c,l,cur,bv.s,bv.e); const r=c.getBoundingClientRect(), g=c.getContext('2d'), w=r.width, hh=r.height;
+  const x1=tx(l.s,w), x2=tx(l.e,w); g.fillStyle='rgba(243,239,228,.78)'; g.fillRect(0,0,x1,hh); g.fillRect(x2,0,w-x2,hh);
+  l.cuts.forEach(k=>{ const a=tx(k[0],w), b=tx(k[1],w); g.fillStyle='rgba(243,239,228,.85)'; g.fillRect(a,0,b-a,hh); g.strokeStyle='#7a746c'; g.setLineDash([4,3]); g.lineWidth=1; g.strokeRect(a+.5,.5,b-a-1,hh-1); g.setLineDash([]); g.fillStyle='#7a746c'; g.font='12px Georgia,serif'; g.textAlign='center'; if(b-a>28) g.fillText('cut',(a+b)/2,14); });
+  if(sel){ const a=tx(sel[0],w), b=tx(sel[1],w); g.fillStyle='rgba(26,23,30,.14)'; g.fillRect(a,0,b-a,hh); g.fillStyle='#1a171e'; g.fillRect(a,0,1,hh); g.fillRect(b-1,0,1,hh); }
+  if(spl!=null){ const x=tx(spl,w); g.strokeStyle='#1a171e'; g.lineWidth=2; g.setLineDash([6,4]); g.beginPath(); g.moveTo(x,0); g.lineTo(x,hh); g.stroke(); g.setLineDash([]); g.fillStyle='#1a171e'; g.beginPath(); g.moveTo(x-6,0); g.lineTo(x+6,0); g.lineTo(x,8); g.fill(); }
+  if(playing===cur){ const x=tx(srcAt(l,ph),w);  g.fillStyle='#c24740'; g.fillRect(x,0,2,hh); }
+  g.fillStyle='#1a171e'; [x1,x2].forEach(x=>{ g.fillRect(x-1,0,2,hh); g.fillRect(x-5,hh/2-14,10,28); }); g.fillStyle='#fdfcfa'; [x1,x2].forEach(x=>{ g.fillRect(x-1.5,hh/2-7,1,14); g.fillRect(x+.5,hh/2-7,1,14); }); }
+const tmHTML=l=>`${l.s.toFixed(2)} to ${l.e.toFixed(2)} s <b>· ${kept(l).toFixed(1)} s${l.cuts.length?', '+l.cuts.length+' cut':''}</b>`;
+function trimInfo(){ const l=L[cur], ch=Math.abs(l.s-l.os)>.004||Math.abs(l.e-l.oe)>.004||l.cuts.length>0; $('cutbtn').hidden=!sel; $('splitbtn').hidden=spl==null; if(spl!=null) $('splitbtn').textContent=`Split line here (at ${spl.toFixed(2)} s)`; $('joinbtn').hidden=!(l.joined&&L.filter(x=>x.joined===l.joined).length===2); if(sel) $('cutbtn').textContent=`Cut this stretch (${(sel[1]-sel[0]).toFixed(2)} s)`; $('cuts').innerHTML=l.cuts.map((k,j)=>`<span>Cut ${k[0].toFixed(2)} to ${k[1].toFixed(2)} s<button data-u="${j}" aria-label="Put back cut ${j+1}">Put back</button></span>`).join(''); $('cuts').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{ save('put back'); L[cur].cuts.splice(+b.dataset.u,1); afterTrim(cur); }); $('ts').textContent=l.s.toFixed(2)+' s'; $('te').textContent=l.e.toFixed(2)+' s'; $('was').textContent=(Math.abs(l.s-l.os)>.004||Math.abs(l.e-l.oe)>.004)?`was ${l.os.toFixed(2)} to ${l.oe.toFixed(2)} s`:''; $('reset').hidden=!ch; $('rs').textContent=bv.s.toFixed(2)+' s'; $('re').textContent=bv.e.toFixed(2)+' s'; }
+function afterTrim(i){ const l=L[i], cd=cards[i]; l.cuts=l.cuts.map(k=>[Math.max(k[0],l.s),Math.min(k[1],l.e)]).filter(k=>k[1]-k[0]>.02); cd.querySelector('.tm').innerHTML=tmHTML(l); cardWave(i); const b=blocks.find(x=>+x.dataset.i===i); if(b){ b.style.left=l.s/dur*100+'%'; b.style.width=Math.max(.4,(l.e-l.s)/dur*100)+'%'; } trimInfo(); clock(); drawBig(); }
+{ const c=$('bigwave'); const near=e=>{ const r=c.getBoundingClientRect(), x=e.clientX-r.left, l=L[cur]; const d1=Math.abs(x-tx(l.s,r.width)), d2=Math.abs(x-tx(l.e,r.width)); return Math.min(d1,d2)<14?(d1<=d2?'s':'e'):null; };
+  const tAt=e=>{ const r=c.getBoundingClientRect(); return bv.s+Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*(bv.e-bv.s); };
+  c.addEventListener('pointerdown',e=>{ const k=near(e), l=L[cur]; if(playing!==-1) stop(); spl=null; if(k){ dragH=k; sel=null; save('trim'); } else { const t=tAt(e); if(t<l.s||t>l.e){ sel=null; afterTrim(cur); return; } dragH='sel'; selA=t; sel=null; } c.setPointerCapture(e.pointerId); e.preventDefault(); afterTrim(cur); });
+  c.addEventListener('pointermove',e=>{ if(!dragH){ const t=tAt(e), l=L[cur]; c.style.cursor=near(e)?'ew-resize':(t>=l.s&&t<=l.e?'text':'default'); return; }
+    if(dragH==='sel'){ const l=L[cur], t=Math.max(l.s,Math.min(l.e,tAt(e))); sel=[Math.min(selA,t),Math.max(selA,t)]; if(sel[1]-sel[0]<.03) sel=null; spl=null; trimInfo(); drawBig(); return; } const r=c.getBoundingClientRect(), l=L[cur]; let t=bv.s+Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*(bv.e-bv.s); if(dragH==='s') l.s=Math.max(0,Math.min(t,l.e-.1)); else l.e=Math.min(maxT(),Math.max(t,l.s+.1)); afterTrim(cur); });
+  const end=()=>{ if(!dragH) return; const was=dragH; dragH=null; if(was==='s'||was==='e'){ setTimeout(persist,0); const t=hist[hist.length-1], en=t&&t.L.find(z=>z[0]===L[cur]); if(en&&Math.abs(en[1]-L[cur].s)<1e-6&&Math.abs(en[2]-L[cur].e)<1e-6){ hist.pop(); histBtns(); } } if(was==='sel'&&!sel){ const l=L[cur]; spl=(selA-l.s>=.1&&l.e-selA>=.1)?selA:null; } if(was!=='sel') setView(); afterTrim(cur); }; c.addEventListener('pointerup',end); c.addEventListener('pointercancel',end); }
+$('reset').onclick=()=>{ save('reset'); const l=L[cur]; l.s=l.os; l.e=l.oe; l.cuts=[]; sel=null; setView(); afterTrim(cur); };
+function splitWords(l,t){ const ws=l.text.split(/\s+/).filter(Boolean); let n; if(l.w.length===ws.length&&ws.length) n=l.w.filter(p=>(p[0]+p[1])/2<t).length; else n=Math.round(ws.length*(t-l.s)/(l.e-l.s)); n=Math.max(0,Math.min(ws.length,n)); return [ws.slice(0,n).join(' '),ws.slice(n).join(' ')]; }
+$('splitbtn').onclick=()=>{ const l=L[cur], t=spl; if(t==null) return; save('split'); if(playing!==-1) stop(); const [ta,tb]=splitWords(l,t), root=l.joined||l;
+  const mk=(S,E,txt,suf)=>({id:l.id+suf, s:S, e:E, os:S, oe:E, spk:l.spk, x:l.x, text:txt, w:l.w.filter(p=>(p[0]+p[1])/2>=S&&(p[0]+p[1])/2<E), cuts:l.cuts.map(k=>[Math.max(k[0],S),Math.min(k[1],E)]).filter(k=>k[1]-k[0]>.02), joined:l, src:l});
+  const a=mk(l.s,t,ta,'a'), b=mk(t,l.e,tb,'b'); L.splice(cur,1,a,b); spl=null; build(); drawWaves(); pick(cur,true); };
+$('joinbtn').onclick=()=>{ const l=L[cur], o=l.joined; if(!o) return; const j=L.findIndex(x=>x.joined===o); if(j<0||L[j+1]?.joined!==o) return; if(playing!==-1) stop(); save('join'); L.splice(j,2,o); build(); drawWaves(); pick(j,true); };
+$('cutbtn').onclick=()=>{ const l=L[cur]; if(!sel) return; save('cut'); if(playing!==-1) stop(); const all=[...l.cuts,sel].sort((a,b)=>a[0]-b[0]), m=[]; all.forEach(k=>{ const p=m[m.length-1]; if(p&&k[0]<=p[1]+.01) p[1]=Math.max(p[1],k[1]); else m.push([k[0],k[1]]); }); l.cuts=m; sel=null; if(kept(l)<.1){ l.cuts.pop(); } afterTrim(cur); };
+function showBig(){ const l=L[cur]; sel=null; spl=null; $('bigtitle').innerHTML=`Line ${cur+1} · <span class="who ${l.spk}">${name[l.spk]}</span>`; $('bigwords').textContent=l.text; setView(); trimInfo(); clock(); drawBig(); }
+function clock(){ const l=L[cur], t=playing===cur?ph:0; $('clock').textContent=`${srcAt(l,t).toFixed(2)} s · ${t.toFixed(1)} of ${kept(l).toFixed(1)} s`; }
+function setBtns(){ document.querySelectorAll('[data-p]').forEach(b=>{ const on=+b.dataset.p===playing; b.classList.toggle('on',on); b.innerHTML=on?STOP:PLAY; b.setAttribute('aria-label',(on?'Stop line ':'Play line ')+(+b.dataset.p+1)); }); const on=playing===cur; $('bigplay').classList.toggle('on',on); $('bigplay').innerHTML=on?STOP:PLAY; $('bigplay').setAttribute('aria-label',on?'Stop':'Play'); }
+function stop(){ playing=-1; ph=0; cancelAnimationFrame(raf); if(node){ node.forEach(n=>{ n.onended=null; try{n.stop()}catch(e){} }); node=null; } setBtns(); clock(); drawBig(); }
+function play(i){ if(playing===i){ stop(); return; } cancelAnimationFrame(raf); pick(i,true); playing=i; ph=0; setBtns(); const l=L[i];
+  const now=()=>buf?ac.currentTime:performance.now()/1000;
+  const total=kept(l);
+  if(buf){ ac.resume(); node=[]; let at=ac.currentTime+.03; pt0=at; keeps(l).forEach(k=>{ const n=ac.createBufferSource(); n.buffer=buf; n.connect(ac.destination); n.start(at,k[0],k[1]-k[0]); at+=k[1]-k[0]; node.push(n); }); node[node.length-1].onended=()=>{ if(playing===i) stop(); }; } else pt0=now();
+  const step=()=>{ ph=Math.max(0,now()-pt0); if(ph>=total){ stop(); return; } clock(); drawBig(); raf=requestAnimationFrame(step); }; raf=requestAnimationFrame(step); }
+function pick(i,scroll){ cur=Math.max(0,Math.min(L.length-1,i)); cards.forEach((c,j)=>c.classList.toggle('on',j===cur)); blocks.forEach(b=>b.classList.toggle('on',+b.dataset.i===cur)); $('pos').textContent=`Line ${cur+1} of ${L.length}`; if(playing!==-1&&playing!==cur) stop(); showBig(); setBtns(); if(scroll) cards[cur].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'}); }
+$('bigplay').onclick=()=>play(cur);
+async function load(f){ stop(); $('finfo').textContent='Reading '+f.name+' ...';
+  try{ ac=ac||new (window.AudioContext||window.webkitAudioContext)(); const b=await ac.decodeAudioData(await f.arrayBuffer());
+    const ch=[...Array(b.numberOfChannels)].map((_,c)=>b.getChannelData(c)), win=Math.floor(b.sampleRate/PPS), n=Math.ceil(b.length/win); const p=new Float32Array(n); let top=0;
+    for(let k=0;k<n;k++){ let m=0; const e=Math.min(b.length,(k+1)*win); for(let s=k*win;s<e;s+=4) for(const c of ch){ const v=Math.abs(c[s]); if(v>m) m=v; } p[k]=m; if(m>top) top=m; }
+    for(let k=0;k<n;k++) p[k]=p[k]/(top||1);
+    buf=b; pk=p; audioName=f.name; exReady(); const last=L[L.length-1].e, short=b.duration<last-0.5;
+    $('finfo').innerHTML=`<b>${esc(f.name)}</b> · ${b.duration.toFixed(1)} s · ${b.numberOfChannels===1?'mono':b.numberOfChannels+' channels'} · ${b.sampleRate} Hz`+(short?` <span class="warn">This file is shorter than the lines (${last.toFixed(1)} s), so it may not be the right one.</span>`:'');
+    $('bignote').textContent='Play plays this line from your file. The red line shows where you are.'; setView(); trimInfo(); drawWaves(); }
+  catch(e){ $('finfo').innerHTML='<span class="warn">This browser could not read that file. An m4a, mp3 or wav usually works.</span>'; } }
+$('pick').onclick=()=>$('file').click();
+$('file').onchange=()=>{ const f=$('file').files[0]; if(f) load(f); };
+const dz=$('drop'); dz.ondragover=e=>{ e.preventDefault(); dz.classList.add('over'); }; dz.ondragleave=()=>dz.classList.remove('over'); dz.ondrop=e=>{ e.preventDefault(); dz.classList.remove('over'); const f=e.dataTransfer.files[0]; if(f) load(f); };
+$('prev').onclick=()=>pick(cur-1,true); $('next').onclick=()=>pick(cur+1,true);
+$('undo').onclick=undo; $('redo').onclick=redo;
+addEventListener('keydown',e=>{ if(e.shiftKey&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){ e.preventDefault(); moveLine(cur,e.key==='ArrowRight'?cur+2:cur-1); return; } if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){ e.preventDefault(); e.shiftKey?redo():undo(); return; } if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='y'){ e.preventDefault(); redo(); return; } if(e.key==='ArrowRight'){e.preventDefault();pick(cur+1,true);} if(e.key==='ArrowLeft'){e.preventDefault();pick(cur-1,true);} });
+const ro=new ResizeObserver(drawWaves); ro.observe($('strip')); ro.observe($('bigwave'));
+if(!revive()&&!migrateOld()) $('savenote').textContent='Your edits will save in this browser as you make them.';
+const allLocked=()=>L.every((l,i)=>i===0||isLocked(i));
+function exReady(){ $('exbtn').disabled=false; $('exst').textContent=L.length+' lines ready. '+(allLocked()?'Order locked.':'Order not locked yet, and the file will say so.'); }
+async function lineHash(l){ const rate=buf.sampleRate, ch=[...Array(buf.numberOfChannels)].map((_,c)=>buf.getChannelData(c)), segs=keeps(l).map(k=>[Math.round(k[0]*rate),Math.round(k[1]*rate)]); let n=0; segs.forEach(g=>n+=g[1]-g[0]); const enc=new TextEncoder().encode(l.spk+'|'+l.text+'|'), body=new Int16Array(n*ch.length); let o=0; segs.forEach(g=>{ for(let s=g[0];s<g[1];s++) for(let c=0;c<ch.length;c++){ const v=Math.max(-1,Math.min(1,ch[c][s]||0)); body[o++]=v<0?v*32768:v*32767; } }); const all=new Uint8Array(enc.length+body.byteLength); all.set(enc,0); all.set(new Uint8Array(body.buffer),enc.length); const h=await crypto.subtle.digest('SHA-256',all); return [...new Uint8Array(h)].slice(0,5).map(b=>b.toString(16).padStart(2,'0')).join(''); }
+async function exportLines(){ const rate=buf.sampleRate, lines=[]; $('exst').textContent='Hashing the audio ...';
+  for(let i=0;i<L.length;i++){ const l=L[i]; lines.push({id:l.id.replace(/^L(\d+)(.*)$/,(m,d,t)=>'ln-'+d.padStart(4,'0')+t), content:{speaker:l.spk,words:l.text,audio:{sampleStart:Math.round(l.s*rate),sampleEnd:Math.round(l.e*rate),cuts:l.cuts.map(k=>[Math.round(k[0]*rate),Math.round(k[1]*rate)])}}, hash:await lineHash(l), derived:{start:+l.s.toFixed(3),end:+l.e.toFixed(3),wordTimesRef:null}, order:{index:i,state:(i===0||isLocked(i))?'black_solid':'grey_dotted'}}); if(i%8===7) await new Promise(r=>setTimeout(r)); }
+  let v=1; try{ v=(+localStorage.getItem(KEY+'-exp')||Math.max(5,+localStorage.getItem('af-soundtrack-source-full-v2-exp')||0,+localStorage.getItem(OLDKEY+'-exp')||0))+1; localStorage.setItem(KEY+'-exp',v); }catch(e){}
+  const out={model:'af-shared-model',modelVersion:'0.1',sample:false,project:{id:'almost-friday-rots',title:'Almost Friday: Revenge of the Sith sketch'},source:{version:v,audioFile:audioName,sampleRate:rate,orderState:allLocked()?'black_solid':'grey_dotted'},matching:{primary:'lineId',fallback:'fuzzyContent',fuzzyThreshold:0.8},lines}, txt=JSON.stringify(out,null,1), name='AF_SoundtrackSource_v'+String(v).padStart(4,'0')+'.json';
+  let dl=null; try{ dl=await claude.use('downloads'); }catch(e){}
+  if(dl){ await dl.save({filename:name,data:txt}); } else { const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'})); a.download=name; a.click(); }
+  $('exst').textContent='Exported '+lines.length+' lines as '+name+'. '+(allLocked()?'Order locked.':'Order not locked yet.'); }
+$('exbtn').onclick=async()=>{ $('exbtn').disabled=true; try{ await exportLines(); }catch(e){ $('exst').textContent=(e&&e.code==='declined')?'Save cancelled.':'Export did not finish: '+((e&&e.message)||e); } $('exbtn').disabled=false; };
+$('lockbtn').onclick=()=>{ save('lock'); locked=nextMap(); build(); drawWaves(); pick(cur,false); };
+document.querySelectorAll('main section').forEach(sec=>{ const h=sec.querySelector('h2'), ps=[...sec.querySelectorAll('.what,.sample:not(#bignote)')]; if(!h||!ps.length) return; const box=document.createElement('div'); box.className='info'; box.hidden=true; ps.forEach(p=>box.appendChild(p)); h.after(box); const b=document.createElement('button'); b.type='button'; b.className='tg'; b.textContent='\u25B8'; b.setAttribute('aria-expanded','false'); b.setAttribute('aria-label','About '+h.textContent); b.onclick=()=>{ const o=box.hidden; box.hidden=!o; b.setAttribute('aria-expanded',String(o)); }; h.appendChild(b); });
+build(); pick(0,false);
+}
+</script>
+</body>
+</html>

@@ -3,11 +3,13 @@ root, base, fbase = sys.argv[1], sys.argv[2].rstrip('/'), sys.argv[3].rstrip('/'
 MIME={'.json':'application/json','.mp4':'video/mp4','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp','.txt':'text/plain','.html':'text/html','.md':'text/markdown','.js':'text/javascript','.css':'text/css','.py':'text/x-python','.sh':'text/x-shellscript','.bat':'text/plain','.docx':'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
 # (prefix, section, kind, version, date, description)
 GROUPS=[
- ("files/lipsync/v0006/","Project state","Lip sync JSON","v0006","2026-12-19","Current lip sync. Closed-mouth rule on every line, Liam and Will: every M/B/P word closes for at least 3 frames, flutters merged. ln-0010 split (Will / Liam / Will) and ln-0011 split (Liam's scream / Will). 95 lines."),
+ ("files/lipsync/v0007/","Project state","Lip sync JSON","v0007","2026-12-19","Current lip sync. As v0006, plus line 11 split by Percy's ear into Liam's scream, Will, Liam's 'what', Will, Liam (ln-0011a to e), and ln-0071 trimmed to match the Source. 98 lines."),
+ ("files/lipsync/v0006/","Project state","Lip sync JSON","v0006","2026-12-19","Previous lip sync. Closed-mouth rule on every line, Liam and Will: every M/B/P word closes for at least 3 frames, flutters merged. ln-0010 split (Will / Liam / Will) and ln-0011 split (Liam's scream / Will). 95 lines."),
  ("files/lipsync/v0005/","Project state","Lip sync JSON","v0005","2026-12-19","Previous lip sync. Liam ln-0010 fixed: forced closed mouth on M in 'underestimate' and P in 'power', 3-frame closed holds. Other lines same as v0004."),
  ("files/lipsync/v0004/","Project state","Lip sync JSON","v0004","2026-12-19","Previous lip sync. Line 50 split to match Soundtrack Source v0001. ln-0010 closed mouths fail here."),
  ("files/lipsync/v0002/","Project state","Lip sync JSON","v0002","2026-12-18","Earlier lip sync, built from Soundtrack Source v0002."),
- ("files/soundtrack/v0004/","Project state","Soundtrack Source export","v0004","2026-12-19","Current Source export, matching lip sync v0006: 95 lines with the ln-0010, ln-0011, ln-0018 and ln-0050 splits. Built from the newer v0002 export, so it keeps word times and the real audio hashes for ln-0018a-i. New split lines have no audio hash. No audio inside."),
+ ("files/soundtrack/v0005/","Project state","Soundtrack Source export","v0005","2026-12-19","Current Source export, matching lip sync v0007 line for line: 98 lines, v0004 with line 11 split by Percy's ear into five pieces. New split lines have no audio hash. No audio inside."),
+ ("files/soundtrack/v0004/","Project state","Soundtrack Source export","v0004","2026-12-19","Previous Source export, matching lip sync v0006: 95 lines with the ln-0010, ln-0011, ln-0018 and ln-0050 splits. Built from the newer v0002 export, so it keeps word times and the real audio hashes for ln-0018a-i. New split lines have no audio hash. No audio inside."),
  ("files/soundtrack/v0003/","Project state","Soundtrack Source export","v0003","2026-12-19","Superseded by v0004 the same day: built from the older v0001, so it lacks word times and the ln-0018 hashes. Same 95 line ids and speakers."),
  ("files/soundtrack/v0001/","Project state","Soundtrack Source export","v0001","2026-12-18","81 lines with speaker assignments, words and sample timings. No audio inside."),
  ("files/context/project-state/director-review-v10/","Project state","Director Review project save","V10","2026-12-18","Saved project state from Director Review V10 (turns, beats, acts). Load into the V10 build."),
@@ -19,14 +21,18 @@ GROUPS=[
  ("files/art/image-rounds/round2-star-wars-cutaways/","Image rounds","Round 2 cutaways","round 2","2026-12-18","Round 2: Star Wars cutaway shots (unzipped)."),
  ("files/art/image-rounds/round1-all-shots/","Image rounds","Round 1 shots","round 1","2026-12-18","Round 1: all storyboard shots by beat and shot number, plus the V10 project file (unzipped)."),
  ("files/art/boards/","Image rounds","Planning board","2026-12-18","2026-12-18","One-page boards: the pipeline and the plan."),
- ("files/tools/storyboard-study/v0.12/","Tools and builds","Storyboard Study","v0.12","2026-12-19","Latest Storyboard Study: 95 lines from Soundtrack Source v0004. Shots made for the old lines 10, 11 and 50 move to a piece and are marked 'line changed'."),
+ ("files/tools/storyboard-study/v0.13/","Tools and builds","Storyboard Study","v0.13","2026-12-19","Latest Storyboard Study: 98 lines from Soundtrack Source v0005. Shots made for the old lines 10, 11 and 50 move to a piece and are marked 'line changed'."),
+ ("files/tools/storyboard-study/v0.12/","Tools and builds","Storyboard Study","v0.12","2026-12-19","Previous Storyboard Study: 95 lines from Soundtrack Source v0004. Shots made for the old lines 10, 11 and 50 move to a piece and are marked 'line changed'."),
  ("files/tools/storyboard-study/v0.11/","Tools and builds","Storyboard Study","v0.11","2026-12-19","Previous Storyboard Study build (89 lines)."),
  ("files/tools/storyboard-study/v0.10/","Tools and builds","Storyboard Study","v0.10","2026-12-19","Previous Storyboard Study build."),
- ("files/tools/sketchbook-studio/v0.6/","Tools and builds","Sketchbook Studio","v0.6","2026-12-19","Latest Sketchbook Studio: lip sync v0006 built in, 95 lines."),
+ ("files/tools/sketchbook-studio/v0.7/","Tools and builds","Sketchbook Studio","v0.7","2026-12-19","Latest Sketchbook Studio: lip sync v0007 built in, 98 lines."),
+ ("files/tools/sketchbook-studio/v0.6/","Tools and builds","Sketchbook Studio","v0.6","2026-12-19","Previous Sketchbook Studio: lip sync v0006 built in, 95 lines."),
  ("files/tools/sketchbook-studio/v0.5/","Tools and builds","Sketchbook Studio","v0.5","2026-12-18","Previous Sketchbook Studio build (89 lines, lip sync v0002)."),
- ("files/tools/screenplay-stage/v0.2/","Tools and builds","Screenplay Stage","v0.2","2026-12-19","Latest Screenplay Stage: 95 lines from Soundtrack Source v0004, labelled by line ID (10a, 10b...). Saved shots on split lines move to a piece with a note."),
+ ("files/tools/screenplay-stage/v0.3/","Tools and builds","Screenplay Stage","v0.3","2026-12-19","Latest Screenplay Stage: 98 lines from Soundtrack Source v0005, labelled by line ID (10a, 10b...). Saved shots on split lines move to a piece with a note."),
+ ("files/tools/screenplay-stage/v0.2/","Tools and builds","Screenplay Stage","v0.2","2026-12-19","Previous Screenplay Stage: 95 lines from Soundtrack Source v0004, labelled by line ID (10a, 10b...). Saved shots on split lines move to a piece with a note."),
  ("files/tools/screenplay-stage/v0.1/","Tools and builds","Screenplay Stage","v0.1","2026-12-18","Previous Screenplay Stage build (81 lines)."),
- ("files/tools/soundtrack-source/v3/","Tools and builds","Soundtrack Source","v3","2026-12-19","Latest Soundtrack Source: 95 lines matching Source export v0004. Saved trims and cuts from the 81-line version carry over, except on lines that are now split."),
+ ("files/tools/soundtrack-source/v4/","Tools and builds","Soundtrack Source","v4","2026-12-19","Latest Soundtrack Source: 98 lines matching Source export v0005. Saved trims and cuts from the 95-line or 81-line version carry over, except on lines that are now split or retimed."),
+ ("files/tools/soundtrack-source/v3/","Tools and builds","Soundtrack Source","v3","2026-12-19","Previous Soundtrack Source: 95 lines matching Source export v0004. Saved trims and cuts from the 81-line version carry over, except on lines that are now split."),
  ("files/tools/soundtrack-source/","Tools and builds","Soundtrack Source","unnumbered","2026-12-18","Previous Soundtrack Source build (Drive copy '(2)', no version number, 81 lines)."),
  ("files/builds/director-review/v10/","Tools and builds","Director Review","V10","2026-12-18","Director Review V10. Drive held two V10 files with different names; both kept."),
  ("files/builds/production-studio/v3-starter/","Tools and builds","AF Production Studio","V3 starter","2026-12-18","Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."),
@@ -53,10 +59,10 @@ for p in paths:
     if ext=='.html': it['open_url']=f"{base}/{q}"
     items.append(it)
 now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-status={"summary":"Lip sync v0006 and Soundtrack Source v0004 both have the same 95 lines, and all four tools now have 95-line versions.",
- "watch":"v0006 not rendered yet. 33 spots in fast speech where a 3-frame closure shortened a vowel shape; the scream's end (66.95 s) is an estimate. The new tools were checked in a simulated browser, not a real one.",
- "pending":"Lip sync ln-0071 still ends 0.1 s later than Source v0004, which trimmed it so it no longer overlaps Will.",
- "next":"Render a test line from v0006 on the laptop and watch it."}
+status={"summary":"Lip sync v0007 and Soundtrack Source v0005 both have the same 98 lines, with line 11 split by Percy's ear, and all four tools have 98-line versions.",
+ "watch":"v0007 not rendered yet. 33 spots in fast speech where a 3-frame closure shortened a vowel shape. The new tools were checked in a simulated browser, not a real one.",
+ "pending":"Two of Percy's line 11 marks were moved to the nearest silence in the cues: 70.2 to 69.99 s and 72.68 to 72.6 s.",
+ "next":"Render a test line from v0007 on the laptop and watch it."}
 manifest={"hub":"AF Hub","project":"Almost Friday animation test","base_url":base,"files_base_url":fbase,
  "github_repo":"https://github.com/percypot/af-hub","updated":now,"status":status,
  "how_to_read":"Every entry's url is a direct raw download. HTML tools also have open_url, which opens them as a working page.",
