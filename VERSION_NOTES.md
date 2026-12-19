@@ -28,10 +28,17 @@
 - 2026-12-19, yes joined into line 13: Soundtrack Source v6, Storyboard Study v0.15, Sketchbook Studio v0.9, Screenplay Stage v0.5, all 97 lines. Soundtrack Source v6 adds a speaker switch for any line and Join with next line for any two neighbouring lines (keeps the ID and speaker of the longer one); both undo and redo, save in the browser and go into the export (a joined line lists mergedFrom). Checked in a simulated browser: no script errors; switch, join, undo, redo and reload all worked.
 
 ## Added 2026-12-19 (second release)
-- Locked character art: Liam v05 (model sheet, full body, bust) and Will v01 (full body), taken from the Production Studio V3 starter.
+- Locked character art: Liam v05 (model sheet, full body, bust) and Will v01 (full body), taken from the Production Studio V3 starter. Liam v05 is now outdated: see "Locked character art" below.
 - Image rounds: round 1 shots and round 2 cutaways (unzipped from their Drive zips), the round 3 kit (54 images) and two planning boards.
 - Current builds: Director Review V10 (two Drive copies), AF Production Studio V3 starter (unzipped).
 - Context: working script, round 2 Gemini prompts, Director Review V10 project saves.
+
+## Locked character art
+- Liam v06 (2026-12-19): the current locked Liam, with the AF cap. Files: P2a_liam_bust.jpeg and P1_liam_cap_5_angles.jpeg, the same files as in the round 3 kit. Percy confirmed this set on 2026-12-19.
+- Liam v05: OUTDATED. It wears the old HAT logo cap. Its files stay in files/art/locked-characters/liam/v05/ for the record, unchanged. Don't use them for new art.
+- The Production Studio V3 starter's locked-art/liam_v05_bust.png is the same outdated HAT-cap Liam.
+- Needs AF cap update (still drawn with the HAT cap), in the round 3 kit: Gemini_Generated_Image_5fa8347a432985e8.jpeg (expression sheet), Gemini_Generated_Image_36367cc4470db290.jpeg (poses: running, sitting, lying down) and Gemini_Generated_Image_36367cc4470db290_1.jpeg (full body). No art has been changed.
+- Checked with the same message and fine as they are: Gemini_Generated_Image_92f2d75c59ce0b6f.jpeg (studio with both hosts) already shows the AF cap. AF Studio BG.jpeg (empty studio), the two mouth sheets (Gemini_Generated_Image_61f073ed63cbf524.jpeg and _1) and the eye sheet (Gemini_Generated_Image_1237b37d431f7b3f (3).jpeg) show no cap.
 
 ## Left out of the hub on purpose
 - All raw and full podcast audio (the 07 Audio source files folder), and every zip (contents unzipped where included).

@@ -4,7 +4,7 @@
  "base_url": "https://af-hub-4at.pages.dev",
  "files_base_url": "https://raw.githubusercontent.com/percypot/af-hub/main",
  "github_repo": "https://github.com/percypot/af-hub",
- "updated": "2026-12-19T12:12:33Z",
+ "updated": "2026-12-19T12:25:33Z",
  "status": {
   "summary": "Lip sync v0009 and Soundtrack Source v0007 share the same 97 lines: line 11 split by Percy's ear, and Will's 'yes' joined into his line 13. All four tools match, and Soundtrack Source v6 can now switch speakers and join lines.",
   "watch": "Not rendered yet. Will comes back at 69.99 s in line 11 where Percy heard about 70.2 s, about 5 frames apart: worth a listen on the first render.",
@@ -17,7 +17,7 @@
   "No raw or full podcast audio, no zips.",
   "Every version kept in its own folder; files are never overwritten."
  ],
- "file_count": 281,
+ "file_count": 283,
  "files": [
   {
    "path": "files/art/boards/2026-12-18/Almost Friday pipeline Soundtrack Source, Storyboard Study, Sketchbook Studio, Screenplay Stage.png",
@@ -2851,7 +2851,7 @@
    "path": "files/art/locked-characters/liam/v05/AF_illus_liam-robes-model_LOCKED_v05.png",
    "name": "AF_illus_liam-robes-model_LOCKED_v05.png",
    "section": "Locked character art",
-   "group": "Liam (locked look)",
+   "group": "Liam (outdated look)",
    "version": "v05",
    "date": "2026-12-18",
    "bytes": 337191,
@@ -2859,13 +2859,13 @@
    "sha256": "79948b5404a3009a6d83a0cfa4341a2ecb6d8d569ead622379e85e464e85706b",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v05/AF_illus_liam-robes-model_LOCKED_v05.png",
-   "description": "Locked Liam model sheet, full body and bust."
+   "description": "OUTDATED, replaced by v06: this Liam wears the old HAT logo cap. Kept for the record only; don't use it for new art."
   },
   {
    "path": "files/art/locked-characters/liam/v05/liam_v05_bust.png",
    "name": "liam_v05_bust.png",
    "section": "Locked character art",
-   "group": "Liam (locked look)",
+   "group": "Liam (outdated look)",
    "version": "v05",
    "date": "2026-12-18",
    "bytes": 179587,
@@ -2873,13 +2873,13 @@
    "sha256": "9c5ad1c70f0508b553969debdeb74896fa926063cc908ae7e5b3076ae4fbaaaf",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v05/liam_v05_bust.png",
-   "description": "Locked Liam model sheet, full body and bust."
+   "description": "OUTDATED, replaced by v06: this Liam wears the old HAT logo cap. Kept for the record only; don't use it for new art."
   },
   {
    "path": "files/art/locked-characters/liam/v05/liam_v05_full_body.png",
    "name": "liam_v05_full_body.png",
    "section": "Locked character art",
-   "group": "Liam (locked look)",
+   "group": "Liam (outdated look)",
    "version": "v05",
    "date": "2026-12-18",
    "bytes": 128477,
@@ -2887,7 +2887,35 @@
    "sha256": "fc56c6551364e359a82cfca1d1ee0db6c695d53eebb451fd228bbc8ed3ea4579",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v05/liam_v05_full_body.png",
-   "description": "Locked Liam model sheet, full body and bust."
+   "description": "OUTDATED, replaced by v06: this Liam wears the old HAT logo cap. Kept for the record only; don't use it for new art."
+  },
+  {
+   "path": "files/art/locked-characters/liam/v06/P1_liam_cap_5_angles.jpeg",
+   "name": "P1_liam_cap_5_angles.jpeg",
+   "section": "Locked character art",
+   "group": "Liam (locked look)",
+   "version": "v06",
+   "date": "2026-12-19",
+   "bytes": 1077721,
+   "size": "1.0 MB",
+   "sha256": "573bbbba1b06d883b6b34914c05cd3f4578da8b893da34babfa94161ca501326",
+   "mime": "image/jpeg",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v06/P1_liam_cap_5_angles.jpeg",
+   "description": "Current locked Liam, with the AF cap: the bust and the cap from five angles. Percy confirmed this set on 2026-12-19. Same files as in the round 3 kit."
+  },
+  {
+   "path": "files/art/locked-characters/liam/v06/P2a_liam_bust.jpeg",
+   "name": "P2a_liam_bust.jpeg",
+   "section": "Locked character art",
+   "group": "Liam (locked look)",
+   "version": "v06",
+   "date": "2026-12-19",
+   "bytes": 1205663,
+   "size": "1.1 MB",
+   "sha256": "fa0ae2ffcc86abe14d8066169772a98b485beb641413abd6bd9fcf33ad728963",
+   "mime": "image/jpeg",
+   "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/art/locked-characters/liam/v06/P2a_liam_bust.jpeg",
+   "description": "Current locked Liam, with the AF cap: the bust and the cap from five angles. Percy confirmed this set on 2026-12-19. Same files as in the round 3 kit."
   },
   {
    "path": "files/art/locked-characters/will/v01/will_v01_full_body.png",
@@ -2945,7 +2973,7 @@
    "sha256": "75fe1b1d5657efb9ffffe1fa9c68779ce82722cb1a8b9006991a18725aef9d4c",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/CHANGES_V3_STARTER.md",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/README.md",
@@ -2959,7 +2987,7 @@
    "sha256": "bdee283d6b4c0840ab7b47414f359a283a08c0a03243cb2fd54c2fc8995f22a1",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/README.md",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/README_V1_legacy.md",
@@ -2973,7 +3001,7 @@
    "sha256": "57d20e77913a794fb67d98634ddb9c884bce44041cded1593d6a11e599d22321",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/README_V1_legacy.md",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/Start_Studio_Windows.bat",
@@ -2987,7 +3015,7 @@
    "sha256": "0655fccf8dd474b4ec7e26c7a13877d7638e85fba5a7243c93224148afba4691",
    "mime": "text/plain",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/Start_Studio_Windows.bat",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/TEST_REPORT.md",
@@ -3001,7 +3029,7 @@
    "sha256": "363accc5387945470758549eb8a4e8115758329ef60b51258cd7e77be8eae0b1",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/TEST_REPORT.md",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/TEST_REPORT_V1_legacy.md",
@@ -3015,7 +3043,7 @@
    "sha256": "98d421e720d9a4400025f896eb711be20ff116e225d05db1fa038edce972dac9",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/TEST_REPORT_V1_legacy.md",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/beats.js",
@@ -3029,7 +3057,7 @@
    "sha256": "fce941556205c3285abfb54100b2e6c7b7c4385fc2c53afaf86ebebde84e359e",
    "mime": "text/javascript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/beats.js",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/index.html",
@@ -3043,7 +3071,7 @@
    "sha256": "9a57ff72bb39e4a518ef0b15a418260cc09cb708f57aa775cdc59f5a5c68741d",
    "mime": "text/html",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/index.html",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md.",
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06.",
    "open_url": "https://af-hub-4at.pages.dev/files/builds/production-studio/v3-starter/index.html"
   },
   {
@@ -3058,7 +3086,7 @@
    "sha256": "9c5ce2f0c1fb5a9f4fa9e7f9c028b677e45ce4d47798411db9ec778c52112517",
    "mime": "text/javascript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/layered.js",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/references.js",
@@ -3072,7 +3100,7 @@
    "sha256": "914bf9f8c6f5d43e7ae365d0e203f4d0e68aeb555661b67cdcca286ee151e724",
    "mime": "text/javascript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/references.js",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/requirements.txt",
@@ -3086,7 +3114,7 @@
    "sha256": "272fa40de4ad500e7853b5511632a0084564b674f2ef93d962ce6a48e352e43c",
    "mime": "text/plain",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/requirements.txt",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/start_studio.sh",
@@ -3100,7 +3128,7 @@
    "sha256": "0bf6b49c8db074eeb7108c41e97c3623316f416da61ebea710f19443a03a86e0",
    "mime": "text/x-shellscript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/start_studio.sh",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/studio.css",
@@ -3114,7 +3142,7 @@
    "sha256": "450d7aa3e0a81d51cad51d969f078e0a67cf3804246c0b9e2326ca01e30faceb",
    "mime": "text/css",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/studio.css",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/studio.js",
@@ -3128,7 +3156,7 @@
    "sha256": "409083289356a0b86a59cd12bc6cabec23480cbfa11f698e7ea9f78a76341c55",
    "mime": "text/javascript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/studio.js",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/studio_server.py",
@@ -3142,7 +3170,7 @@
    "sha256": "8e54d3a0f5e4a2eb4f9201343b8c6ac42c4fb4f7009ee87b8f529c55ea957f19",
    "mime": "text/x-python",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/studio_server.py",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/v10-assets.js",
@@ -3156,7 +3184,7 @@
    "sha256": "cde13d101df7fd3d6ccb760328944efa57638a2a6068affb919d885c366d4519",
    "mime": "text/javascript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/v10-assets.js",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/v4-assets.js",
@@ -3170,7 +3198,7 @@
    "sha256": "a8e8648d64fc8f61886922bdbe52d38c58bb7dd5997070d62d18f76a2c0f42a0",
    "mime": "text/javascript",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/v4-assets.js",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/intervals_preview.png",
@@ -3184,7 +3212,7 @@
    "sha256": "d46316feca4e93e9120ede6dd1765da96d62b6bf1d4711ed62a35c3547759a97",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/intervals_preview.png",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/test_clip.mp4",
@@ -3198,7 +3226,7 @@
    "sha256": "fadf410ed913172664587342dccb7bd00d62c824186aae6960f8689476ca157f",
    "mime": "video/mp4",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/test_clip.mp4",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/test_project.json",
@@ -3212,7 +3240,7 @@
    "sha256": "d028506b4664f71799c846f1b56772848c9c7aaa73936225b6e2b1afbe97ddd1",
    "mime": "application/json",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/test_project.json",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/three_mockups_V4_backup.json",
@@ -3226,7 +3254,7 @@
    "sha256": "05096e89a5bddcb616e1df24453286e6cd92c78413fade61d6834bdfead963d4",
    "mime": "application/json",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/three_mockups_V4_backup.json",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/v2_results.json",
@@ -3240,7 +3268,7 @@
    "sha256": "1a8bf275bd48c4d5e70ae347a8dc833d01fc018ff30c04641fa6a2f113430ce8",
    "mime": "application/json",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/v2_results.json",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/v2_revised_test_project.json",
@@ -3254,7 +3282,7 @@
    "sha256": "01ab143b99d71d9f8fbaeb0c4b78a75be32d80f62173b98fd18b7fd883f3da7c",
    "mime": "application/json",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/v2_revised_test_project.json",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/v2_three_scene_preview.mp4",
@@ -3268,7 +3296,7 @@
    "sha256": "e748e666946bee3a838efd3eea2cec6122c46e3eb0e0fcbbe57846e1565b6494",
    "mime": "video/mp4",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/v2_three_scene_preview.mp4",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/examples/v4_test_backup.json",
@@ -3282,7 +3310,7 @@
    "sha256": "66b1fb9388cd0e8427422d6762945facf9ebcf38d7196270b0a9070ca35f114b",
    "mime": "application/json",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/examples/v4_test_backup.json",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/locked-art/AF_illus_liam-robes-model_LOCKED_v05.png",
@@ -3296,7 +3324,7 @@
    "sha256": "79948b5404a3009a6d83a0cfa4341a2ecb6d8d569ead622379e85e464e85706b",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/locked-art/AF_illus_liam-robes-model_LOCKED_v05.png",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/locked-art/liam_v05_bust.png",
@@ -3310,7 +3338,7 @@
    "sha256": "9c5ad1c70f0508b553969debdeb74896fa926063cc908ae7e5b3076ae4fbaaaf",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/locked-art/liam_v05_bust.png",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/locked-art/liam_v05_full_body.png",
@@ -3324,7 +3352,7 @@
    "sha256": "fc56c6551364e359a82cfca1d1ee0db6c695d53eebb451fd228bbc8ed3ea4579",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/locked-art/liam_v05_full_body.png",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/builds/production-studio/v3-starter/locked-art/will_v01_full_body.png",
@@ -3338,7 +3366,7 @@
    "sha256": "dd342fdc5184ef72088242d577b733c0ddf8ed55e604c64344a369e5f9554a39",
    "mime": "image/png",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/files/builds/production-studio/v3-starter/locked-art/will_v01_full_body.png",
-   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."
+   "description": "Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md. Its locked-art/liam_v05_bust.png is OUTDATED (old HAT cap); the current Liam is locked-characters/liam/v06."
   },
   {
    "path": "files/context/project-state/director-review-v10/Almost_Friday_Review_V10_project.json",
@@ -3970,9 +3998,9 @@
    "group": "Version notes",
    "version": "rolling",
    "date": "2026-12-19",
-   "bytes": 6824,
-   "size": "6.7 KB",
-   "sha256": "7ab03617c37825d7aa556714a4a90a8f2dbaf2722c7b72143c666fb7f12b98e4",
+   "bytes": 8028,
+   "size": "7.8 KB",
+   "sha256": "f44eda599c053173c8dc1dba0b49a75f6540915d8e32b3d05ed6335e2bdafbec",
    "mime": "text/markdown",
    "url": "https://raw.githubusercontent.com/percypot/af-hub/main/VERSION_NOTES.md",
    "description": "What changed in each version, and what is left out of the hub."
