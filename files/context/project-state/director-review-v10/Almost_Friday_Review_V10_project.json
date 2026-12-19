@@ -1,0 +1,1332 @@
+{
+  "version": 1,
+  "turns": {
+    "B01-T01": {
+      "text": "Alright we can do mine.\n\nOkay, wait, let me, let me grab something for it real quick.\n\nOkay, you are Obi-Wan Kenobi.\n\nI am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "speaker": "LIAM",
+      "decision": "Keep",
+      "reason": "",
+      "original": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith."
+    },
+    "B01-T02": {
+      "text": "Okay, I'm, I'm Anakin?",
+      "speaker": "WILL",
+      "decision": "Keep",
+      "reason": "",
+      "original": "Okay, I'm, I'm Anakin?"
+    },
+    "B01-T03": {
+      "text": "You're Obi.",
+      "speaker": "LIAM",
+      "decision": "Keep",
+      "reason": "",
+      "original": "You're Obi."
+    },
+    "B01-T04": {
+      "text": "Oh, okay. Ready?",
+      "speaker": "WILL",
+      "decision": "Keep",
+      "reason": "",
+      "original": "Oh, okay. Ready?"
+    },
+    "B01-T05": {
+      "text": "Yeah.",
+      "speaker": "LIAM",
+      "decision": "Keep",
+      "reason": "",
+      "original": "Yeah."
+    },
+    "B02-T01": {
+      "text": "Chancellor Palpatine is evil",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Chancellor Palpatine is evil"
+    },
+    "B02-T02": {
+      "text": "From my point of view the Jedi are evil",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "From my point of view the Jedi are evil"
+    },
+    "B02-T03": {
+      "text": "Then you are lost",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Then you are lost"
+    },
+    "B02-T04": {
+      "text": "This is the end for you my master",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "This is the end for you my master"
+    },
+    "B02-T05": {
+      "text": "It's over Anakin I Have the high ground",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "It's over Anakin I Have the high ground"
+    },
+    "B02-T06": {
+      "text": "You underestimate my power",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You underestimate my power"
+    },
+    "B02-T07": {
+      "text": "Don't try it",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Don't try it"
+    },
+    "B03-T01": {
+      "text": "You are the chosen one",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You are the chosen one"
+    },
+    "B03-T02": {
+      "text": "What",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "What"
+    },
+    "B03-T03": {
+      "text": "You were the chosen one",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You were the chosen one"
+    },
+    "B03-T04": {
+      "text": "Fuck, really, wait wait",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Fuck, really, wait wait"
+    },
+    "B03-T05": {
+      "text": "Yes, it was said that you would destroy the Sith, not join them You were to bring balance to the Force, not to leave it in darkness",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yes, it was said that you would destroy the Sith, not join them You were to bring balance to the Force, not to leave it in darkness"
+    },
+    "B03-T06": {
+      "text": "Fuck What, I'm the chosen one.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Fuck What, I'm the chosen one."
+    },
+    "B03-T07": {
+      "text": "Yes.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yes."
+    },
+    "B03-T08": {
+      "text": "Oh",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Oh"
+    },
+    "B04-T01": {
+      "text": "Fuck Wish I knew that Okay, okay.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Fuck Wish I knew that Okay, okay."
+    },
+    "B04-T02": {
+      "text": "You did know that.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You did know that."
+    },
+    "B04-T03": {
+      "text": "Well, okay cool. I'm down to be the chosen one. I'll go back.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Well, okay cool. I'm down to be the chosen one. I'll go back."
+    },
+    "B04-T04": {
+      "text": "No, it's far too late",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No, it's far too late"
+    },
+    "B04-T05": {
+      "text": "No, it's not. I'm the chosen one. Let me come back.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No, it's not. I'm the chosen one. Let me come back."
+    },
+    "B04-T06": {
+      "text": "You can't.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You can't."
+    },
+    "B04-T07": {
+      "text": "Well, I can. Just do me a favor.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Well, I can. Just do me a favor."
+    },
+    "B05-T01": {
+      "text": "There's some stuff in my past And people come out and talk about it. None of it's true. I didn't Cut like 12 kids in half",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "There's some stuff in my past And people come out and talk about it. None of it's true. I didn't Cut like 12 kids in half"
+    },
+    "B05-T02": {
+      "text": "You cut 12 kids in half",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You cut 12 kids in half"
+    },
+    "B05-T03": {
+      "text": "Yes. Yes. Yes. And I sewed their bodies back together, but different.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yes. Yes. Yes. And I sewed their bodies back together, but different."
+    },
+    "B05-T04": {
+      "text": "Why'd you sew them back together",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Why'd you sew them back together"
+    },
+    "B05-T05": {
+      "text": "Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like But I didn't know I was the chosen one. I was pissed",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like But I didn't know I was the chosen one. I was pissed"
+    },
+    "B05-T06": {
+      "text": "You're gonna bleed out and die here",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You're gonna bleed out and die here"
+    },
+    "B06-T01": {
+      "text": "It's over.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "It's over."
+    },
+    "B06-T02": {
+      "text": "No, dude.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No, dude."
+    },
+    "B06-T03": {
+      "text": "No, no, this is too far gone.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No, no, this is too far gone."
+    },
+    "B06-T04": {
+      "text": "I think I'll be all right",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I think I'll be all right"
+    },
+    "B06-T05": {
+      "text": "No, you have set the Jedi back Centuries. You have given the Sith the upper hand. Yeah, I mean we're fucked",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No, you have set the Jedi back Centuries. You have given the Sith the upper hand. Yeah, I mean we're fucked"
+    },
+    "B07-T01": {
+      "text": "Did you guys like vote me as the chosen one or like how does that work? I'm just flattered I don't know it.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Did you guys like vote me as the chosen one or like how does that work? I'm just flattered I don't know it."
+    },
+    "B07-T02": {
+      "text": "Yes, the council came to get well There was some pushback, but you",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yes, the council came to get well There was some pushback, but you"
+    },
+    "B07-T03": {
+      "text": "Who pushed back. I don't care, but like who pushed back on it",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Who pushed back. I don't care, but like who pushed back on it"
+    },
+    "B07-T05": {
+      "text": "Mace Windu didn't see you as",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Mace Windu didn't see you as"
+    },
+    "B07-T06": {
+      "text": "What careful",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "What careful"
+    },
+    "B07-T07": {
+      "text": "Nothing. No, I think it's cool. I think he deserves a spot in the high council So Mace Windu did like so Mace Windu. Okay The janitor of the fucking high council did like my shit.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Nothing. No, I think it's cool. I think he deserves a spot in the high council So Mace Windu did like so Mace Windu. Okay The janitor of the fucking high council did like my shit."
+    },
+    "B07-T08": {
+      "text": "He's got a purple lightsaber. He's extremely talented Okay, Mace Windu didn't like very intentional that",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "He's got a purple lightsaber. He's extremely talented Okay, Mace Windu didn't like very intentional that"
+    },
+    "B07-T09": {
+      "text": "That he was kind of the main one.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "That he was kind of the main one."
+    },
+    "B07-T10": {
+      "text": "That's me. We need unanimous. So everyone else",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "That's me. We need unanimous. So everyone else"
+    },
+    "B07-T12": {
+      "text": "It wasn't really a vote. You can kind of feel the force",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "It wasn't really a vote. You can kind of feel the force"
+    },
+    "B08-T01": {
+      "text": "What did Yoda say, like, I don't give a fuck, I'm just curious.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "What did Yoda say, like, I don't give a fuck, I'm just curious."
+    },
+    "B08-T02": {
+      "text": "Yoda sees potential in everyone and he saw high potential with you.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yoda sees potential in everyone and he saw high potential with you."
+    },
+    "B08-T03": {
+      "text": "What do you say, like, exactly?",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "What do you say, like, exactly?"
+    },
+    "B08-T04": {
+      "text": "He kind of just echoed what I— I came to him and I said I think that you're very powerful",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "He kind of just echoed what I— I came to him and I said I think that you're very powerful"
+    },
+    "B08-T05": {
+      "text": "Set the scene. What, like how did you guys start talking?",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Set the scene. What, like how did you guys start talking?"
+    },
+    "B08-T06": {
+      "text": "We're at the council. This is after Mace had pushed back",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "We're at the council. This is after Mace had pushed back"
+    },
+    "B08-T07": {
+      "text": "And so where are you sitting?",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "And so where are you sitting?"
+    },
+    "B08-T08": {
+      "text": "I'm sitting in my seat, my chair, my seat. You've seen it.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I'm sitting in my seat, my chair, my seat. You've seen it."
+    },
+    "B08-T09": {
+      "text": "Yeah.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah."
+    },
+    "B08-T10": {
+      "text": "Yoda's sitting in his seat. You've seen it. No, actually, he hologrammed in for this.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yoda's sitting in his seat. You've seen it. No, actually, he hologrammed in for this."
+    },
+    "B08-T11": {
+      "text": "Oh shit, really?",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Oh shit, really?"
+    },
+    "B08-T12": {
+      "text": "Cause it was about you. He was busy, but— You were the topic of discussion.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Cause it was about you. He was busy, but— You were the topic of discussion."
+    },
+    "B08-T13": {
+      "text": "This is so crazy.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "This is so crazy."
+    },
+    "B08-T14": {
+      "text": "And I told him",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "And I told him"
+    },
+    "B09-T01": {
+      "text": "I wanted to elevate you to the next level.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I wanted to elevate you to the next level."
+    },
+    "B09-T02": {
+      "text": "Thank you.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Thank you."
+    },
+    "B09-T03": {
+      "text": "Mace pushback though.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Mace pushback though."
+    },
+    "B09-T04": {
+      "text": "Wait, real quick. Just want you to know that means a lot to me.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Wait, real quick. Just want you to know that means a lot to me."
+    },
+    "B09-T05": {
+      "text": "Of course. I mean you deserve it. But again Yoda, I told him everything I told him About your training, the Force.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Of course. I mean you deserve it. But again Yoda, I told him everything I told him About your training, the Force."
+    },
+    "B09-T06": {
+      "text": "What'd you say though? What, so like I'm good and shit?",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "What'd you say though? What, so like I'm good and shit?"
+    },
+    "B09-T07": {
+      "text": "Yeah, I said that you clearly have a lot of drive into like you have passion I can see the force. You're kind of an antenna for the force and I think you feel that too. You know that",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, I said that you clearly have a lot of drive into like you have passion I can see the force. You're kind of an antenna for the force and I think you feel that too. You know that"
+    },
+    "B09-T08": {
+      "text": "You shouldn't have to take that from me.",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You shouldn't have to take that from me."
+    },
+    "B09-T09": {
+      "text": "And Yoda said he agreed and he wanted—",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "And Yoda said he agreed and he wanted—"
+    },
+    "B09-T10": {
+      "text": "Yes.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yes."
+    },
+    "B09-T11": {
+      "text": "But he said he wanted to see it out",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "But he said he wanted to see it out"
+    },
+    "B10-T01": {
+      "text": "Okay, we believe in me.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Okay, we believe in me."
+    },
+    "B10-T02": {
+      "text": "Yeah, of course he did, but again, now you are legless and armless.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, of course he did, but again, now you are legless and armless."
+    },
+    "B10-T03": {
+      "text": "And with a guy with like the big head, say, big wrinkly forehead, say—",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "And with a guy with like the big head, say, big wrinkly forehead, say—"
+    },
+    "B10-T04": {
+      "text": "He",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "He"
+    },
+    "B10-T05": {
+      "text": "He's out. Yeah, I was out all that stuff from",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "He's out. Yeah, I was out all that stuff from"
+    },
+    "B10-T06": {
+      "text": "Remember when he was going to",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Remember when he was going to"
+    },
+    "B10-T07": {
+      "text": "Tatooine, oh, and the desert",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Tatooine, oh, and the desert"
+    },
+    "B10-T08": {
+      "text": "That all came out to be true",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "That all came out to be true"
+    },
+    "B10-T09": {
+      "text": "Like all of it, like everything you heard",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Like all of it, like everything you heard"
+    },
+    "B10-T10": {
+      "text": "Yeah, like literally everything you heard was true.",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, like literally everything you heard was true."
+    },
+    "B10-T11": {
+      "text": "I could see it",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I could see it"
+    },
+    "B10-T12": {
+      "text": "I can't",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I can't"
+    },
+    "B10-T13": {
+      "text": "Have known the guy for 20 years. He's doing that the whole time.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Have known the guy for 20 years. He's doing that the whole time."
+    },
+    "B10-T14": {
+      "text": "He's like mad weird around Padmé.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "He's like mad weird around Padmé."
+    },
+    "B10-T15": {
+      "text": "Like mad weird",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Like mad weird"
+    },
+    "B10-T16": {
+      "text": "Really.",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Really."
+    },
+    "B10-T17": {
+      "text": "Yeah, like hugging your shit for like a little bit too long.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, like hugging your shit for like a little bit too long."
+    },
+    "B10-T18": {
+      "text": "All right. Why, I don't want to know Yeah, that",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "All right. Why, I don't want to know Yeah, that"
+    },
+    "B10-T19": {
+      "text": "Well damn, dude",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Well damn, dude"
+    },
+    "B11-T01": {
+      "text": "I don't even know what to say. Thank you though. Thank you for like going to bat for me.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I don't even know what to say. Thank you though. Thank you for like going to bat for me."
+    },
+    "B11-T02": {
+      "text": "It's too late.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "It's too late."
+    },
+    "B11-T03": {
+      "text": "I don't think so. Yeah, I think I'm the chosen one still.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I don't think so. Yeah, I think I'm the chosen one still."
+    },
+    "B11-T04": {
+      "text": "What are you gonna do? You have one arm",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "What are you gonna do? You have one arm"
+    },
+    "B11-T05": {
+      "text": "I already had a robot arm, two robot arms, fine with me Actually, I still have an arm with it. Look, I lost my legs",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I already had a robot arm, two robot arms, fine with me Actually, I still have an arm with it. Look, I lost my legs"
+    },
+    "B11-T06": {
+      "text": "Yeah, legs are gone",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, legs are gone"
+    },
+    "B11-T07": {
+      "text": "Oscar, I'll be faster",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Oscar, I'll be faster"
+    },
+    "B11-T08": {
+      "text": "You can't",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You can't"
+    },
+    "B11-T09": {
+      "text": "Yeah, it's actually might be a good thing Low key",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, it's actually might be a good thing Low key"
+    },
+    "B12-T01": {
+      "text": "I don't think so This isn't like when Basketball players, they tear their ACL, they say they're gonna come back stronger. I don't think this is like that I think this is like for sure. It's like career ending.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I don't think so This isn't like when Basketball players, they tear their ACL, they say they're gonna come back stronger. I don't think this is like that I think this is like for sure. It's like career ending."
+    },
+    "B12-T02": {
+      "text": "I'm sorry. I'm just like",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I'm sorry. I'm just like"
+    },
+    "B13-T01": {
+      "text": "Fucking Yoda thinks I'm the choice.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Fucking Yoda thinks I'm the choice."
+    },
+    "B13-T02": {
+      "text": "I know it is. It's cool. I mean, I've been in your shoes Like I remember when Qui-Gon Jinn spoke up for me.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "I know it is. It's cool. I mean, I've been in your shoes Like I remember when Qui-Gon Jinn spoke up for me."
+    },
+    "B13-T03": {
+      "text": "That's different though Because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one You're pretty good You're good. You killed Darth Maul. Good for you.",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "That's different though Because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one You're pretty good You're good. You killed Darth Maul. Good for you."
+    },
+    "B13-T04": {
+      "text": "Yeah, but you're kind of like are you you kind of You were kind of like a bust chosen one though",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah, but you're kind of like are you you kind of You were kind of like a bust chosen one though"
+    },
+    "B13-T05": {
+      "text": "Not yet though",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Not yet though"
+    },
+    "B14-T01": {
+      "text": "Look down Look up See where you are Remember how we got here",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Look down Look up See where you are Remember how we got here"
+    },
+    "B14-T02": {
+      "text": "All right",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "All right"
+    },
+    "B14-T03": {
+      "text": "The high tide's coming",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "The high tide's coming"
+    },
+    "B14-T04": {
+      "text": "Yeah",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Yeah"
+    },
+    "B14-T05": {
+      "text": "It's just probably gonna burn you to death unless you call out—",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "It's just probably gonna burn you to death unless you call out—"
+    },
+    "B14-T06": {
+      "text": "Palpatine's gonna come scoop.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Palpatine's gonna come scoop."
+    },
+    "B14-T07": {
+      "text": "Pardon? Palpatine? Palpatine? He's coming here? Mm-hmm. Chancellor's gonna scoop if you want to chill.",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Pardon? Palpatine? Palpatine? He's coming here? Mm-hmm. Chancellor's gonna scoop if you want to chill."
+    },
+    "B15-T01": {
+      "text": "No,",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No,"
+    },
+    "B15-T02": {
+      "text": "Do you want me to help you out? Feel like if I come down there, you're gonna swing the lightsaber at me",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Do you want me to help you out? Feel like if I come down there, you're gonna swing the lightsaber at me"
+    },
+    "B15-T03": {
+      "text": "Nope",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Nope"
+    },
+    "B15-T04": {
+      "text": "You swear to god",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You swear to god"
+    },
+    "B15-T05": {
+      "text": "Swear to god",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Swear to god"
+    },
+    "B15-T06": {
+      "text": "Do you have your lightsaber on you?",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Do you have your lightsaber on you?"
+    },
+    "B15-T07": {
+      "text": "No, it's in the lava",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "No, it's in the lava"
+    },
+    "B15-T08": {
+      "text": "You promise",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "You promise"
+    },
+    "B15-T09": {
+      "text": "Promise.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Promise."
+    },
+    "B15-T10": {
+      "text": "Okay. I'm gonna help you out.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Okay. I'm gonna help you out."
+    },
+    "B15-T11": {
+      "text": "Okay. All right.",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Okay. All right."
+    },
+    "B15-T12": {
+      "text": "Okay. I'm gonna come reach for your hand.",
+      "speaker": "WILL",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Okay. I'm gonna come reach for your hand."
+    },
+    "B15-T13": {
+      "text": "Okay",
+      "speaker": "LIAM?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Okay"
+    },
+    "B15-T14": {
+      "text": "Thank you so much",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Thank you so much"
+    },
+    "B16-T01": {
+      "text": "Why didn't you say that, cut those kids up?",
+      "speaker": "UNCLEAR",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Why didn't you say that, cut those kids up?"
+    },
+    "B16-T02": {
+      "text": "Cut those kids up like an hour ago. I made—",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Cut those kids up like an hour ago. I made—"
+    },
+    "B16-T03": {
+      "text": "A little puppets",
+      "speaker": "WILL?",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "A little puppets"
+    },
+    "B16-T04": {
+      "text": "Shadow Luke, no, he gave you the sewn-back-on-top thing",
+      "speaker": "LIAM",
+      "decision": "Undecided",
+      "reason": "",
+      "original": "Shadow Luke, no, he gave you the sewn-back-on-top thing"
+    }
+  },
+  "beats": {
+    "B01": {
+      "rating": "Sufficient",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": [
+        {
+          "id": "B01-S01",
+          "title": "Podcast Studio Setup",
+          "cue": "Alright we can do mine. ",
+          "framing": "wide",
+          "notes": "",
+          "seconds": "0",
+          "selected": true,
+          "objects": [
+            {
+              "k": "Almost Friday studio",
+              "x": 320,
+              "y": 180,
+              "s": 1,
+              "r": 0
+            },
+            {
+              "k": "Chair",
+              "x": 194.6018829345703,
+              "y": 215.8280487060547,
+              "s": 1,
+              "r": 0
+            },
+            {
+              "k": "Chair",
+              "x": 447.1043395996094,
+              "y": 214.97503662109375,
+              "s": 1,
+              "r": 0
+            },
+            {
+              "k": "Anakin seated, sewing",
+              "x": 447.10479736328125,
+              "y": 150.99608612060547,
+              "s": 1,
+              "r": 0,
+              "part": "full",
+              "ch": "anaSeated",
+              "a": "sew",
+              "group": "main"
+            },
+            {
+              "k": "Obi-Wan (seated)",
+              "x": 193.7488784790039,
+              "y": 151.84937286376953,
+              "s": 1,
+              "r": 0,
+              "ch": "obiSeated",
+              "part": "full",
+              "group": "main"
+            },
+            {
+              "k": "Microphone",
+              "x": 390.8030090332031,
+              "y": 178.29388427734375,
+              "s": 0.5717532455930333,
+              "r": 0
+            },
+            {
+              "k": "Microphone",
+              "x": 249.5767822265625,
+              "y": 177.82070922851562,
+              "s": 0.5717532455930333,
+              "r": 0
+            },
+            {
+              "k": "Speech bubble",
+              "x": 360.94635009765625,
+              "y": 133.93533325195312,
+              "s": 0.8695652173913043,
+              "r": 0,
+              "fx": true
+            }
+          ],
+          "paths": []
+        },
+        {
+          "id": "B01-S02",
+          "title": "Podcast Studio Liam Phone",
+          "cue": "Okay, wait, let me, let me grab something for it real quick.",
+          "framing": "Medium",
+          "notes": "",
+          "seconds": "",
+          "selected": false,
+          "objects": [
+            {
+              "k": "Almost Friday studio",
+              "x": 320,
+              "y": 180,
+              "s": 0.8695652173913044,
+              "r": 0
+            }
+          ],
+          "paths": []
+        }
+      ],
+      "override": "0"
+    },
+    "B02": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B03": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B04": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B05": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B06": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B07": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B08": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B09": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B10": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B11": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B12": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B13": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B14": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B15": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    },
+    "B16": {
+      "rating": "",
+      "favorite": "",
+      "notes": "",
+      "observed": "",
+      "cutnotes": "",
+      "verified": "",
+      "defining": "",
+      "shots": []
+    }
+  },
+  "acts": {
+    "I — Discovery": {
+      "pick": "B01-S01",
+      "notes": ""
+    },
+    "II — Denial": {
+      "pick": "",
+      "notes": ""
+    },
+    "III — Validation": {
+      "pick": "",
+      "notes": ""
+    },
+    "IV — Delusion": {
+      "pick": "",
+      "notes": ""
+    },
+    "V — Betrayal": {
+      "pick": "",
+      "notes": ""
+    }
+  },
+  "history": [
+    {
+      "id": "B01",
+      "speaker": "WILL",
+      "time": "1.33–2.51 s",
+      "before": "God, I hate myself",
+      "after": "",
+      "removed": "God, I hate myself",
+      "kind": "Dialogue cut — owner decision",
+      "at": "Initial setup"
+    },
+    {
+      "id": "B01-T01",
+      "speaker": "LIAM",
+      "time": "Pre-roll: time unknown; 3.65–5.33 s; 6.07–11.75 s; 11.75–15.93 s",
+      "kind": "Decision",
+      "before": "Undecided",
+      "after": "Keep",
+      "removed": "",
+      "at": "2026-12-17T17:29:25.213Z"
+    },
+    {
+      "id": "B01-T01",
+      "speaker": "LIAM",
+      "time": "Pre-roll: time unknown; 3.65–5.33 s; 6.07–11.75 s; 11.75–15.93 s",
+      "kind": "Decision",
+      "before": "Keep",
+      "after": "Undecided",
+      "removed": "",
+      "at": "2026-12-17T17:29:28.356Z"
+    },
+    {
+      "id": "B01-T01",
+      "speaker": "LIAM",
+      "time": "Pre-roll: time unknown; 3.65–5.33 s; 6.07–11.75 s; 11.75–15.93 s",
+      "kind": "Decision",
+      "before": "Undecided",
+      "after": "Keep",
+      "removed": "",
+      "at": "2026-12-17T17:48:55.123Z"
+    },
+    {
+      "id": "B01-T01",
+      "speaker": "LIAM",
+      "time": "Pre-roll: time unknown; 3.65–5.33 s; 6.07–11.75 s; 11.75–15.93 s",
+      "kind": "Restore text",
+      "before": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "after": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "removed": "",
+      "at": "2026-12-17T17:49:07.760Z"
+    },
+    {
+      "id": "B01-T01",
+      "speaker": "LIAM",
+      "time": "Pre-roll: time unknown; 3.65–5.33 s; 6.07–11.75 s; 11.75–15.93 s",
+      "kind": "Restore text",
+      "before": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "after": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "removed": "",
+      "at": "2026-12-17T17:49:09.095Z"
+    },
+    {
+      "id": "B01-T02",
+      "speaker": "WILL",
+      "time": "11.75–15.93 s",
+      "kind": "Decision",
+      "before": "Undecided",
+      "after": "Keep",
+      "removed": "",
+      "at": "2026-12-17T17:49:26.923Z"
+    },
+    {
+      "id": "B01-T03",
+      "speaker": "LIAM",
+      "time": "11.75–15.93 s",
+      "kind": "Decision",
+      "before": "Undecided",
+      "after": "Keep",
+      "removed": "",
+      "at": "2026-12-17T17:49:32.113Z"
+    },
+    {
+      "id": "B01-T04",
+      "speaker": "WILL",
+      "time": "11.75–15.93 s; 16.49–17.37 s",
+      "kind": "Decision",
+      "before": "Undecided",
+      "after": "Keep",
+      "removed": "",
+      "at": "2026-12-17T17:49:35.354Z"
+    },
+    {
+      "id": "B01-T05",
+      "speaker": "LIAM",
+      "time": "16.49–17.37 s",
+      "kind": "Decision",
+      "before": "Undecided",
+      "after": "Keep",
+      "removed": "",
+      "at": "2026-12-17T17:49:38.309Z"
+    },
+    {
+      "id": "B01-T01",
+      "speaker": "LIAM",
+      "time": "Pre-roll: time unknown; 3.65–5.33 s; 6.07–11.75 s; 11.75–15.93 s",
+      "kind": "Text edit",
+      "before": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "after": "Alright we can do mine.\n\nOkay, wait, let me, let me grab something for it real quick.\n\nOkay, you are Obi-Wan Kenobi.\n\nI am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+      "removed": "Okay, wait, let me, let me grab something for it real quick. Okay, you are Obi-Wan Kenobi. ",
+      "at": "2026-12-17T17:54:51.087Z"
+    }
+  ],
+  "schema": 10,
+  "inserted": {},
+  "savedAt": 1797536716988
+}

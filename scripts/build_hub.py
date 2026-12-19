@@ -1,62 +1,90 @@
-import hashlib, json, os, sys, html, datetime
+import hashlib, json, os, sys, html, datetime, urllib.parse
 root, base, fbase = sys.argv[1], sys.argv[2].rstrip('/'), sys.argv[3].rstrip('/')
-# path, kind, version, date, description
-CAT = [
- ("files/lipsync/v0005/AF_LipSync_v0005.json","Lip sync JSON","v0005","2026-12-19","Current lip sync. Liam ln-0010 fixed: forced closed mouth on M in 'underestimate' and P in 'power', 3-frame closed holds. Other lines same as v0004."),
- ("files/lipsync/v0004/AF_LipSync_v0004.json","Lip sync JSON","v0004","2026-12-19","Previous lip sync. Line 50 split to match Soundtrack Source v0001. ln-0010 closed mouths fail here."),
- ("files/lipsync/v0002/AF_LipSync_v0002.json","Lip sync JSON","v0002","2026-12-18","Earlier lip sync, built from Soundtrack Source v0002."),
- ("files/soundtrack/v0001/AF_SoundtrackSource_v0001.json","Soundtrack Source export (lines, speakers, timings)","v0001","2026-12-18","81 lines with speaker assignments, words and sample timings. No audio inside."),
- ("files/renders/liam-ln0010/v0005/Liam_ln0010_lipsync_v0005.mp4","Test render (MP4, 6.5 s)","v0005","2026-12-19","Liam ln-0010 rendered with lip sync v0005. 960x720, 24 fps. Short test clip only."),
- ("files/renders/liam-ln0010/v0005/Liam_ln0010_MBP_still_sheet_v0005.png","Still sheet (PNG)","v0005","2026-12-19","M, B, P closed-mouth frames for ln-0010 with v0005 cues."),
- ("files/renders/liam-ln0010/v0004/Liam_ln0010_lipsync_test.mp4","Test render (MP4)","v0004","2026-12-19","Liam ln-0010 rendered with v0004 cues, the failing test."),
- ("files/renders/liam-ln0010/v0004/Liam_ln0010_MBP_contact_sheet.png","Still sheet (PNG)","v0004","2026-12-19","Contact sheet showing where v0004 misses the closed mouths."),
- ("files/renders/liam-ln0010/v0004/Liam_ln0010_closed_mouth_timing_note.txt","Note (text)","v0004","2026-12-19","Word-by-word timing note on the v0004 closed-mouth misses and the planned fixes."),
- ("files/tools/storyboard-study/v0.11/Storyboard_Study_v0.11.html","Tool (HTML): Storyboard Study","v0.11","2026-12-19","Latest Storyboard Study build."),
- ("files/tools/storyboard-study/v0.10/Storyboard_Study_v0.10.html","Tool (HTML): Storyboard Study","v0.10","2026-12-19","Previous Storyboard Study build."),
- ("files/tools/sketchbook-studio/v0.5/Sketchbook_Studio_v0_5.html","Tool (HTML): Sketchbook Studio","v0.5","2026-12-18","Sketchbook Studio build."),
- ("files/tools/screenplay-stage/v0.1/Screenplay_Stage_v0.1.html","Tool (HTML): Screenplay Stage","v0.1","2026-12-18","Screenplay Stage build."),
- ("files/tools/soundtrack-source/unnumbered-2026-12-18/Soundtrack_Source_2.html","Tool (HTML): Soundtrack Source","unnumbered (Drive copy '(2)')","2026-12-18","Soundtrack Source build. Has no version number in Drive, kept under its date."),
- ("VERSION_NOTES.md","Version notes","rolling","2026-12-19","What changed in each version, and what is left out of the hub."),
+MIME={'.json':'application/json','.mp4':'video/mp4','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp','.txt':'text/plain','.html':'text/html','.md':'text/markdown','.js':'text/javascript','.css':'text/css','.py':'text/x-python','.sh':'text/x-shellscript','.bat':'text/plain','.docx':'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
+# (prefix, section, kind, version, date, description)
+GROUPS=[
+ ("files/lipsync/v0005/","Project state","Lip sync JSON","v0005","2026-12-19","Current lip sync. Liam ln-0010 fixed: forced closed mouth on M in 'underestimate' and P in 'power', 3-frame closed holds. Other lines same as v0004."),
+ ("files/lipsync/v0004/","Project state","Lip sync JSON","v0004","2026-12-19","Previous lip sync. Line 50 split to match Soundtrack Source v0001. ln-0010 closed mouths fail here."),
+ ("files/lipsync/v0002/","Project state","Lip sync JSON","v0002","2026-12-18","Earlier lip sync, built from Soundtrack Source v0002."),
+ ("files/soundtrack/v0001/","Project state","Soundtrack Source export","v0001","2026-12-18","81 lines with speaker assignments, words and sample timings. No audio inside."),
+ ("files/context/project-state/director-review-v10/","Project state","Director Review project save","V10","2026-12-18","Saved project state from Director Review V10 (turns, beats, acts). Load into the V10 build."),
+ ("files/renders/liam-ln0010/v0005/","Renders and stills","Liam ln-0010 test","v0005","2026-12-19","Liam ln-0010 rendered with lip sync v0005, and its M/B/P still sheet."),
+ ("files/renders/liam-ln0010/v0004/","Renders and stills","Liam ln-0010 test","v0004","2026-12-19","The failing v0004 test: render, contact sheet and timing note."),
+ ("files/art/locked-characters/liam/v05/","Locked character art","Liam (locked look)","v05","2026-12-18","Locked Liam model sheet, full body and bust."),
+ ("files/art/locked-characters/will/v01/","Locked character art","Will (locked look)","v01","2026-12-18","Locked Will full body."),
+ ("files/art/image-rounds/round3-kit/","Image rounds","Round 3 kit","round 3","2026-12-18","Round 3 kit: character turnarounds and poses, mouth sheets A-X, eyes, hands, props, sets."),
+ ("files/art/image-rounds/round2-star-wars-cutaways/","Image rounds","Round 2 cutaways","round 2","2026-12-18","Round 2: Star Wars cutaway shots (unzipped)."),
+ ("files/art/image-rounds/round1-all-shots/","Image rounds","Round 1 shots","round 1","2026-12-18","Round 1: all storyboard shots by beat and shot number, plus the V10 project file (unzipped)."),
+ ("files/art/boards/","Image rounds","Planning board","2026-12-18","2026-12-18","One-page boards: the pipeline and the plan."),
+ ("files/tools/storyboard-study/v0.11/","Tools and builds","Storyboard Study","v0.11","2026-12-19","Latest Storyboard Study build."),
+ ("files/tools/storyboard-study/v0.10/","Tools and builds","Storyboard Study","v0.10","2026-12-19","Previous Storyboard Study build."),
+ ("files/tools/sketchbook-studio/v0.5/","Tools and builds","Sketchbook Studio","v0.5","2026-12-18","Sketchbook Studio build."),
+ ("files/tools/screenplay-stage/v0.1/","Tools and builds","Screenplay Stage","v0.1","2026-12-18","Screenplay Stage build."),
+ ("files/tools/soundtrack-source/","Tools and builds","Soundtrack Source","unnumbered","2026-12-18","Soundtrack Source build (Drive copy '(2)', no version number)."),
+ ("files/builds/director-review/v10/","Tools and builds","Director Review","V10","2026-12-18","Director Review V10. Drive held two V10 files with different names; both kept."),
+ ("files/builds/production-studio/v3-starter/","Tools and builds","AF Production Studio","V3 starter","2026-12-18","Production Studio V3 starter, unzipped. Needs its local Python server for full use; see its README.md."),
+ ("files/context/script/","Context","Working script","2026-12-18","2026-12-18","Working dialogue review of the sketch (runtime about 6:44)."),
+ ("files/context/prompts/round2/","Context","Gemini prompts","round 2","2026-12-18","Prompts used for the round 2 kit images, with the locked-look rules."),
+ ("VERSION_NOTES.md","Context","Version notes","rolling","2026-12-19","What changed in each version, and what is left out of the hub."),
 ]
-MIME = {'.json':'application/json','.mp4':'video/mp4','.png':'image/png','.txt':'text/plain','.html':'text/html','.md':'text/markdown'}
 def human(n):
-    for u in ['bytes','KB','MB']:
-        if n<1024 or u=='MB': return f"{n:.0f} {u}" if u=='bytes' else f"{n:.1f} {u}"
-        n/=1024
+    return f"{n} bytes" if n<1024 else (f"{n/1024:.1f} KB" if n<1024*1024 else f"{n/1048576:.1f} MB")
+paths=[]
+for dp,dn,fn in os.walk(os.path.join(root,'files')):
+    dn.sort()
+    for f in sorted(fn): paths.append(os.path.relpath(os.path.join(dp,f),root))
+paths.append('VERSION_NOTES.md')
 items=[]
-for p,kind,ver,date,desc in CAT:
-    fp=os.path.join(root,p); b=open(fp,'rb').read()
-    assert len(b) < 25*1024*1024, p
-    items.append(dict(path=p,name=os.path.basename(p),kind=kind,version=ver,date=date,bytes=len(b),size=human(len(b)),
-        sha256=hashlib.sha256(b).hexdigest(),mime=MIME[os.path.splitext(p)[1]],url=f"{fbase}/{p}",description=desc))
+for p in paths:
+    g=next((g for g in GROUPS if p.startswith(g[0])),None)
+    assert g, p
+    b=open(os.path.join(root,p),'rb').read(); assert len(b)<25*1024*1024,p
+    q=urllib.parse.quote(p)
+    ext=os.path.splitext(p)[1].lower()
+    it=dict(path=p,name=os.path.basename(p),section=g[1],group=g[2],version=g[3],date=g[4],bytes=len(b),size=human(len(b)),
+        sha256=hashlib.sha256(b).hexdigest(),mime=MIME.get(ext,'application/octet-stream'),url=f"{fbase}/{q}",description=g[5])
+    if ext=='.html': it['open_url']=f"{base}/{q}"
+    items.append(it)
 now=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 status={"summary":"Lip sync v0005 for Liam line ln-0010 is done.",
  "watch":"A 2-frame mouth opening between 'underestimate' and 'my' (after frame 68, before frame 71) still to check.",
  "pending":"Rhubarb Lip Sync download is waiting on Percy's yes.",
  "next":"Retest the same line, then carry the M/B/P fix to the other lines."}
-manifest={"hub":"AF Hub","project":"Almost Friday animation test","base_url":base,"files_base_url":fbase,"github_repo":"https://github.com/percypot/af-hub","updated":now,"status":status,
+manifest={"hub":"AF Hub","project":"Almost Friday animation test","base_url":base,"files_base_url":fbase,
+ "github_repo":"https://github.com/percypot/af-hub","updated":now,"status":status,
+ "how_to_read":"Every entry's url is a direct raw download. HTML tools also have open_url, which opens them as a working page.",
  "rules":["Curated: not the whole working archive.","No raw or full podcast audio, no zips.","Every version kept in its own folder; files are never overwritten."],
- "files":items}
-json.dump(manifest,open(os.path.join(root,'manifest.json'),'w'),indent=2)
+ "file_count":len(items),"files":items}
+json.dump(manifest,open(os.path.join(root,'manifest.json'),'w'),indent=1)
 e=html.escape
-rows=[]
-groups=[("Project state","Lip sync JSON|Soundtrack"),("Renders and stills","Test render|Still sheet|Note"),("Tools","Tool"),("Docs","Version notes")]
-sec=[]
-for title,keys in groups:
-    ks=keys.split('|'); g=[i for i in items if any(i['kind'].startswith(k) for k in ks)]
-    rs=''.join(f"<tr><td><a href=\"{e(i['url'])}\">{e(i['name'])}</a><div class=d>{e(i['description'])}</div></td><td>{e(i['version'])}</td><td>{e(i['date'])}</td><td>{e(i['size'])}</td></tr>" for i in g)
-    sec.append(f"<h2>{e(title)}</h2><table><tr><th>File</th><th>Version</th><th>Date</th><th>Size</th></tr>{rs}</table>")
+secs=["Project state","Locked character art","Renders and stills","Tools and builds","Image rounds","Context"]
+out=[]
+for s in secs:
+    gs=[g for g in GROUPS if g[1]==s]
+    rows=[]
+    for g in gs:
+        its=[i for i in items if i['path'].startswith(g[0])]
+        if not its: continue
+        def link(i):
+            extra=f' <a class=o href="{e(i["open_url"])}">open as page</a>' if 'open_url' in i else ''
+            return f'<li><a href="{e(i["url"])}">{e(i["name"])}</a> <span class=d>{e(i["size"])}</span>{extra}</li>'
+        lst=''.join(link(i) for i in its)
+        tot=human(sum(i['bytes'] for i in its))
+        body=f"<ul>{lst}</ul>" if len(its)<=6 else f"<details><summary>{len(its)} files, {tot}</summary><ul>{lst}</ul></details>"
+        rows.append(f"<tr><td><strong>{e(g[2])}</strong> <span class=v>{e(g[3])}</span><div class=d>{e(g[5])} ({e(g[4])})</div>{body}</td></tr>")
+    out.append(f"<h2>{e(s)}</h2><table>{''.join(rows)}</table>")
 page=f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AF Hub: Almost Friday animation files</title>
 <style>body{{background:#f6f1e4;color:#222;font-family:Georgia,'Times New Roman',serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}}
 h1{{font-weight:normal;margin-bottom:.2rem}}h2{{font-weight:normal;border-bottom:1px solid #cbbf9f;margin-top:2rem}}
-table{{width:100%;border-collapse:collapse}}td,th{{text-align:left;padding:.45rem .4rem;border-bottom:1px solid #e3dac3;vertical-align:top}}th{{font-weight:normal;color:#6b5f45}}
-a{{color:#7a3b12}}.d{{font-size:.88rem;color:#555}}.box{{background:#fffaf0;border:1px solid #d9ccaa;padding:.8rem 1rem}}code{{font-size:.9rem}}</style></head><body>
-<h1>AF Hub</h1><p>Curated files for the <em>Almost Friday</em> animation test: an animated short over a podcast skit. Every link below is a direct link to the raw file, served from the <a href="https://github.com/percypot/af-hub">af-hub GitHub repo</a>. Machine-readable list: <a href="{e(base)}/manifest.json">manifest.json</a>.</p>
+table{{width:100%;border-collapse:collapse}}td{{padding:.5rem .4rem;border-bottom:1px solid #e3dac3;vertical-align:top}}
+ul{{margin:.3rem 0;padding-left:1.2rem}}li{{margin:.1rem 0}}a{{color:#7a3b12}}a.o{{font-size:.85rem}}.d{{font-size:.88rem;color:#555}}.v{{color:#6b5f45}}
+.box{{background:#fffaf0;border:1px solid #d9ccaa;padding:.8rem 1rem}}code{{font-size:.9rem}}summary{{cursor:pointer;color:#6b5f45}}</style></head><body>
+<h1>AF Hub</h1><p>Curated files for the <em>Almost Friday</em> animation test: an animated short over a podcast skit. {len(items)} files. Each file link is a direct raw download from the <a href="https://github.com/percypot/af-hub">af-hub GitHub repo</a>; HTML tools also have an "open as page" link. Machine-readable list: <a href="{e(base)}/manifest.json">manifest.json</a>.</p>
 <div class=box><strong>Status ({now[:10]})</strong><ul><li>{e(status['summary'])}</li><li>To watch: {e(status['watch'])}</li><li>Pending: {e(status['pending'])}</li><li>Next: {e(status['next'])}</li></ul></div>
-{''.join(sec)}
+{''.join(out)}
 <h2>Big audio and video</h2><p>None linked yet. Large media stays on Google Drive and gets linked here only once it has a shareable link. Raw and full podcast audio is never hosted or linked here.</p>
 <h2>Versions</h2><p>Each version lives in its own folder (for example <code>files/lipsync/v0005/</code>). New versions are added next to old ones; nothing is overwritten. Each file's SHA-256 is in the manifest.</p>
 </body></html>"""
 open(os.path.join(root,'index.html'),'w').write(page)
-print(len(items),'files; manifest + index written')
+print(len(items),'files; manifest',os.path.getsize(os.path.join(root,'manifest.json')),'index',len(page))

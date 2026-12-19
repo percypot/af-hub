@@ -13,9 +13,15 @@
 ## Tools
 - Storyboard Study v0.10 and v0.11, Sketchbook Studio v0.5, Screenplay Stage v0.1, Soundtrack Source (unnumbered Drive copy, dated 2026-12-18).
 
+## Added 2026-12-19 (second release)
+- Locked character art: Liam v05 (model sheet, full body, bust) and Will v01 (full body), taken from the Production Studio V3 starter.
+- Image rounds: round 1 shots and round 2 cutaways (unzipped from their Drive zips), the round 3 kit (54 images) and two planning boards.
+- Current builds: Director Review V10 (two Drive copies), AF Production Studio V3 starter (unzipped).
+- Context: working script, round 2 Gemini prompts, Director Review V10 project saves.
+
 ## Left out of the hub on purpose
-- All raw and full podcast audio (the 07 Audio source files folder), and every zip.
-- The essays folder, AI image rounds, old Director Review builds and backups.
+- All raw and full podcast audio (the 07 Audio source files folder), and every zip (contents unzipped where included).
+- The essays folder, older builds (Director Review V4, V8, V9, Production Studio V2, old build zips), JSON backups.
 - The handover note and the workflow doc, until Percy says they can be public.
 
 ## Rule

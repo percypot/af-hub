@@ -1,0 +1,5 @@
+# Python 3.10–3.13 recommended
+numpy>=1.26,<3
+opencv-python-headless>=4.8,<5
+requests>=2.31,<3
+imageio-ffmpeg>=0.5,<1

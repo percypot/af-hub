@@ -1,0 +1,171 @@
+{
+  "import": [
+    {
+      "id": "B01-S01",
+      "unknown": [],
+      "objects": 4
+    },
+    {
+      "id": "B01-S02",
+      "unknown": [],
+      "objects": 4
+    },
+    {
+      "id": "B03-S01",
+      "unknown": [],
+      "objects": 1
+    },
+    {
+      "id": "B03-S02",
+      "unknown": [],
+      "objects": 1
+    },
+    {
+      "id": "B08-S01",
+      "unknown": [],
+      "objects": 4
+    },
+    {
+      "id": "B08-S02",
+      "unknown": [],
+      "objects": 4
+    }
+  ],
+  "mask": {
+    "selected_pixels": 31944,
+    "outside_identical": true
+  },
+  "palette": {
+    "changed": 6,
+    "all_colour_approval_reset": true
+  },
+  "cases": [
+    {
+      "report": {
+        "method": "layered vector",
+        "frames": 48,
+        "duration": 2,
+        "filename": "AF-B01-S01.mp4",
+        "audio": false
+      },
+      "ids": [
+        [
+          "id-1796972691003-rhl0lwnlasq",
+          "id-1796972691003-lh2e34dcdvn",
+          "id-1796972691003-3hjjyw62tlf",
+          "id-1796972691003-2yt7o5bcba9"
+        ],
+        [
+          "id-1796972691003-rhl0lwnlasq",
+          "id-1796972691003-lh2e34dcdvn",
+          "id-1796972691003-3hjjyw62tlf",
+          "id-1796972691003-2yt7o5bcba9"
+        ],
+        [
+          "id-1796972691003-rhl0lwnlasq",
+          "id-1796972691003-lh2e34dcdvn",
+          "id-1796972691003-3hjjyw62tlf",
+          "id-1796972691003-2yt7o5bcba9"
+        ],
+        [
+          "id-1796972691635-2by8re6zmw5",
+          "id-1796972691635-4j1m6710pqu",
+          "id-1796972691635-l4xums0djrq",
+          "id-1796972691635-lhlc09ucssg"
+        ]
+      ],
+      "media": true
+    },
+    {
+      "report": {
+        "method": "layered vector",
+        "frames": 48,
+        "duration": 2,
+        "filename": "AF-B03-S01.mp4",
+        "audio": false
+      },
+      "ids": [
+        [
+          "id-1796972692152-qh8qq2jaqiq"
+        ],
+        [
+          "id-1796972692152-qh8qq2jaqiq"
+        ],
+        [
+          "id-1796972692152-qh8qq2jaqiq"
+        ],
+        [
+          "id-1796972692152-qh8qq2jaqiq"
+        ],
+        [
+          "id-1796972692686-ebluenshn78"
+        ]
+      ],
+      "media": true
+    },
+    {
+      "report": {
+        "method": "layered vector",
+        "frames": 48,
+        "duration": 2,
+        "filename": "AF-B08-S01.mp4",
+        "audio": false
+      },
+      "ids": [
+        [
+          "id-1796972693153-mohkvlzpblr",
+          "id-1796972693153-ey734tztmgi",
+          "id-1796972693153-huol2yz2c5w",
+          "id-1796972693153-co16c4kxutn"
+        ],
+        [
+          "id-1796972693153-mohkvlzpblr",
+          "id-1796972693153-ey734tztmgi",
+          "id-1796972693153-huol2yz2c5w",
+          "id-1796972693153-co16c4kxutn"
+        ],
+        [
+          "id-1796972693153-mohkvlzpblr",
+          "id-1796972693153-ey734tztmgi",
+          "id-1796972693153-huol2yz2c5w",
+          "id-1796972693153-co16c4kxutn"
+        ],
+        [
+          "id-1796972693153-mohkvlzpblr",
+          "id-1796972693153-ey734tztmgi",
+          "id-1796972693153-huol2yz2c5w",
+          "id-1796972693153-co16c4kxutn"
+        ],
+        [
+          "id-1796972693153-mohkvlzpblr",
+          "id-1796972693153-ey734tztmgi",
+          "id-1796972693153-huol2yz2c5w",
+          "id-1796972693153-co16c4kxutn"
+        ],
+        [
+          "id-1796972693659-b9aj54kdmfr",
+          "id-1796972693660-o4omqlbiffm",
+          "id-1796972693660-pza9k5vmox",
+          "id-1796972693660-fzkzd0umqm"
+        ]
+      ],
+      "media": true
+    }
+  ],
+  "contact": {
+    "frames": 48,
+    "maxGripError": 0,
+    "singlePhone": true
+  },
+  "restored_media": true,
+  "sequence": {
+    "duration": 6.0,
+    "clips": 3
+  },
+  "comfy": {
+    "connected": false,
+    "errorMessage": "HTTPConnectionPool(host='127.0.0.1', port=8188): Max retries exceeded with url: /system_stats (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=8188): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+  },
+  "invalidation": true,
+  "errors": []
+}
