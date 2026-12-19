@@ -1,0 +1,14 @@
+name: no-overwrite
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Files under files/ may only be added
+        run: |
+          BASE="${{ github.event.before || github.event.pull_request.base.sha }}"
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then exit 0; fi
+          BAD=$(git diff --name-status "$BASE" HEAD -- files/ | grep -v '^A' || true)
+          if [ -n "$BAD" ]; then echo "Changed or removed existing files:"; echo "$BAD"; exit 1; fi

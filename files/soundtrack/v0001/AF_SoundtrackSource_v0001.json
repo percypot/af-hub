@@ -1,0 +1,1804 @@
+{
+ "model": "af-shared-model",
+ "modelVersion": "0.1",
+ "sample": false,
+ "project": {
+  "id": "almost-friday-rots",
+  "title": "Almost Friday: Revenge of the Sith sketch"
+ },
+ "source": {
+  "version": 1,
+  "audioFile": "Video_Project_18m4a.wav",
+  "sampleRate": 48000,
+  "orderState": "black_solid"
+ },
+ "matching": {
+  "primary": "lineId",
+  "fallback": "fuzzyContent",
+  "fuzzyThreshold": 0.8
+ },
+ "lines": [
+  {
+   "id": "ln-0001",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Alright, we can do mine.",
+    "audio": {
+     "sampleStart": 0,
+     "sampleEnd": 53760,
+     "cuts": []
+    }
+   },
+   "hash": "cece875a57",
+   "derived": {
+    "start": 0,
+    "end": 1.12,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 0,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0002",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, wait, let me let me grab something for real quick. Okay, you are",
+    "audio": {
+     "sampleStart": 120000,
+     "sampleEnd": 427200,
+     "cuts": []
+    }
+   },
+   "hash": "bc41c7f415",
+   "derived": {
+    "start": 2.5,
+    "end": 8.9,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 1,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0003",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Obi -Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith. Okay, I'm Anakin. You're Obi. Okay,",
+    "audio": {
+     "sampleStart": 427200,
+     "sampleEnd": 900000,
+     "cuts": []
+    }
+   },
+   "hash": "875d35cb97",
+   "derived": {
+    "start": 8.9,
+    "end": 18.75,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 2,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0004",
+   "content": {
+    "speaker": "WILL",
+    "words": "ready? Yep.",
+    "audio": {
+     "sampleStart": 921600,
+     "sampleEnd": 1008000,
+     "cuts": []
+    }
+   },
+   "hash": "41b5a4275f",
+   "derived": {
+    "start": 19.2,
+    "end": 21,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 3,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0005",
+   "content": {
+    "speaker": "WILL",
+    "words": "Your new empire don't make me kill you. Anakin my allegiance is to the Republic to democracy if you're not with me then you're my enemy only a Sith deals in absolutes I will do what I must you",
+    "audio": {
+     "sampleStart": 1008000,
+     "sampleEnd": 1704000,
+     "cuts": []
+    }
+   },
+   "hash": "0a5c3b0af6",
+   "derived": {
+    "start": 21,
+    "end": 35.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 4,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0006",
+   "content": {
+    "speaker": "LIAM",
+    "words": "will try I",
+    "audio": {
+     "sampleStart": 1704000,
+     "sampleEnd": 1881600,
+     "cuts": []
+    }
+   },
+   "hash": "e9c6e70211",
+   "derived": {
+    "start": 35.5,
+    "end": 39.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 5,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0007",
+   "content": {
+    "speaker": "WILL",
+    "words": "have failed you Anakin I have failed you Anakin Chancellor Palpatine is evil from my point of view the Jedi are evil then you are lost this",
+    "audio": {
+     "sampleStart": 1881600,
+     "sampleEnd": 2467200,
+     "cuts": []
+    }
+   },
+   "hash": "e82e44ba8b",
+   "derived": {
+    "start": 39.2,
+    "end": 51.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 6,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0008",
+   "content": {
+    "speaker": "LIAM",
+    "words": "is the for you my master it's",
+    "audio": {
+     "sampleStart": 2467200,
+     "sampleEnd": 2611200,
+     "cuts": []
+    }
+   },
+   "hash": "334c2dac02",
+   "derived": {
+    "start": 51.4,
+    "end": 54.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 7,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0009",
+   "content": {
+    "speaker": "WILL",
+    "words": "over Anakin I",
+    "audio": {
+     "sampleStart": 2611200,
+     "sampleEnd": 2726400,
+     "cuts": []
+    }
+   },
+   "hash": "8f04d36bf5",
+   "derived": {
+    "start": 54.4,
+    "end": 56.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 8,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0010",
+   "content": {
+    "speaker": "LIAM",
+    "words": "have the high ground you underestimate my power don't try it",
+    "audio": {
+     "sampleStart": 2726400,
+     "sampleEnd": 3009600,
+     "cuts": []
+    }
+   },
+   "hash": "cc8e2ef253",
+   "derived": {
+    "start": 56.8,
+    "end": 62.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 9,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0011",
+   "content": {
+    "speaker": "WILL",
+    "words": "you were the chosen one what you were the chosen one fuck really wait wait",
+    "audio": {
+     "sampleStart": 3009600,
+     "sampleEnd": 3595200,
+     "cuts": []
+    }
+   },
+   "hash": "71021aea6b",
+   "derived": {
+    "start": 62.7,
+    "end": 74.9,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 10,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0012",
+   "content": {
+    "speaker": "LIAM",
+    "words": "yes",
+    "audio": {
+     "sampleStart": 3595200,
+     "sampleEnd": 3624000,
+     "cuts": []
+    }
+   },
+   "hash": "9f8c0790b6",
+   "derived": {
+    "start": 74.9,
+    "end": 75.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 11,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0013",
+   "content": {
+    "speaker": "WILL",
+    "words": "it was said that you would destroy the Sith not join them You were to bring balance to the force not to leave it in darkness",
+    "audio": {
+     "sampleStart": 3624000,
+     "sampleEnd": 3955200,
+     "cuts": []
+    }
+   },
+   "hash": "abd6369117",
+   "derived": {
+    "start": 75.5,
+    "end": 82.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 12,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0014",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Fuck",
+    "audio": {
+     "sampleStart": 3955200,
+     "sampleEnd": 3974400,
+     "cuts": []
+    }
+   },
+   "hash": "c7852ee9a1",
+   "derived": {
+    "start": 82.4,
+    "end": 82.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 13,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0015",
+   "content": {
+    "speaker": "WILL",
+    "words": "What?",
+    "audio": {
+     "sampleStart": 3974400,
+     "sampleEnd": 4070400,
+     "cuts": []
+    }
+   },
+   "hash": "65d772fd18",
+   "derived": {
+    "start": 82.8,
+    "end": 84.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 14,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0016",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I'm the chosen one. Yes. Oh fuck. I was Cut those kids up like an hour ago.",
+    "audio": {
+     "sampleStart": 4070400,
+     "sampleEnd": 4358400,
+     "cuts": []
+    }
+   },
+   "hash": "190f3da3d3",
+   "derived": {
+    "start": 84.8,
+    "end": 90.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 15,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0017",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Oh",
+    "audio": {
+     "sampleStart": 4358400,
+     "sampleEnd": 4428000,
+     "cuts": []
+    }
+   },
+   "hash": "9fc0429d5d",
+   "derived": {
+    "start": 90.8,
+    "end": 92.25,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 16,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0018",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, um Fuck wish I knew that okay. Well, okay cool. I'm down to be the chosen one. I'll go back. No, it's too It's far too late. No, it's not. I'm the chosen one. Let me come back. You can't well I can just do me a favor Uh, people are gonna - there's some stuff in my past I just did, uh, and people would come out and talk about it, it's none of it's true. I didn't cut, like, 12 kids in half. You cut 12 kids in half? Well, yes, yes, and I sewed their bodies back together. Why'd you sew them back together? Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like.",
+    "audio": {
+     "sampleStart": 4444800,
+     "sampleEnd": 6083520,
+     "cuts": []
+    }
+   },
+   "hash": "ae3fba34da",
+   "derived": {
+    "start": 92.6,
+    "end": 126.74,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 17,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0019",
+   "content": {
+    "speaker": "WILL",
+    "words": "I made my little puppets.",
+    "audio": {
+     "sampleStart": 6187200,
+     "sampleEnd": 6251520,
+     "cuts": []
+    }
+   },
+   "hash": "37c34ba3ac",
+   "derived": {
+    "start": 128.9,
+    "end": 130.24,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 18,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0020",
+   "content": {
+    "speaker": "LIAM",
+    "words": "But I didn't know I was the chosen one, I was pissed",
+    "audio": {
+     "sampleStart": 6307200,
+     "sampleEnd": 6374400,
+     "cuts": []
+    }
+   },
+   "hash": "cf5e034bff",
+   "derived": {
+    "start": 131.4,
+    "end": 132.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 19,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0021",
+   "content": {
+    "speaker": "WILL",
+    "words": "at it. You're about - you're gonna bleed out and die here. No,",
+    "audio": {
+     "sampleStart": 6374400,
+     "sampleEnd": 6489600,
+     "cuts": []
+    }
+   },
+   "hash": "e3db712f61",
+   "derived": {
+    "start": 132.8,
+    "end": 135.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 20,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0022",
+   "content": {
+    "speaker": "LIAM",
+    "words": "dude.",
+    "audio": {
+     "sampleStart": 6489600,
+     "sampleEnd": 6504000,
+     "cuts": []
+    }
+   },
+   "hash": "741b5488fc",
+   "derived": {
+    "start": 135.2,
+    "end": 135.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 21,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0023",
+   "content": {
+    "speaker": "WILL",
+    "words": "No, you think this is this is too far gone. I think I'll be alright. No, you have set the Jedi back Centuries you have given the Sith the upper hand. Yeah, I mean we're fucked",
+    "audio": {
+     "sampleStart": 6504000,
+     "sampleEnd": 6985440,
+     "cuts": []
+    }
+   },
+   "hash": "b2010b6a96",
+   "derived": {
+    "start": 135.5,
+    "end": 145.53,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 22,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0024",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Did you guys like vote me as the chosen one or like how does that work?",
+    "audio": {
+     "sampleStart": 7012800,
+     "sampleEnd": 7161600,
+     "cuts": []
+    }
+   },
+   "hash": "4b6fadf531",
+   "derived": {
+    "start": 146.1,
+    "end": 149.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 23,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0025",
+   "content": {
+    "speaker": "WILL",
+    "words": "It's I'm just flattered I don't know it. Yes the council. Well, there was some pushback you who pushed back. I don't care But like who pushed back on it",
+    "audio": {
+     "sampleStart": 7161600,
+     "sampleEnd": 7550400,
+     "cuts": []
+    }
+   },
+   "hash": "f74b5ee2c8",
+   "derived": {
+    "start": 149.2,
+    "end": 157.3,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 24,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0026",
+   "content": {
+    "speaker": "WILL",
+    "words": "mace Windu didn't",
+    "audio": {
+     "sampleStart": 7550400,
+     "sampleEnd": 7651200,
+     "cuts": []
+    }
+   },
+   "hash": "7da6098699",
+   "derived": {
+    "start": 157.3,
+    "end": 159.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 25,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0027",
+   "content": {
+    "speaker": "LIAM",
+    "words": "mace windu",
+    "audio": {
+     "sampleStart": 7651200,
+     "sampleEnd": 7689600,
+     "cuts": []
+    }
+   },
+   "hash": "ce3c62842b",
+   "derived": {
+    "start": 159.4,
+    "end": 160.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 26,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0028",
+   "content": {
+    "speaker": "WILL",
+    "words": "didn't see you as Just, what, careful.",
+    "audio": {
+     "sampleStart": 7689600,
+     "sampleEnd": 7891200,
+     "cuts": []
+    }
+   },
+   "hash": "3dd31f2ce0",
+   "derived": {
+    "start": 160.2,
+    "end": 164.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 27,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0029",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Nothing, no, I think it's cool. I think he deserves a spot in the high council.",
+    "audio": {
+     "sampleStart": 7891200,
+     "sampleEnd": 8097600,
+     "cuts": []
+    }
+   },
+   "hash": "d079316f7a",
+   "derived": {
+    "start": 164.4,
+    "end": 168.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 28,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0030",
+   "content": {
+    "speaker": "LIAM",
+    "words": "So Mace Windo, okay, the janitor of the fucking high council did like my shit. He's got purple lightsaber, who gives a shit? He's",
+    "audio": {
+     "sampleStart": 8097600,
+     "sampleEnd": 8409600,
+     "cuts": []
+    }
+   },
+   "hash": "acc8470e48",
+   "derived": {
+    "start": 168.7,
+    "end": 175.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 29,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0031",
+   "content": {
+    "speaker": "WILL",
+    "words": "extremely",
+    "audio": {
+     "sampleStart": 8409600,
+     "sampleEnd": 8433600,
+     "cuts": []
+    }
+   },
+   "hash": "2dbb02d383",
+   "derived": {
+    "start": 175.2,
+    "end": 175.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 30,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0032",
+   "content": {
+    "speaker": "LIAM",
+    "words": "talented.",
+    "audio": {
+     "sampleStart": 8433600,
+     "sampleEnd": 8467200,
+     "cuts": []
+    }
+   },
+   "hash": "6fd64a3c77",
+   "derived": {
+    "start": 175.7,
+    "end": 176.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 31,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0033",
+   "content": {
+    "speaker": "WILL",
+    "words": "He was kind of the main one.",
+    "audio": {
+     "sampleStart": 8467200,
+     "sampleEnd": 8529600,
+     "cuts": []
+    }
+   },
+   "hash": "c088722ef5",
+   "derived": {
+    "start": 176.4,
+    "end": 177.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 32,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0034",
+   "content": {
+    "speaker": "LIAM",
+    "words": "That was the main one. And we need unanimous. So everyone else?",
+    "audio": {
+     "sampleStart": 8529600,
+     "sampleEnd": 8629920,
+     "cuts": []
+    }
+   },
+   "hash": "ee7fb1a934",
+   "derived": {
+    "start": 177.7,
+    "end": 179.79,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 33,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0035",
+   "content": {
+    "speaker": "WILL",
+    "words": "It wasn't really, you can kind of feel the force, you can kind of feel the",
+    "audio": {
+     "sampleStart": 8635200,
+     "sampleEnd": 8788800,
+     "cuts": []
+    }
+   },
+   "hash": "aed51edce6",
+   "derived": {
+    "start": 179.9,
+    "end": 183.1,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 34,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0036",
+   "content": {
+    "speaker": "LIAM",
+    "words": "- What did Yoda say?",
+    "audio": {
+     "sampleStart": 8788800,
+     "sampleEnd": 8825280,
+     "cuts": []
+    }
+   },
+   "hash": "e99c8a0b09",
+   "derived": {
+    "start": 183.1,
+    "end": 183.86,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 35,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0037",
+   "content": {
+    "speaker": "WILL",
+    "words": "What? What did Yoda say? Like, I don't know, I don't give a fuck, I'm just curious. Yoda sees potential in everyone and he saw high potential with you. What did he say, like exactly? I came to him and I said I think that I think that you were very powerful",
+    "audio": {
+     "sampleStart": 8832000,
+     "sampleEnd": 9345600,
+     "cuts": []
+    }
+   },
+   "hash": "5b8be741be",
+   "derived": {
+    "start": 184,
+    "end": 194.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 36,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0038",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I set the",
+    "audio": {
+     "sampleStart": 9345600,
+     "sampleEnd": 9369600,
+     "cuts": []
+    }
+   },
+   "hash": "12205e1fbe",
+   "derived": {
+    "start": 194.7,
+    "end": 195.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 37,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0039",
+   "content": {
+    "speaker": "WILL",
+    "words": "scene what like how did you guys start talking about read the council? This is after mace had",
+    "audio": {
+     "sampleStart": 9369600,
+     "sampleEnd": 9537600,
+     "cuts": []
+    }
+   },
+   "hash": "b927742d08",
+   "derived": {
+    "start": 195.2,
+    "end": 198.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 38,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0040",
+   "content": {
+    "speaker": "LIAM",
+    "words": "pushed back.",
+    "audio": {
+     "sampleStart": 9537600,
+     "sampleEnd": 9576000,
+     "cuts": []
+    }
+   },
+   "hash": "df7f98f7a3",
+   "derived": {
+    "start": 198.7,
+    "end": 199.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 39,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0041",
+   "content": {
+    "speaker": "WILL",
+    "words": "So where are you sitting in my chair my seat? You've seen it Yeah, Yoda sitting in his seat. You've seen it. No, actually he hologrammed in for this. Oh shit Really cuz it was about you he was",
+    "audio": {
+     "sampleStart": 9576000,
+     "sampleEnd": 10027200,
+     "cuts": []
+    }
+   },
+   "hash": "446b018898",
+   "derived": {
+    "start": 199.5,
+    "end": 208.9,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 40,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0042",
+   "content": {
+    "speaker": "LIAM",
+    "words": "busy, but",
+    "audio": {
+     "sampleStart": 10027200,
+     "sampleEnd": 10051200,
+     "cuts": []
+    }
+   },
+   "hash": "a6f71257b1",
+   "derived": {
+    "start": 208.9,
+    "end": 209.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 41,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0043",
+   "content": {
+    "speaker": "WILL",
+    "words": "he knew that you yeah, we're the topic of discussion This",
+    "audio": {
+     "sampleStart": 10051200,
+     "sampleEnd": 10233600,
+     "cuts": []
+    }
+   },
+   "hash": "baad103d44",
+   "derived": {
+    "start": 209.4,
+    "end": 213.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 42,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0044",
+   "content": {
+    "speaker": "LIAM",
+    "words": "is so crazy and",
+    "audio": {
+     "sampleStart": 10233600,
+     "sampleEnd": 10267200,
+     "cuts": []
+    }
+   },
+   "hash": "aecbe012c9",
+   "derived": {
+    "start": 213.2,
+    "end": 213.9,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 43,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0045",
+   "content": {
+    "speaker": "WILL",
+    "words": "I told him I told him I wanted to elevate you to the next level",
+    "audio": {
+     "sampleStart": 10267200,
+     "sampleEnd": 10488000,
+     "cuts": []
+    }
+   },
+   "hash": "001154c0a3",
+   "derived": {
+    "start": 213.9,
+    "end": 218.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 44,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0046",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Mace pushback, bro. Wait real quick. Just want you to know that needs a lot to me. Of",
+    "audio": {
+     "sampleStart": 10488000,
+     "sampleEnd": 10699200,
+     "cuts": []
+    }
+   },
+   "hash": "44ccb718ad",
+   "derived": {
+    "start": 218.5,
+    "end": 222.9,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 45,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0047",
+   "content": {
+    "speaker": "WILL",
+    "words": "course I mean you deserve it Yoda. I told him everything I told him about your training the force would you say though? What so",
+    "audio": {
+     "sampleStart": 10699200,
+     "sampleEnd": 11049600,
+     "cuts": []
+    }
+   },
+   "hash": "4a337eaf99",
+   "derived": {
+    "start": 222.9,
+    "end": 230.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 46,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0048",
+   "content": {
+    "speaker": "LIAM",
+    "words": "like I'm good and shit. Yeah",
+    "audio": {
+     "sampleStart": 11049600,
+     "sampleEnd": 11112000,
+     "cuts": []
+    }
+   },
+   "hash": "6a62e8d138",
+   "derived": {
+    "start": 230.2,
+    "end": 231.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 47,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0049",
+   "content": {
+    "speaker": "WILL",
+    "words": "I said that you clearly have a lot of drive to like you have passion I can see the force you're kind of an antenna for the force and I think you feel that too. You know that",
+    "audio": {
+     "sampleStart": 11112000,
+     "sampleEnd": 11635200,
+     "cuts": []
+    }
+   },
+   "hash": "1da94937cd",
+   "derived": {
+    "start": 231.5,
+    "end": 242.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 48,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0050",
+   "content": {
+    "speaker": "WILL",
+    "words": "You shouldn't have to take that from me and Yoda said he agreed and he",
+    "audio": {
+     "sampleStart": 11635200,
+     "sampleEnd": 11841600,
+     "cuts": []
+    }
+   },
+   "hash": "141c057723",
+   "derived": {
+    "start": 242.4,
+    "end": 246.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 49,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0051",
+   "content": {
+    "speaker": "LIAM",
+    "words": "wanted to yes",
+    "audio": {
+     "sampleStart": 11841600,
+     "sampleEnd": 11889600,
+     "cuts": []
+    }
+   },
+   "hash": "0e73f15588",
+   "derived": {
+    "start": 246.7,
+    "end": 247.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 50,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0052",
+   "content": {
+    "speaker": "WILL",
+    "words": "But he said he wanted to see it out. Okay, but again now you are legless and armless and with a guard like the big head Say the big wrinkly forehead say",
+    "audio": {
+     "sampleStart": 11889600,
+     "sampleEnd": 12265440,
+     "cuts": []
+    }
+   },
+   "hash": "30b4be9f53",
+   "derived": {
+    "start": 247.7,
+    "end": 255.53,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 51,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0053",
+   "content": {
+    "speaker": "WILL",
+    "words": "He",
+    "audio": {
+     "sampleStart": 12331200,
+     "sampleEnd": 12366720,
+     "cuts": []
+    }
+   },
+   "hash": "ed7964ece6",
+   "derived": {
+    "start": 256.9,
+    "end": 257.64,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 52,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0054",
+   "content": {
+    "speaker": "WILL",
+    "words": "O's out all that stuff from remember when he was going to",
+    "audio": {
+     "sampleStart": 12412800,
+     "sampleEnd": 12748800,
+     "cuts": []
+    }
+   },
+   "hash": "592c77f38f",
+   "derived": {
+    "start": 258.6,
+    "end": 265.6,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 53,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0055",
+   "content": {
+    "speaker": "WILL",
+    "words": "Tattooine oh and the desert Came out to be true Like like all of it like everything you heard oh Yeah, like literally everything you heard was true. I could see it I can't I've known the guy for 20 years. He's doing that the whole time.",
+    "audio": {
+     "sampleStart": 12748800,
+     "sampleEnd": 13550400,
+     "cuts": []
+    }
+   },
+   "hash": "fae21c7a4f",
+   "derived": {
+    "start": 265.6,
+    "end": 282.3,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 54,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0056",
+   "content": {
+    "speaker": "LIAM",
+    "words": "He's like mad weird around Padme Like mad weird really yeah, I like hugging her and shit for like a little bit too long",
+    "audio": {
+     "sampleStart": 13550400,
+     "sampleEnd": 13836960,
+     "cuts": []
+    }
+   },
+   "hash": "a8732bd644",
+   "derived": {
+    "start": 282.3,
+    "end": 288.27,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 55,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0057",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Well damn dude. I don't even know what to say. Thank you though. Thank you for like going to bat for me. It's too late.",
+    "audio": {
+     "sampleStart": 13896000,
+     "sampleEnd": 14141280,
+     "cuts": []
+    }
+   },
+   "hash": "82cce26292",
+   "derived": {
+    "start": 289.5,
+    "end": 294.61,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 56,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0058",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I Don't think so. Yeah, I think I'm chosen one still. What",
+    "audio": {
+     "sampleStart": 14217600,
+     "sampleEnd": 14318400,
+     "cuts": []
+    }
+   },
+   "hash": "88db6b3f57",
+   "derived": {
+    "start": 296.2,
+    "end": 298.3,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 57,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0059",
+   "content": {
+    "speaker": "WILL",
+    "words": "are you gonna do?",
+    "audio": {
+     "sampleStart": 14318400,
+     "sampleEnd": 14352000,
+     "cuts": []
+    }
+   },
+   "hash": "46137c2c1c",
+   "derived": {
+    "start": 298.3,
+    "end": 299,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 58,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0060",
+   "content": {
+    "speaker": "LIAM",
+    "words": "You have one arm",
+    "audio": {
+     "sampleStart": 14352000,
+     "sampleEnd": 14385600,
+     "cuts": []
+    }
+   },
+   "hash": "234020d82d",
+   "derived": {
+    "start": 299,
+    "end": 299.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 59,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0061",
+   "content": {
+    "speaker": "WILL",
+    "words": "robot",
+    "audio": {
+     "sampleStart": 14385600,
+     "sampleEnd": 14419200,
+     "cuts": []
+    }
+   },
+   "hash": "9760f10a8d",
+   "derived": {
+    "start": 299.7,
+    "end": 300.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 60,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0062",
+   "content": {
+    "speaker": "LIAM",
+    "words": "arm robot arm already had a robot arm two robot arms fine with me Actually, I still have an arm with me.",
+    "audio": {
+     "sampleStart": 14419200,
+     "sampleEnd": 14696640,
+     "cuts": []
+    }
+   },
+   "hash": "b83ed2c6f1",
+   "derived": {
+    "start": 300.4,
+    "end": 306.18,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 61,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0063",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I I lost my legs.",
+    "audio": {
+     "sampleStart": 14745600,
+     "sampleEnd": 14795520,
+     "cuts": []
+    }
+   },
+   "hash": "58ced0ef27",
+   "derived": {
+    "start": 307.2,
+    "end": 308.24,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 62,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0064",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Yeah, legs are gone. This actually might be a good thing, low -key.",
+    "audio": {
+     "sampleStart": 14870400,
+     "sampleEnd": 15057120,
+     "cuts": []
+    }
+   },
+   "hash": "71846f3ac7",
+   "derived": {
+    "start": 309.8,
+    "end": 313.69,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 63,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0065",
+   "content": {
+    "speaker": "WILL",
+    "words": "I don't think so. This isn't like when basketball players, they tear their ACL, they say they're going to come back stronger. I don't think this is like that. I think this is like for sure it's like career ending. Sorry, I'm just like",
+    "audio": {
+     "sampleStart": 15067200,
+     "sampleEnd": 15656160,
+     "cuts": []
+    }
+   },
+   "hash": "c00f356356",
+   "derived": {
+    "start": 313.9,
+    "end": 326.17,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 64,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0066",
+   "content": {
+    "speaker": "LIAM",
+    "words": "fucking Yoda thinks I'm the chosen",
+    "audio": {
+     "sampleStart": 15667200,
+     "sampleEnd": 15816000,
+     "cuts": []
+    }
+   },
+   "hash": "7db709298a",
+   "derived": {
+    "start": 326.4,
+    "end": 329.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 65,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0067",
+   "content": {
+    "speaker": "WILL",
+    "words": "one. I know, it's cool. I mean, I've been in your shoes. I remember when Qui -Gon Jinn spoke up for",
+    "audio": {
+     "sampleStart": 15816000,
+     "sampleEnd": 16084800,
+     "cuts": []
+    }
+   },
+   "hash": "37ff25c439",
+   "derived": {
+    "start": 329.5,
+    "end": 335.1,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 66,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0068",
+   "content": {
+    "speaker": "LIAM",
+    "words": "me. That's different though, because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one",
+    "audio": {
+     "sampleStart": 16084800,
+     "sampleEnd": 16322880,
+     "cuts": []
+    }
+   },
+   "hash": "e69ac8970d",
+   "derived": {
+    "start": 335.1,
+    "end": 340.06,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 67,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0069",
+   "content": {
+    "speaker": "LIAM",
+    "words": "You're good you killed Darth Maul good for you Yeah,",
+    "audio": {
+     "sampleStart": 16464000,
+     "sampleEnd": 16584000,
+     "cuts": []
+    }
+   },
+   "hash": "a05860370c",
+   "derived": {
+    "start": 343,
+    "end": 345.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 68,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0070",
+   "content": {
+    "speaker": "WILL",
+    "words": "but you're kind of like you were kind of like a bust chosen one though. Not yet, though Mmm, look down look up. See where you are. Remember how we got here All right The high tides coming. Yeah, she's probably gonna burn you to death unless you happen",
+    "audio": {
+     "sampleStart": 16584000,
+     "sampleEnd": 17366400,
+     "cuts": []
+    }
+   },
+   "hash": "d61aa52408",
+   "derived": {
+    "start": 345.5,
+    "end": 361.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 69,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0071",
+   "content": {
+    "speaker": "LIAM",
+    "words": "teens",
+    "audio": {
+     "sampleStart": 17366400,
+     "sampleEnd": 17380800,
+     "cuts": []
+    }
+   },
+   "hash": "2260da1329",
+   "derived": {
+    "start": 361.8,
+    "end": 362.1,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 70,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0072",
+   "content": {
+    "speaker": "WILL",
+    "words": "gonna come scoop. Pardon. Papal teen He's coming here.",
+    "audio": {
+     "sampleStart": 17376000,
+     "sampleEnd": 17534400,
+     "cuts": []
+    }
+   },
+   "hash": "5dbfeeca0e",
+   "derived": {
+    "start": 362,
+    "end": 365.3,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 71,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0073",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Mm -hmm, Cassidy's coming, Scoop, if you want to chill.",
+    "audio": {
+     "sampleStart": 17534400,
+     "sampleEnd": 17700480,
+     "cuts": []
+    }
+   },
+   "hash": "97d234208d",
+   "derived": {
+    "start": 365.3,
+    "end": 368.76,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 72,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0074",
+   "content": {
+    "speaker": "WILL",
+    "words": "Do you want me to help you out?",
+    "audio": {
+     "sampleStart": 17769600,
+     "sampleEnd": 17825760,
+     "cuts": []
+    }
+   },
+   "hash": "5027d51279",
+   "derived": {
+    "start": 370.2,
+    "end": 371.37,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 73,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0075",
+   "content": {
+    "speaker": "WILL",
+    "words": "I feel like if I come down there, you're going to swing the lightsaber at me.",
+    "audio": {
+     "sampleStart": 17870400,
+     "sampleEnd": 17985120,
+     "cuts": []
+    }
+   },
+   "hash": "76dd676786",
+   "derived": {
+    "start": 372.3,
+    "end": 374.69,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 74,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0076",
+   "content": {
+    "speaker": "WILL",
+    "words": "Nope.",
+    "audio": {
+     "sampleStart": 18144000,
+     "sampleEnd": 18162720,
+     "cuts": []
+    }
+   },
+   "hash": "75230ff699",
+   "derived": {
+    "start": 378,
+    "end": 378.39,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 75,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0077",
+   "content": {
+    "speaker": "WILL",
+    "words": "Swear to God? Swear to God.",
+    "audio": {
+     "sampleStart": 18220800,
+     "sampleEnd": 18276960,
+     "cuts": []
+    }
+   },
+   "hash": "e81ff79d27",
+   "derived": {
+    "start": 379.6,
+    "end": 380.77,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 76,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0078",
+   "content": {
+    "speaker": "WILL",
+    "words": "Do you have your lightsaber on you?",
+    "audio": {
+     "sampleStart": 18369600,
+     "sampleEnd": 18439200,
+     "cuts": []
+    }
+   },
+   "hash": "8d4584f2e6",
+   "derived": {
+    "start": 382.7,
+    "end": 384.15,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 77,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0079",
+   "content": {
+    "speaker": "WILL",
+    "words": "No.",
+    "audio": {
+     "sampleStart": 18528000,
+     "sampleEnd": 18550080,
+     "cuts": []
+    }
+   },
+   "hash": "d8c215cb82",
+   "derived": {
+    "start": 386,
+    "end": 386.46,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 78,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0080",
+   "content": {
+    "speaker": "WILL",
+    "words": "It's in the lava. You promise? Promise. OK, I'm going to help you out. OK. All right? OK. I'm gonna come reach for your hand, okay?",
+    "audio": {
+     "sampleStart": 18628800,
+     "sampleEnd": 18953280,
+     "cuts": []
+    }
+   },
+   "hash": "963c80b7a1",
+   "derived": {
+    "start": 388.1,
+    "end": 394.86,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 79,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0081",
+   "content": {
+    "speaker": "WILL",
+    "words": "Thank you so much",
+    "audio": {
+     "sampleStart": 18998400,
+     "sampleEnd": 19138560,
+     "cuts": []
+    }
+   },
+   "hash": "b027e75424",
+   "derived": {
+    "start": 395.8,
+    "end": 398.72,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 80,
+    "state": "black_solid"
+   }
+  }
+ ]
+}

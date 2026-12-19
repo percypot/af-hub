@@ -1,0 +1,19 @@
+LIAM ln-0010 lip-sync test: closed-mouth timing note
+Line: "have the high ground you underestimate my power don't try it" (5.9 s, audio from Video_Project_18m4a.wav 56.8-62.7 s; clip starts 0.3 s before the line so times below are clip time).
+Cues: AF_LipSync_v0004.json, ln-0010 (30 cues). Heads: the 9 ready-made Liam heads (liam_viseme_A..X). Render: 24 fps.
+Shape A = closed lips (M, B, P). Only 3 A cues exist in the whole line, all inside "my".
+
+WORDS THAT NEED A CLOSED MOUTH
+1. "underestimate" 2.38-2.96 s. M in "-mate" is at about 2.8-2.9 s.
+   Cues there: C 2.77-2.84, B 2.84-3.05 (B = teeth together, slightly open). NO A. VERDICT: lips do not shut. MISS.
+2. "my" 2.96-3.48 s. Initial M.
+   A cues: 3.05-3.13 (80 ms), 3.23-3.31 (80 ms), 3.39-3.46 (70 ms). Each is 2 frames at 24 fps.
+   Between them: C 3.13-3.18, B 3.18-3.23, C 3.31-3.39. VERDICT: lips close, but LATE (0.09 s after the word start at 2.96, with B 2.84-3.05 before it) and the mouth stutters shut-open-shut-open-shut three times on one syllable. It reads as a flutter, not one M. LATE and FLICKERY.
+3. "power" 3.48-4.16 s. P at the word start.
+   Cue at the start: C 3.46-3.70 (open). NO A. VERDICT: P does not close. MISS.
+4. B, "try", "it": no B/P/M in the line. B-shaped cues (shape B) are teeth-together consonants, not the closed shape.
+
+SUMMARY: 1 of 3 closure moments closes at all, and that one is late and fluttering. M in "underestimate" and P in "power" never shut.
+Likely causes: (a) word-level alignment is coarse (the word "my" spans 0.52 s), so the engine cannot tell where inside the word M starts; (b) the min-hold setting (24 fps, 0.08 s gap) lets short A cues split or drop; (c) Rhubarb has no closed-lip cue for a word-internal M.
+Suggested fixes for v0005: force A at the start of any word beginning with m, b or p (and at M/B/P inside words by phoneme), hold A at least 3 frames (125 ms) and merge A cues that are closer than 120 ms; for M in the middle of a word insert A 1-2 frames before the next vowel. Percy's hunch: the jaw/closed mouth matters most because the moustache hides the top lip, so A should also pull the jaw up (lower head or chin).
+Not checked by ear: I cannot hear audio here; timing is judged from cue data against word times, and the speech/silence check (speech cues louder than X cues) confirms the cues line up with the audio at /48000.

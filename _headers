@@ -1,0 +1,7 @@
+/*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
+/files/*
+  Cache-Control: public, max-age=300
+/manifest.json
+  Cache-Control: no-cache
