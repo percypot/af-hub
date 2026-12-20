@@ -1,0 +1,3634 @@
+{
+ "model": "af-shared-model",
+ "modelVersion": "0.1",
+ "sample": false,
+ "project": {
+  "id": "almost-friday-rots",
+  "title": "Almost Friday: Revenge of the Sith sketch"
+ },
+ "source": {
+  "version": 10,
+  "audioFile": "Video_Project_18m4a.wav",
+  "sampleRate": 48000,
+  "orderState": "black_solid"
+ },
+ "matching": {
+  "primary": "lineId",
+  "fallback": "fuzzyContent",
+  "fuzzyThreshold": 0.8
+ },
+ "lines": [
+  {
+   "id": "ln-0001",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Alright, we can do mine.",
+    "audio": {
+     "sampleStart": 0,
+     "sampleEnd": 53760,
+     "cuts": []
+    }
+   },
+   "hash": "cece875a57",
+   "derived": {
+    "start": 0,
+    "end": 1.12,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 0,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0002a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, wait, let me let me grab something for real quick.",
+    "audio": {
+     "sampleStart": 120000,
+     "sampleEnd": 288041,
+     "cuts": []
+    }
+   },
+   "hash": "402eb0bb55",
+   "derived": {
+    "start": 2.5,
+    "end": 6.001,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 1,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0002b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, you are Obi-Wan Kenobi.",
+    "audio": {
+     "sampleStart": 288041,
+     "sampleEnd": 484278,
+     "cuts": []
+    }
+   },
+   "hash": "7b380bad4f",
+   "derived": {
+    "start": 6.001,
+    "end": 10.089,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 2,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0003ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith.",
+    "audio": {
+     "sampleStart": 484278,
+     "sampleEnd": 758215,
+     "cuts": []
+    }
+   },
+   "hash": "c66b5655d1",
+   "derived": {
+    "start": 10.089,
+    "end": 15.796,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 3,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0003bba",
+   "content": {
+    "speaker": "WILL",
+    "words": "Okay, I'm Anakin.",
+    "audio": {
+     "sampleStart": 754792,
+     "sampleEnd": 840817,
+     "cuts": []
+    }
+   },
+   "hash": "543421df56",
+   "derived": {
+    "start": 15.725,
+    "end": 17.517,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 4,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0003bbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "You're Obi.",
+    "audio": {
+     "sampleStart": 840817,
+     "sampleEnd": 872569,
+     "cuts": []
+    }
+   },
+   "hash": "65efdd497d",
+   "derived": {
+    "start": 17.517,
+    "end": 18.179,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 5,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0003bbbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "Okay,",
+    "audio": {
+     "sampleStart": 872569,
+     "sampleEnd": 900000,
+     "cuts": []
+    }
+   },
+   "hash": "af2f393c38",
+   "derived": {
+    "start": 18.179,
+    "end": 18.75,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 6,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0004a",
+   "content": {
+    "speaker": "WILL",
+    "words": "ready?",
+    "audio": {
+     "sampleStart": 921600,
+     "sampleEnd": 946565,
+     "cuts": []
+    }
+   },
+   "hash": "ada549555a",
+   "derived": {
+    "start": 19.2,
+    "end": 19.72,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 7,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0004b",
+   "content": {
+    "speaker": "WILL",
+    "words": "Yep.",
+    "audio": {
+     "sampleStart": 946565,
+     "sampleEnd": 986259,
+     "cuts": []
+    }
+   },
+   "hash": "6276467e08",
+   "derived": {
+    "start": 19.72,
+    "end": 20.547,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 8,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0005",
+   "content": {
+    "speaker": "WILL",
+    "words": "Your new empire don't make me kill you. Anakin my allegiance is to the Republic to democracy if you're not with me then you're my enemy only a Sith deals in absolutes I will do what I must you",
+    "audio": {
+     "sampleStart": 977307,
+     "sampleEnd": 1704000,
+     "cuts": []
+    }
+   },
+   "hash": "074aa820f7",
+   "derived": {
+    "start": 20.361,
+    "end": 35.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 9,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0006",
+   "content": {
+    "speaker": "LIAM",
+    "words": "will try I",
+    "audio": {
+     "sampleStart": 1704000,
+     "sampleEnd": 1870187,
+     "cuts": []
+    }
+   },
+   "hash": "c583509e08",
+   "derived": {
+    "start": 35.5,
+    "end": 38.962,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 10,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0007a",
+   "content": {
+    "speaker": "WILL",
+    "words": "have failed you Anakin I have failed you Anakin Chancellor Palpatine is evil from",
+    "audio": {
+     "sampleStart": 1854179,
+     "sampleEnd": 2250844,
+     "cuts": []
+    }
+   },
+   "hash": "cac3bcde4c",
+   "derived": {
+    "start": 38.629,
+    "end": 46.893,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 11,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0007ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "my point of view the Jedi are evil",
+    "audio": {
+     "sampleStart": 2239702,
+     "sampleEnd": 2351690,
+     "cuts": []
+    }
+   },
+   "hash": "ed6622cefb",
+   "derived": {
+    "start": 46.66,
+    "end": 48.994,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 12,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0007bb",
+   "content": {
+    "speaker": "WILL",
+    "words": "then you are lost",
+    "audio": {
+     "sampleStart": 2351690,
+     "sampleEnd": 2441264,
+     "cuts": []
+    }
+   },
+   "hash": "8e02a132f9",
+   "derived": {
+    "start": 48.994,
+    "end": 50.86,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 13,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0008",
+   "content": {
+    "speaker": "LIAM",
+    "words": "is the for you my master it's",
+    "audio": {
+     "sampleStart": 2446032,
+     "sampleEnd": 2586598,
+     "cuts": []
+    }
+   },
+   "hash": "207373d5d8",
+   "derived": {
+    "start": 50.959,
+    "end": 53.887,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 14,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0009",
+   "content": {
+    "speaker": "WILL",
+    "words": "over Anakin I",
+    "audio": {
+     "sampleStart": 2591748,
+     "sampleEnd": 2690035,
+     "cuts": []
+    }
+   },
+   "hash": "918329307b",
+   "derived": {
+    "start": 53.995,
+    "end": 56.042,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 15,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0010a",
+   "content": {
+    "speaker": "WILL",
+    "words": "have the high ground",
+    "audio": {
+     "sampleStart": 2690660,
+     "sampleEnd": 2803826,
+     "cuts": []
+    }
+   },
+   "hash": "0c742ff0b3",
+   "derived": {
+    "start": 56.055,
+    "end": 58.413,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 16,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0010b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "you underestimate my power",
+    "audio": {
+     "sampleStart": 2800000,
+     "sampleEnd": 2911680,
+     "cuts": []
+    }
+   },
+   "hash": "b517a3a903",
+   "derived": {
+    "start": 58.333,
+    "end": 60.66,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 17,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0010c",
+   "content": {
+    "speaker": "WILL",
+    "words": "don't try it",
+    "audio": {
+     "sampleStart": 2911680,
+     "sampleEnd": 3000097,
+     "cuts": []
+    }
+   },
+   "hash": "304a29c9af",
+   "derived": {
+    "start": 60.66,
+    "end": 62.502,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 18,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0011a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "you",
+    "audio": {
+     "sampleStart": 3002007,
+     "sampleEnd": 3207130,
+     "cuts": []
+    }
+   },
+   "hash": "4585446afb",
+   "derived": {
+    "start": 62.542,
+    "end": 66.815,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 19,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0011b",
+   "content": {
+    "speaker": "WILL",
+    "words": "were the chosen one what",
+    "audio": {
+     "sampleStart": 3200791,
+     "sampleEnd": 3315519,
+     "cuts": []
+    }
+   },
+   "hash": "9c1aaf4807",
+   "derived": {
+    "start": 66.683,
+    "end": 69.073,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 20,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0011c",
+   "content": {
+    "speaker": "LIAM",
+    "words": "you",
+    "audio": {
+     "sampleStart": 3314511,
+     "sampleEnd": 3359520,
+     "cuts": []
+    }
+   },
+   "hash": "7cfe7e8d1e",
+   "derived": {
+    "start": 69.052,
+    "end": 69.99,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 21,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0011d",
+   "content": {
+    "speaker": "WILL",
+    "words": "were the chosen one fuck",
+    "audio": {
+     "sampleStart": 3359520,
+     "sampleEnd": 3484800,
+     "cuts": []
+    }
+   },
+   "hash": "c39fd5d3b9",
+   "derived": {
+    "start": 69.99,
+    "end": 72.6,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 22,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0011e",
+   "content": {
+    "speaker": "LIAM",
+    "words": "really wait wait",
+    "audio": {
+     "sampleStart": 3484800,
+     "sampleEnd": 3604572,
+     "cuts": []
+    }
+   },
+   "hash": "79c895c474",
+   "derived": {
+    "start": 72.6,
+    "end": 75.095,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 23,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0013a",
+   "content": {
+    "speaker": "WILL",
+    "words": "yes it was said that you would destroy the Sith not join them You were to bring balance to the force not to leave it in darkness",
+    "audio": {
+     "sampleStart": 3604239,
+     "sampleEnd": 3922154,
+     "cuts": []
+    }
+   },
+   "hash": "698b9c6295",
+   "derived": {
+    "start": 75.088,
+    "end": 81.712,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 24,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0013b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Fuck",
+    "audio": {
+     "sampleStart": 3923962,
+     "sampleEnd": 3984874,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0013b",
+    "ln-0014"
+   ],
+   "hash": "20951e58e7",
+   "derived": {
+    "start": 81.749,
+    "end": 83.018,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 25,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0015",
+   "content": {
+    "speaker": "WILL",
+    "words": "What?",
+    "audio": {
+     "sampleStart": 3982930,
+     "sampleEnd": 4063094,
+     "cuts": []
+    }
+   },
+   "hash": "897a788065",
+   "derived": {
+    "start": 82.978,
+    "end": 84.648,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 26,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0016a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I'm the chosen one.",
+    "audio": {
+     "sampleStart": 4060206,
+     "sampleEnd": 4110054,
+     "cuts": []
+    }
+   },
+   "hash": "8eb6705881",
+   "derived": {
+    "start": 84.588,
+    "end": 85.626,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 27,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0016ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "Yes.",
+    "audio": {
+     "sampleStart": 4110054,
+     "sampleEnd": 4142749,
+     "cuts": []
+    }
+   },
+   "hash": "9ce89b828c",
+   "derived": {
+    "start": 85.626,
+    "end": 86.307,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 28,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0016bb",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Oh fuck. I was Got those kids up like an hour ago. Oh",
+    "audio": {
+     "sampleStart": 4142749,
+     "sampleEnd": 4438966,
+     "cuts": []
+    }
+   },
+   "hash": "9389bdf4ab",
+   "derived": {
+    "start": 86.307,
+    "end": 92.478,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 29,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018aa",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay, um Fuck wish I knew that okay. Well, okay cool. I'm down to be the chosen one. I'll go back.",
+    "audio": {
+     "sampleStart": 4396422,
+     "sampleEnd": 4748352,
+     "cuts": []
+    }
+   },
+   "hash": "c37be0dbac",
+   "derived": {
+    "start": 91.592,
+    "end": 98.924,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 30,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018b",
+   "content": {
+    "speaker": "WILL",
+    "words": "No, it's too It's far too late.",
+    "audio": {
+     "sampleStart": 4749947,
+     "sampleEnd": 4842720,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0018ab",
+    "ln-0018b"
+   ],
+   "hash": "0db89f239b",
+   "derived": {
+    "start": 98.957,
+    "end": 100.89,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 31,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018c",
+   "content": {
+    "speaker": "LIAM",
+    "words": "No, it's not. I'm the chosen one. Let me come back.",
+    "audio": {
+     "sampleStart": 4842720,
+     "sampleEnd": 4914240,
+     "cuts": []
+    }
+   },
+   "hash": "f3fe4e12a5",
+   "derived": {
+    "start": 100.89,
+    "end": 102.38,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 32,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018d",
+   "content": {
+    "speaker": "WILL",
+    "words": "You can't",
+    "audio": {
+     "sampleStart": 4914240,
+     "sampleEnd": 4968000,
+     "cuts": []
+    }
+   },
+   "hash": "232beb9daf",
+   "derived": {
+    "start": 102.38,
+    "end": 103.5,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 33,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018e",
+   "content": {
+    "speaker": "LIAM",
+    "words": "well. I can just do me a favor Uh, people are gonna- there's some stuff in my past I just did, uh, and people would come out and talk about it, it's none of it's true. I didn't cut, like, 12 kids in half.",
+    "audio": {
+     "sampleStart": 4968000,
+     "sampleEnd": 5610240,
+     "cuts": []
+    }
+   },
+   "hash": "e4e6968fc8",
+   "derived": {
+    "start": 103.5,
+    "end": 116.88,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 34,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018f",
+   "content": {
+    "speaker": "WILL",
+    "words": "You cut 12 kids in half?",
+    "audio": {
+     "sampleStart": 5610240,
+     "sampleEnd": 5688960,
+     "cuts": []
+    }
+   },
+   "hash": "705f09d698",
+   "derived": {
+    "start": 116.88,
+    "end": 118.52,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 35,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018g",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Well, yes, yes, and I sewed their bodies back together.",
+    "audio": {
+     "sampleStart": 5688960,
+     "sampleEnd": 5845074,
+     "cuts": []
+    }
+   },
+   "hash": "b3fd1c3438",
+   "derived": {
+    "start": 118.52,
+    "end": 121.772,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 36,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018h",
+   "content": {
+    "speaker": "WILL",
+    "words": "Why'd you sew them back together?",
+    "audio": {
+     "sampleStart": 5846122,
+     "sampleEnd": 5905761,
+     "cuts": []
+    }
+   },
+   "hash": "3b42915b55",
+   "derived": {
+    "start": 121.794,
+    "end": 123.037,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 37,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0018i",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like.",
+    "audio": {
+     "sampleStart": 5904978,
+     "sampleEnd": 6083520,
+     "cuts": []
+    }
+   },
+   "hash": "170c745946",
+   "derived": {
+    "start": 123.02,
+    "end": 126.74,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 38,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0020a",
+   "content": {
+    "speaker": "WILL",
+    "words": "But I didn't know I was the chosen one, I was pissed",
+    "audio": {
+     "sampleStart": 6308653,
+     "sampleEnd": 6376525,
+     "cuts": []
+    }
+   },
+   "hash": "818bc308aa",
+   "derived": {
+    "start": 131.43,
+    "end": 132.844,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 39,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0020ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "at it. You're about- you're gonna bleed out and die here.",
+    "audio": {
+     "sampleStart": 6376167,
+     "sampleEnd": 6473413,
+     "cuts": []
+    }
+   },
+   "hash": "c468b9e31c",
+   "derived": {
+    "start": 132.837,
+    "end": 134.863,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 40,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0022",
+   "content": {
+    "speaker": "LIAM",
+    "words": "No, dude.",
+    "audio": {
+     "sampleStart": 6472630,
+     "sampleEnd": 6504243,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0020bb",
+    "ln-0022"
+   ],
+   "hash": "ef179b5bcf",
+   "derived": {
+    "start": 134.846,
+    "end": 135.505,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 41,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0023a",
+   "content": {
+    "speaker": "WILL",
+    "words": "No, you think this is this is too far gone.",
+    "audio": {
+     "sampleStart": 6504209,
+     "sampleEnd": 6647649,
+     "cuts": []
+    }
+   },
+   "hash": "14be63879f",
+   "derived": {
+    "start": 135.504,
+    "end": 138.493,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 42,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0023ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I think I'll be alright.",
+    "audio": {
+     "sampleStart": 6647649,
+     "sampleEnd": 6688298,
+     "cuts": []
+    }
+   },
+   "hash": "a737c7a668",
+   "derived": {
+    "start": 138.493,
+    "end": 139.34,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 43,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0023bb",
+   "content": {
+    "speaker": "WILL",
+    "words": "No, you have set the Jedi back Centuries you have given the Sith the upper hand. Yeah, I mean we're fucked",
+    "audio": {
+     "sampleStart": 6688298,
+     "sampleEnd": 6990267,
+     "cuts": []
+    }
+   },
+   "hash": "e355b7ad2e",
+   "derived": {
+    "start": 139.34,
+    "end": 145.631,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 44,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0024",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Did you guys like vote me as the chosen one or like how does that work?",
+    "audio": {
+     "sampleStart": 7012800,
+     "sampleEnd": 7151475,
+     "cuts": []
+    }
+   },
+   "hash": "6a88da8ae7",
+   "derived": {
+    "start": 146.1,
+    "end": 148.989,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 45,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0025a",
+   "content": {
+    "speaker": "WILL",
+    "words": "It's",
+    "audio": {
+     "sampleStart": 7153388,
+     "sampleEnd": 7171399,
+     "cuts": []
+    }
+   },
+   "hash": "d1bdc7496d",
+   "derived": {
+    "start": 149.029,
+    "end": 149.404,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 46,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0025ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I'm just flattered I don't know",
+    "audio": {
+     "sampleStart": 7171258,
+     "sampleEnd": 7220943,
+     "cuts": []
+    }
+   },
+   "hash": "b06b9e63d7",
+   "derived": {
+    "start": 149.401,
+    "end": 150.436,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 47,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0025bba",
+   "content": {
+    "speaker": "WILL",
+    "words": "it. Yes the council. Well, there was some pushback you",
+    "audio": {
+     "sampleStart": 7220943,
+     "sampleEnd": 7350048,
+     "cuts": []
+    }
+   },
+   "hash": "55fdc1d460",
+   "derived": {
+    "start": 150.436,
+    "end": 153.126,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 48,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0025bbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "who pushed back. I don't care But like who pushed back on it",
+    "audio": {
+     "sampleStart": 7350048,
+     "sampleEnd": 7531828,
+     "cuts": []
+    }
+   },
+   "hash": "d55a4cc3e4",
+   "derived": {
+    "start": 153.126,
+    "end": 156.913,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 49,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0026",
+   "content": {
+    "speaker": "WILL",
+    "words": "mace Windu didn't",
+    "audio": {
+     "sampleStart": 7538958,
+     "sampleEnd": 7647548,
+     "cuts": []
+    }
+   },
+   "hash": "5cc4faff4d",
+   "derived": {
+    "start": 157.062,
+    "end": 159.324,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 50,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0027",
+   "content": {
+    "speaker": "LIAM",
+    "words": "mace windu",
+    "audio": {
+     "sampleStart": 7646254,
+     "sampleEnd": 7689600,
+     "cuts": []
+    }
+   },
+   "hash": "7c0bb1df84",
+   "derived": {
+    "start": 159.297,
+    "end": 160.2,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 51,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0028",
+   "content": {
+    "speaker": "WILL",
+    "words": "didn't see you as Just, what, careful.",
+    "audio": {
+     "sampleStart": 7689600,
+     "sampleEnd": 7883002,
+     "cuts": []
+    }
+   },
+   "hash": "37bd996cd3",
+   "derived": {
+    "start": 160.2,
+    "end": 164.229,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 52,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0029",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Nothing, no, I think it's cool. I think he deserves a spot in the high council.",
+    "audio": {
+     "sampleStart": 7884637,
+     "sampleEnd": 8078898,
+     "cuts": []
+    }
+   },
+   "hash": "08697488a7",
+   "derived": {
+    "start": 164.263,
+    "end": 168.31,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 53,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0030",
+   "content": {
+    "speaker": "LIAM",
+    "words": "So Mace Windo, okay, the janitor of the fucking high council did like my shit. He's got purple lightsaber, who gives a shit?",
+    "audio": {
+     "sampleStart": 8081905,
+     "sampleEnd": 8400537,
+     "cuts": []
+    }
+   },
+   "hash": "82b6433c87",
+   "derived": {
+    "start": 168.373,
+    "end": 175.011,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 54,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0031",
+   "content": {
+    "speaker": "WILL",
+    "words": "He's extremely talented. He was kind of the main one.",
+    "audio": {
+     "sampleStart": 8399751,
+     "sampleEnd": 8526853,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0031",
+    "ln-0032",
+    "ln-0033"
+   ],
+   "hash": "31916ea6a1",
+   "derived": {
+    "start": 174.995,
+    "end": 177.643,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 55,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0034a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "That was the main one.",
+    "audio": {
+     "sampleStart": 8527807,
+     "sampleEnd": 8552108,
+     "cuts": []
+    }
+   },
+   "hash": "96dfa2db1f",
+   "derived": {
+    "start": 177.663,
+    "end": 178.169,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 56,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0034ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "And we need unanimous. So",
+    "audio": {
+     "sampleStart": 8552865,
+     "sampleEnd": 8592034,
+     "cuts": []
+    }
+   },
+   "hash": "57de6b81cd",
+   "derived": {
+    "start": 178.185,
+    "end": 179.001,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 57,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0034bb",
+   "content": {
+    "speaker": "LIAM",
+    "words": "everyone else?",
+    "audio": {
+     "sampleStart": 8594032,
+     "sampleEnd": 8626469,
+     "cuts": []
+    }
+   },
+   "hash": "e835a06806",
+   "derived": {
+    "start": 179.042,
+    "end": 179.718,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 58,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0035",
+   "content": {
+    "speaker": "WILL",
+    "words": "It wasn't really, you can kind of feel the force, you can kind of feel the",
+    "audio": {
+     "sampleStart": 8641196,
+     "sampleEnd": 8787232,
+     "cuts": []
+    }
+   },
+   "hash": "b99a3162d1",
+   "derived": {
+    "start": 180.025,
+    "end": 183.067,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 59,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0036",
+   "content": {
+    "speaker": "LIAM",
+    "words": "- What did Yoda say?",
+    "audio": {
+     "sampleStart": 8787635,
+     "sampleEnd": 8825280,
+     "cuts": []
+    }
+   },
+   "hash": "b2f543ebc8",
+   "derived": {
+    "start": 183.076,
+    "end": 183.86,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 60,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0037a",
+   "content": {
+    "speaker": "WILL",
+    "words": "What?",
+    "audio": {
+     "sampleStart": 8831617,
+     "sampleEnd": 8843700,
+     "cuts": []
+    }
+   },
+   "hash": "e9fe44abd9",
+   "derived": {
+    "start": 183.992,
+    "end": 184.244,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 61,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0037ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "What did Yoda say? Like, I don't know, I don't give a fuck, I'm just curious.",
+    "audio": {
+     "sampleStart": 8843700,
+     "sampleEnd": 8961661,
+     "cuts": []
+    }
+   },
+   "hash": "4f3b29c0c1",
+   "derived": {
+    "start": 184.244,
+    "end": 186.701,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 62,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0037bba",
+   "content": {
+    "speaker": "WILL",
+    "words": "Yoda sees potential in everyone and he saw high potential with you.",
+    "audio": {
+     "sampleStart": 8961479,
+     "sampleEnd": 9090772,
+     "cuts": []
+    }
+   },
+   "hash": "c380bae895",
+   "derived": {
+    "start": 186.697,
+    "end": 189.391,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 63,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0037bbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "What did he say, like exactly?",
+    "audio": {
+     "sampleStart": 9090772,
+     "sampleEnd": 9167430,
+     "cuts": []
+    }
+   },
+   "hash": "8d01c73acc",
+   "derived": {
+    "start": 189.391,
+    "end": 190.988,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 64,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0037bbbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "I came to him and I said I think that I think that you were very powerful",
+    "audio": {
+     "sampleStart": 9167430,
+     "sampleEnd": 9345597,
+     "cuts": []
+    }
+   },
+   "hash": "d2f698c0b3",
+   "derived": {
+    "start": 190.988,
+    "end": 194.7,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 65,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0039a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I set the scene what like how did you guys start talking about",
+    "audio": {
+     "sampleStart": 9345037,
+     "sampleEnd": 9449951,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0038",
+    "ln-0039a"
+   ],
+   "hash": "3be9d02822",
+   "derived": {
+    "start": 194.688,
+    "end": 196.874,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 66,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0039b",
+   "content": {
+    "speaker": "WILL",
+    "words": "read the council? This is after mace had pushed back.",
+    "audio": {
+     "sampleStart": 9448263,
+     "sampleEnd": 9561459,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0039b",
+    "ln-0040"
+   ],
+   "hash": "fe839ccf1e",
+   "derived": {
+    "start": 196.839,
+    "end": 199.197,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 67,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "So where are you sitting",
+    "audio": {
+     "sampleStart": 9562802,
+     "sampleEnd": 9621706,
+     "cuts": []
+    }
+   },
+   "hash": "5a3c0c56aa",
+   "derived": {
+    "start": 199.225,
+    "end": 200.452,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 68,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "in my chair my seat? You've seen it",
+    "audio": {
+     "sampleStart": 9623691,
+     "sampleEnd": 9729182,
+     "cuts": []
+    }
+   },
+   "hash": "0099ed042d",
+   "derived": {
+    "start": 200.494,
+    "end": 202.691,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 69,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041bba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Yeah,",
+    "audio": {
+     "sampleStart": 9729182,
+     "sampleEnd": 9756807,
+     "cuts": []
+    }
+   },
+   "hash": "04880077d2",
+   "derived": {
+    "start": 202.691,
+    "end": 203.267,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 70,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041bbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "Yoda sitting in his seat. You've seen it. No, actually he hologrammed in for this.",
+    "audio": {
+     "sampleStart": 9756807,
+     "sampleEnd": 9933790,
+     "cuts": []
+    }
+   },
+   "hash": "b4a8b1fed4",
+   "derived": {
+    "start": 203.267,
+    "end": 206.954,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 71,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041bbbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Oh shit Really cuz",
+    "audio": {
+     "sampleStart": 9932600,
+     "sampleEnd": 9971006,
+     "cuts": []
+    }
+   },
+   "hash": "6c59c5abd0",
+   "derived": {
+    "start": 206.929,
+    "end": 207.729,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 72,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041bbbbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "it was about you he was busy,",
+    "audio": {
+     "sampleStart": 9971006,
+     "sampleEnd": 10035654,
+     "cuts": []
+    }
+   },
+   "hash": "0b08e23e55",
+   "derived": {
+    "start": 207.729,
+    "end": 209.076,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 73,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0041bbbbbb",
+   "content": {
+    "speaker": "LIAM",
+    "words": "but",
+    "audio": {
+     "sampleStart": 10033138,
+     "sampleEnd": 10051200,
+     "cuts": []
+    }
+   },
+   "hash": "0fc07f02ba",
+   "derived": {
+    "start": 209.024,
+    "end": 209.4,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 74,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0043a",
+   "content": {
+    "speaker": "WILL",
+    "words": "he knew that you yeah,",
+    "audio": {
+     "sampleStart": 10051200,
+     "sampleEnd": 10157081,
+     "cuts": []
+    }
+   },
+   "hash": "7f560ab53b",
+   "derived": {
+    "start": 209.4,
+    "end": 211.606,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 75,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0043ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "the",
+    "audio": {
+     "sampleStart": 10157081,
+     "sampleEnd": 10172511,
+     "cuts": []
+    }
+   },
+   "hash": "0317c02c21",
+   "derived": {
+    "start": 211.606,
+    "end": 211.927,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 76,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0043bb",
+   "content": {
+    "speaker": "WILL",
+    "words": "we're the topic of discussion",
+    "audio": {
+     "sampleStart": 10172511,
+     "sampleEnd": 10229410,
+     "cuts": []
+    }
+   },
+   "hash": "02a3e32d5f",
+   "derived": {
+    "start": 211.927,
+    "end": 213.113,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 77,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0044",
+   "content": {
+    "speaker": "LIAM",
+    "words": "This is so crazy",
+    "audio": {
+     "sampleStart": 10228873,
+     "sampleEnd": 10262415,
+     "cuts": []
+    }
+   },
+   "hash": "d60c57dde0",
+   "derived": {
+    "start": 213.102,
+    "end": 213.8,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 78,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0045a",
+   "content": {
+    "speaker": "WILL",
+    "words": "and I told him I told him I wanted to elevate you to the next level",
+    "audio": {
+     "sampleStart": 10261072,
+     "sampleEnd": 10476927,
+     "cuts": []
+    }
+   },
+   "hash": "9ac7816e12",
+   "derived": {
+    "start": 213.772,
+    "end": 218.269,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 79,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0046a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Mace",
+    "audio": {
+     "sampleStart": 10476596,
+     "sampleEnd": 10503384,
+     "cuts": []
+    }
+   },
+   "hash": "66f9041d0d",
+   "derived": {
+    "start": 218.262,
+    "end": 218.82,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 80,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0046ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "pushback,",
+    "audio": {
+     "sampleStart": 10503384,
+     "sampleEnd": 10546369,
+     "cuts": []
+    }
+   },
+   "hash": "fe1a6a4d27",
+   "derived": {
+    "start": 218.82,
+    "end": 219.716,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 81,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0046bba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "bro. Wait real quick. Just want you to know that needs a lot to me.",
+    "audio": {
+     "sampleStart": 10546369,
+     "sampleEnd": 10688761,
+     "cuts": []
+    }
+   },
+   "hash": "b7ccc96ada",
+   "derived": {
+    "start": 219.716,
+    "end": 222.683,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 82,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0047a",
+   "content": {
+    "speaker": "WILL",
+    "words": "Of course I mean you deserve it Yoda. I told him everything I told him about your training the force would",
+    "audio": {
+     "sampleStart": 10688761,
+     "sampleEnd": 10956584,
+     "cuts": []
+    }
+   },
+   "hash": "bd02f6499e",
+   "derived": {
+    "start": 222.683,
+    "end": 228.262,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 83,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0047ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "you say though?",
+    "audio": {
+     "sampleStart": 10957173,
+     "sampleEnd": 11011320,
+     "cuts": []
+    }
+   },
+   "hash": "f0afd4b745",
+   "derived": {
+    "start": 228.274,
+    "end": 229.402,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 84,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0047bb",
+   "content": {
+    "speaker": "WILL",
+    "words": "What so",
+    "audio": {
+     "sampleStart": 11011320,
+     "sampleEnd": 11040207,
+     "cuts": []
+    }
+   },
+   "hash": "6bc22a3c96",
+   "derived": {
+    "start": 229.402,
+    "end": 230.004,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 85,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0048",
+   "content": {
+    "speaker": "LIAM",
+    "words": "like I'm good and shit.",
+    "audio": {
+     "sampleStart": 11040984,
+     "sampleEnd": 11103744,
+     "cuts": []
+    }
+   },
+   "hash": "398ef01281",
+   "derived": {
+    "start": 230.021,
+    "end": 231.328,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 86,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0049a",
+   "content": {
+    "speaker": "WILL",
+    "words": "Yeah I said that you clearly have a lot of drive to like you have passion I can see the force",
+    "audio": {
+     "sampleStart": 11104352,
+     "sampleEnd": 11381266,
+     "cuts": []
+    }
+   },
+   "hash": "73033fb3e6",
+   "derived": {
+    "start": 231.341,
+    "end": 237.11,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 87,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0049b",
+   "content": {
+    "speaker": "WILL",
+    "words": "you're kind of an antenna for the force and I think you feel that too. You know that You shouldn't have to take that from me",
+    "audio": {
+     "sampleStart": 11381266,
+     "sampleEnd": 11716462,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0049b",
+    "ln-0050aab"
+   ],
+   "hash": "af46faa2e1",
+   "derived": {
+    "start": 237.11,
+    "end": 244.093,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 88,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0050ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "and Yoda said he agreed and he",
+    "audio": {
+     "sampleStart": 11718513,
+     "sampleEnd": 11845951,
+     "cuts": []
+    }
+   },
+   "hash": "8a87629e7f",
+   "derived": {
+    "start": 244.136,
+    "end": 246.791,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 89,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0051",
+   "content": {
+    "speaker": "LIAM",
+    "words": "wanted to yes",
+    "audio": {
+     "sampleStart": 11846465,
+     "sampleEnd": 11879037,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0050bb",
+    "ln-0051"
+   ],
+   "hash": "474a1fc88d",
+   "derived": {
+    "start": 246.801,
+    "end": 247.48,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 90,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0052a",
+   "content": {
+    "speaker": "WILL",
+    "words": "But he said he wanted to see it out.",
+    "audio": {
+     "sampleStart": 11880439,
+     "sampleEnd": 11966833,
+     "cuts": []
+    }
+   },
+   "hash": "b250b6206a",
+   "derived": {
+    "start": 247.509,
+    "end": 249.309,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 91,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0052ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Okay,",
+    "audio": {
+     "sampleStart": 11966833,
+     "sampleEnd": 11992571,
+     "cuts": []
+    }
+   },
+   "hash": "7f5cbe95dd",
+   "derived": {
+    "start": 249.309,
+    "end": 249.845,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 92,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0052bba",
+   "content": {
+    "speaker": "WILL",
+    "words": "but again now you are legless and armless and with",
+    "audio": {
+     "sampleStart": 11992571,
+     "sampleEnd": 12125678,
+     "cuts": []
+    }
+   },
+   "hash": "3c9a689e00",
+   "derived": {
+    "start": 249.845,
+    "end": 252.618,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 93,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0052bbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "a guard like the big head Say the big wrinkly forehead say",
+    "audio": {
+     "sampleStart": 12125678,
+     "sampleEnd": 12265440,
+     "cuts": []
+    }
+   },
+   "hash": "9ebd7cf360",
+   "derived": {
+    "start": 252.618,
+    "end": 255.53,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 94,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0053",
+   "content": {
+    "speaker": "WILL",
+    "words": "He",
+    "audio": {
+     "sampleStart": 12328378,
+     "sampleEnd": 12366720,
+     "cuts": []
+    }
+   },
+   "hash": "1a2ce466d9",
+   "derived": {
+    "start": 256.841,
+    "end": 257.64,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 95,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0054a",
+   "content": {
+    "speaker": "WILL",
+    "words": "O's out all",
+    "audio": {
+     "sampleStart": 12412800,
+     "sampleEnd": 12472355,
+     "cuts": []
+    }
+   },
+   "hash": "feb66039bf",
+   "derived": {
+    "start": 258.6,
+    "end": 259.841,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 96,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0054b",
+   "content": {
+    "speaker": "WILL",
+    "words": "that stuff from remember when he was going to Tattooine",
+    "audio": {
+     "sampleStart": 12472355,
+     "sampleEnd": 12773518,
+     "cuts": []
+    }
+   },
+   "hash": "034f9d4d28",
+   "derived": {
+    "start": 259.841,
+    "end": 266.115,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 97,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055a",
+   "content": {
+    "speaker": "WILL",
+    "words": "oh and",
+    "audio": {
+     "sampleStart": 12772273,
+     "sampleEnd": 12808974,
+     "cuts": []
+    }
+   },
+   "hash": "8e2a637810",
+   "derived": {
+    "start": 266.089,
+    "end": 266.854,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 98,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "the desert Came out to be true",
+    "audio": {
+     "sampleStart": 12806161,
+     "sampleEnd": 12951386,
+     "cuts": []
+    }
+   },
+   "hash": "0b95e881d3",
+   "derived": {
+    "start": 266.795,
+    "end": 269.821,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 99,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055bba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "like all",
+    "audio": {
+     "sampleStart": 12951386,
+     "sampleEnd": 12990137,
+     "cuts": []
+    }
+   },
+   "hash": "b5086935b4",
+   "derived": {
+    "start": 269.821,
+    "end": 270.628,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 100,
+    "state": "black_solid"
+   }
+  },
+  {
+   "id": "ln-0055bbbaa",
+   "content": {
+    "speaker": "WILL",
+    "words": "Like like all of it like everything you heard oh",
+    "audio": {
+     "sampleStart": 12991156,
+     "sampleEnd": 13122300,
+     "cuts": []
+    }
+   },
+   "hash": "b2f633b82d",
+   "derived": {
+    "start": 270.649,
+    "end": 273.381,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 101,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055bbbab",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Yeah,",
+    "audio": {
+     "sampleStart": 13122300,
+     "sampleEnd": 13163680,
+     "cuts": []
+    }
+   },
+   "hash": "02ba814356",
+   "derived": {
+    "start": 273.381,
+    "end": 274.243,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 102,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055bbbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "like literally everything you heard was true.",
+    "audio": {
+     "sampleStart": 13162034,
+     "sampleEnd": 13300332,
+     "cuts": []
+    }
+   },
+   "hash": "c201a9a04a",
+   "derived": {
+    "start": 274.209,
+    "end": 277.09,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 103,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055bbbbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I could see it",
+    "audio": {
+     "sampleStart": 13300332,
+     "sampleEnd": 13363359,
+     "cuts": []
+    }
+   },
+   "hash": "3ae0bd79c1",
+   "derived": {
+    "start": 277.09,
+    "end": 278.403,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 104,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0055bbbbbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "I can't I've known the guy for 20 years. He's doing that the whole time.",
+    "audio": {
+     "sampleStart": 13363359,
+     "sampleEnd": 13542186,
+     "cuts": []
+    }
+   },
+   "hash": "ab146190a8",
+   "derived": {
+    "start": 278.403,
+    "end": 282.129,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 105,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0056a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "He's like mad weird around Padme Like mad weird",
+    "audio": {
+     "sampleStart": 13542484,
+     "sampleEnd": 13699537,
+     "cuts": []
+    }
+   },
+   "hash": "8f9c57ed86",
+   "derived": {
+    "start": 282.135,
+    "end": 285.407,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 106,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0056ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "really yeah,",
+    "audio": {
+     "sampleStart": 13699537,
+     "sampleEnd": 13729481,
+     "cuts": []
+    }
+   },
+   "hash": "fedd088c54",
+   "derived": {
+    "start": 285.407,
+    "end": 286.031,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 107,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0057a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I like hugging her and shit for like a little bit too long",
+    "audio": {
+     "sampleStart": 13729481,
+     "sampleEnd": 13865203,
+     "cuts": []
+    }
+   },
+   "hash": "002929aafc",
+   "derived": {
+    "start": 286.031,
+    "end": 288.858,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 108,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0057ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Well damn dude. I don't even know what to say. Thank you though. Thank you for like going to bat for",
+    "audio": {
+     "sampleStart": 13887342,
+     "sampleEnd": 14096257,
+     "cuts": []
+    }
+   },
+   "hash": "6cb793ecb6",
+   "derived": {
+    "start": 289.32,
+    "end": 293.672,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 109,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0057bb",
+   "content": {
+    "speaker": "WILL",
+    "words": "me. It's too late.",
+    "audio": {
+     "sampleStart": 14095915,
+     "sampleEnd": 14149132,
+     "cuts": []
+    }
+   },
+   "hash": "8b96e2f8e1",
+   "derived": {
+    "start": 293.665,
+    "end": 294.774,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 110,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0058",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I Don't think so. Yeah, I think I'm chosen one still.",
+    "audio": {
+     "sampleStart": 14202870,
+     "sampleEnd": 14308254,
+     "cuts": []
+    }
+   },
+   "hash": "6d00c681a2",
+   "derived": {
+    "start": 295.893,
+    "end": 298.089,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 111,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0059",
+   "content": {
+    "speaker": "WILL",
+    "words": "What are you gonna do? You have one arm",
+    "audio": {
+     "sampleStart": 14307628,
+     "sampleEnd": 14390219,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0059",
+    "ln-0060"
+   ],
+   "hash": "458bd7d24e",
+   "derived": {
+    "start": 298.076,
+    "end": 299.796,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 112,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0061",
+   "content": {
+    "speaker": "LIAM",
+    "words": "robot arm",
+    "audio": {
+     "sampleStart": 14388266,
+     "sampleEnd": 14440260,
+     "cuts": []
+    }
+   },
+   "hash": "7e1316fbb7",
+   "derived": {
+    "start": 299.756,
+    "end": 300.839,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 113,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0062a",
+   "content": {
+    "speaker": "WILL",
+    "words": "robot arm",
+    "audio": {
+     "sampleStart": 14441760,
+     "sampleEnd": 14482359,
+     "cuts": []
+    }
+   },
+   "hash": "8bbb57f129",
+   "derived": {
+    "start": 300.87,
+    "end": 301.716,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 114,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0062b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "already had a robot arm two robot arms fine with me Actually, I still have an arm with me.",
+    "audio": {
+     "sampleStart": 14482359,
+     "sampleEnd": 14696640,
+     "cuts": []
+    }
+   },
+   "hash": "35464f5182",
+   "derived": {
+    "start": 301.716,
+    "end": 306.18,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 115,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0063",
+   "content": {
+    "speaker": "LIAM",
+    "words": "I I lost my legs.",
+    "audio": {
+     "sampleStart": 14745600,
+     "sampleEnd": 14795520,
+     "cuts": []
+    }
+   },
+   "hash": "58ced0ef27",
+   "derived": {
+    "start": 307.2,
+    "end": 308.24,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 116,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0064a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Yeah, legs are gone.",
+    "audio": {
+     "sampleStart": 14870400,
+     "sampleEnd": 14910782,
+     "cuts": []
+    }
+   },
+   "hash": "c9318f49f2",
+   "derived": {
+    "start": 309.8,
+    "end": 310.641,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 117,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0064ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "This",
+    "audio": {
+     "sampleStart": 14910782,
+     "sampleEnd": 14947903,
+     "cuts": []
+    }
+   },
+   "hash": "80ecb193e2",
+   "derived": {
+    "start": 310.641,
+    "end": 311.415,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 118,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0064bb",
+   "content": {
+    "speaker": "LIAM",
+    "words": "actually might be a good thing, low-key.",
+    "audio": {
+     "sampleStart": 14947903,
+     "sampleEnd": 15057120,
+     "cuts": []
+    }
+   },
+   "hash": "5cd21d5eca",
+   "derived": {
+    "start": 311.415,
+    "end": 313.69,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 119,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0065a",
+   "content": {
+    "speaker": "WILL",
+    "words": "I don't think so. This isn't like when basketball players, they tear their ACL, they say they're going to come back stronger. I don't think this is like that. I think this is like for sure it's like career ending.",
+    "audio": {
+     "sampleStart": 15067200,
+     "sampleEnd": 15569964,
+     "cuts": []
+    }
+   },
+   "hash": "1da1cbcb4a",
+   "derived": {
+    "start": 313.9,
+    "end": 324.374,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 120,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0065b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Sorry, I'm just like",
+    "audio": {
+     "sampleStart": 15569964,
+     "sampleEnd": 15656160,
+     "cuts": []
+    }
+   },
+   "hash": "43862ce423",
+   "derived": {
+    "start": 324.374,
+    "end": 326.17,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 121,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0066",
+   "content": {
+    "speaker": "LIAM",
+    "words": "fucking Yoda thinks I'm the chosen",
+    "audio": {
+     "sampleStart": 15667200,
+     "sampleEnd": 15817000,
+     "cuts": []
+    }
+   },
+   "hash": "20d26faf13",
+   "derived": {
+    "start": 326.4,
+    "end": 329.521,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 122,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0067",
+   "content": {
+    "speaker": "WILL",
+    "words": "one. I know, it's cool. I mean, I've been in your shoes. I remember when Qui-Gon Jinn spoke up for",
+    "audio": {
+     "sampleStart": 15816011,
+     "sampleEnd": 16086107,
+     "cuts": []
+    }
+   },
+   "hash": "bfed024839",
+   "derived": {
+    "start": 329.5,
+    "end": 335.127,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 123,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0068",
+   "content": {
+    "speaker": "LIAM",
+    "words": "me. That's different though, because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one",
+    "audio": {
+     "sampleStart": 16085578,
+     "sampleEnd": 16322880,
+     "cuts": []
+    }
+   },
+   "hash": "bb59ca6fea",
+   "derived": {
+    "start": 335.116,
+    "end": 340.06,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 124,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0069",
+   "content": {
+    "speaker": "LIAM",
+    "words": "You're good you killed Darth Maul good for you",
+    "audio": {
+     "sampleStart": 16464000,
+     "sampleEnd": 16574437,
+     "cuts": []
+    }
+   },
+   "hash": "26e26cdebb",
+   "derived": {
+    "start": 343,
+    "end": 345.301,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 125,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070a",
+   "content": {
+    "speaker": "WILL",
+    "words": "Yeah, but you're kind of like you were kind of like a bust chosen one though.",
+    "audio": {
+     "sampleStart": 16572534,
+     "sampleEnd": 16739916,
+     "cuts": []
+    }
+   },
+   "hash": "0b390c15c9",
+   "derived": {
+    "start": 345.261,
+    "end": 348.748,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 126,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070ba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Not yet, though",
+    "audio": {
+     "sampleStart": 16740862,
+     "sampleEnd": 16819549,
+     "cuts": []
+    }
+   },
+   "hash": "2006888f80",
+   "derived": {
+    "start": 348.768,
+    "end": 350.407,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 127,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070bba",
+   "content": {
+    "speaker": "WILL",
+    "words": "Mmm, look down look up. See where you are. Remember how we got here",
+    "audio": {
+     "sampleStart": 16819549,
+     "sampleEnd": 17064077,
+     "cuts": []
+    }
+   },
+   "hash": "4ccc130de4",
+   "derived": {
+    "start": 350.407,
+    "end": 355.502,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 128,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070bbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "All right",
+    "audio": {
+     "sampleStart": 17064077,
+     "sampleEnd": 17116679,
+     "cuts": []
+    }
+   },
+   "hash": "6810865c7b",
+   "derived": {
+    "start": 355.502,
+    "end": 356.597,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 129,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070bbbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "The high tides coming.",
+    "audio": {
+     "sampleStart": 17151197,
+     "sampleEnd": 17228344,
+     "cuts": []
+    }
+   },
+   "hash": "799270a287",
+   "derived": {
+    "start": 357.317,
+    "end": 358.924,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 130,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070bbbbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Yeah,",
+    "audio": {
+     "sampleStart": 17228344,
+     "sampleEnd": 17272118,
+     "cuts": []
+    }
+   },
+   "hash": "dbfaa48c73",
+   "derived": {
+    "start": 358.924,
+    "end": 359.836,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 131,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0070bbbbbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "she's probably gonna burn you to death unless you",
+    "audio": {
+     "sampleStart": 17272118,
+     "sampleEnd": 17359312,
+     "cuts": []
+    }
+   },
+   "hash": "9880ba2afb",
+   "derived": {
+    "start": 359.836,
+    "end": 361.652,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 132,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0072a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "happen teens gonna come scoop.",
+    "audio": {
+     "sampleStart": 17359006,
+     "sampleEnd": 17417211,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0071",
+    "ln-0072a"
+   ],
+   "hash": "55785dd11c",
+   "derived": {
+    "start": 361.646,
+    "end": 362.859,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 133,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0072ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "Pardon.",
+    "audio": {
+     "sampleStart": 17417211,
+     "sampleEnd": 17441793,
+     "cuts": []
+    }
+   },
+   "hash": "9dcf284980",
+   "derived": {
+    "start": 362.859,
+    "end": 363.371,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 134,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0072bba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Papal teen",
+    "audio": {
+     "sampleStart": 17441793,
+     "sampleEnd": 17484815,
+     "cuts": []
+    }
+   },
+   "hash": "4a996596a5",
+   "derived": {
+    "start": 363.371,
+    "end": 364.267,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 135,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0072bbb",
+   "content": {
+    "speaker": "WILL",
+    "words": "He's coming here.",
+    "audio": {
+     "sampleStart": 17484815,
+     "sampleEnd": 17532536,
+     "cuts": []
+    }
+   },
+   "hash": "12e1bf3935",
+   "derived": {
+    "start": 364.267,
+    "end": 365.261,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 136,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0073a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Mm-hmm, Cassidy's coming, Scoop, if you want to chill.",
+    "audio": {
+     "sampleStart": 17531694,
+     "sampleEnd": 17666447,
+     "cuts": []
+    }
+   },
+   "hash": "48ed0e148f",
+   "derived": {
+    "start": 365.244,
+    "end": 368.051,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 137,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0074",
+   "content": {
+    "speaker": "WILL",
+    "words": "Do you want me to help you out?",
+    "audio": {
+     "sampleStart": 17666447,
+     "sampleEnd": 17825760,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0073b",
+    "ln-0074"
+   ],
+   "hash": "828efc70b6",
+   "derived": {
+    "start": 368.051,
+    "end": 371.37,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 138,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0075",
+   "content": {
+    "speaker": "WILL",
+    "words": "I feel like if I come down there, you're going to swing the lightsaber at me.",
+    "audio": {
+     "sampleStart": 17870400,
+     "sampleEnd": 17996925,
+     "cuts": []
+    }
+   },
+   "hash": "099923953a",
+   "derived": {
+    "start": 372.3,
+    "end": 374.936,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 139,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0076",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Nope.",
+    "audio": {
+     "sampleStart": 18115200,
+     "sampleEnd": 18182496,
+     "cuts": []
+    }
+   },
+   "hash": "ea252af824",
+   "derived": {
+    "start": 377.4,
+    "end": 378.802,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 140,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0077a",
+   "content": {
+    "speaker": "WILL",
+    "words": "Swear to God?",
+    "audio": {
+     "sampleStart": 18205252,
+     "sampleEnd": 18248296,
+     "cuts": []
+    }
+   },
+   "hash": "bbfb5b9409",
+   "derived": {
+    "start": 379.276,
+    "end": 380.173,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 141,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0077b",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Swear to God.",
+    "audio": {
+     "sampleStart": 18248296,
+     "sampleEnd": 18298870,
+     "cuts": []
+    }
+   },
+   "hash": "aa1a02ef3e",
+   "derived": {
+    "start": 380.173,
+    "end": 381.226,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 142,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0078",
+   "content": {
+    "speaker": "WILL",
+    "words": "Do you have your lightsaber on you?",
+    "audio": {
+     "sampleStart": 18350044,
+     "sampleEnd": 18467177,
+     "cuts": []
+    }
+   },
+   "hash": "0b82c9ad8a",
+   "derived": {
+    "start": 382.293,
+    "end": 384.733,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 143,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0079",
+   "content": {
+    "speaker": "LIAM",
+    "words": "No.",
+    "audio": {
+     "sampleStart": 18511955,
+     "sampleEnd": 18569199,
+     "cuts": []
+    }
+   },
+   "hash": "a4819265ef",
+   "derived": {
+    "start": 385.666,
+    "end": 386.858,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 144,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "It's in the lava.",
+    "audio": {
+     "sampleStart": 18619397,
+     "sampleEnd": 18678577,
+     "cuts": []
+    }
+   },
+   "hash": "cce7739107",
+   "derived": {
+    "start": 387.904,
+    "end": 389.137,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 145,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080ba",
+   "content": {
+    "speaker": "WILL",
+    "words": "You promise?",
+    "audio": {
+     "sampleStart": 18678577,
+     "sampleEnd": 18714671,
+     "cuts": []
+    }
+   },
+   "hash": "9324d9a80f",
+   "derived": {
+    "start": 389.137,
+    "end": 389.889,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 146,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080bba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Promise.",
+    "audio": {
+     "sampleStart": 18714488,
+     "sampleEnd": 18745413,
+     "cuts": []
+    }
+   },
+   "hash": "32a43a90c0",
+   "derived": {
+    "start": 389.885,
+    "end": 390.529,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 147,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080bbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "OK, I'm going to help you out.",
+    "audio": {
+     "sampleStart": 18745413,
+     "sampleEnd": 18809295,
+     "cuts": []
+    }
+   },
+   "hash": "1d976bf87f",
+   "derived": {
+    "start": 390.529,
+    "end": 391.86,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 148,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080bbbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "OK.",
+    "audio": {
+     "sampleStart": 18809295,
+     "sampleEnd": 18827090,
+     "cuts": []
+    }
+   },
+   "hash": "f5b601865e",
+   "derived": {
+    "start": 391.86,
+    "end": 392.231,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 149,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080bbbbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "All right?",
+    "audio": {
+     "sampleStart": 18827090,
+     "sampleEnd": 18848021,
+     "cuts": []
+    }
+   },
+   "hash": "3c2a6ffed6",
+   "derived": {
+    "start": 392.231,
+    "end": 392.667,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 150,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080bbbbbba",
+   "content": {
+    "speaker": "LIAM",
+    "words": "OK.",
+    "audio": {
+     "sampleStart": 18848021,
+     "sampleEnd": 18865993,
+     "cuts": []
+    }
+   },
+   "hash": "8058e879cc",
+   "derived": {
+    "start": 392.667,
+    "end": 393.042,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 151,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0080bbbbbbba",
+   "content": {
+    "speaker": "WILL",
+    "words": "I'm gonna come reach for your hand, okay?",
+    "audio": {
+     "sampleStart": 18865993,
+     "sampleEnd": 18956275,
+     "cuts": []
+    }
+   },
+   "hash": "52c7e2bd2b",
+   "derived": {
+    "start": 393.042,
+    "end": 394.922,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 152,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0081a",
+   "content": {
+    "speaker": "LIAM",
+    "words": "Thank you so much",
+    "audio": {
+     "sampleStart": 18992850,
+     "sampleEnd": 19070827,
+     "cuts": []
+    }
+   },
+   "mergedFrom": [
+    "ln-0080bbbbbbbb",
+    "ln-0081a"
+   ],
+   "hash": "e00638cd15",
+   "derived": {
+    "start": 395.684,
+    "end": 397.309,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 153,
+    "state": "black_solid"
+   },
+   "wordsFrom": "whisper small.en, by this line's cut"
+  },
+  {
+   "id": "ln-0081b",
+   "content": {
+    "speaker": "WILL",
+    "words": "much",
+    "audio": {
+     "sampleStart": 19070509,
+     "sampleEnd": 19138010,
+     "cuts": []
+    }
+   },
+   "hash": "8de1ac9128",
+   "derived": {
+    "start": 397.302,
+    "end": 398.709,
+    "wordTimesRef": null
+   },
+   "order": {
+    "index": 154,
+    "state": "black_solid"
+   }
+  }
+ ],
+ "wordsNote": "Words re-transcribed with Whisper small.en on the full audio, then split by each line's cut points. Cuts, order and speakers are unchanged from v0009."
+}
