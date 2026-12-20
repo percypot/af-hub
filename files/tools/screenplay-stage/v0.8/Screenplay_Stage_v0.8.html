@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenplay Stage v0.8</title>
+<meta name="claude:search" content="Screenplay Stage: a cream, minimal final-assembly page for a two-host animated sketch. Every line of the soundtrack has a slot for its finished shot, a status and a note. Play the whole film with the soundtrack and the finished shots show in a big frame with the words below. Like a simple film editor, animatic player or shot tracker.">
+<style>
+:root{color-scheme:light;--bg:#f3efe4;--card:#fdfcfa;--line:#dcd8cd;--ink:#1a171e;--dim:#7a746c;--faint:#a29c94;--liam:#d29a2e;--will:#4a86c5;--ok:#3d7a48;--serif:Georgia,"Times New Roman",serif;--sans:Inter,"Segoe UI",system-ui,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--serif);overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:20px 20px 64px}
+nav.spaces{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:0 0 26px}
+nav.spaces span{font:600 13px var(--sans);padding:7px 16px;border-radius:999px;border:1px solid var(--line);color:var(--faint)}
+nav.spaces span.here{background:var(--ink);color:var(--card);border-color:var(--ink)}
+nav.spaces i{align-self:center;color:var(--faint);font:13px var(--sans);font-style:normal}
+h1{font:700 52px/1.05 var(--serif);margin:0;text-align:center}
+.ver{text-align:center;font:13px var(--sans);color:var(--faint);margin:6px 0 0}
+hr.div{border:0;border-top:1px solid #e4dfd3;margin:30px 0}
+details.sec>summary{list-style:none;cursor:pointer;text-align:center;font:700 26px/1.2 var(--serif);padding:4px 0}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:" \25B8";font:14px var(--sans);color:var(--dim)}
+details.sec[open]>summary::after{content:" \25BE"}
+.what{color:var(--dim);margin:4px auto 14px;max-width:70ch;text-align:center}
+button,select,input{font:600 13px var(--sans);color:var(--ink)}
+.pill{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--card);cursor:pointer}
+.pill.dark{background:var(--ink);color:var(--card)}
+.pill:disabled{opacity:.35;cursor:default}
+.mini{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--ink);background:var(--card);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.note{text-align:center;font:13px var(--sans);color:var(--faint);margin:10px auto 0}
+.who{font:600 13px var(--sans);color:#fff;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.who.LIAM{background:var(--liam)}.who.WILL{background:var(--will)}
+.frame{max-width:900px;margin:0 auto;aspect-ratio:16/9;background:#fff;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;overflow:hidden;position:relative}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.frame .empty{font:15px var(--sans);color:var(--faint);text-align:center;padding:20px}
+.words{max-width:900px;margin:12px auto 0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;min-height:80px}
+.words .meta{display:flex;gap:8px;align-items:center;font:13px var(--sans);color:var(--dim);margin-bottom:6px}
+.scrub{max-width:900px;margin:12px auto 0;display:flex;gap:10px;align-items:center;font:13px var(--sans);color:var(--dim);font-variant-numeric:tabular-nums}
+.scrub input{flex:1;accent-color:var(--ink)}
+.count{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:0 auto 14px}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center;font:13px var(--sans);color:var(--dim)}
+.count b{display:block;font:700 26px var(--serif);color:var(--ink)}
+.filter{display:flex;gap:8px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+.shots{max-width:1100px;margin:0 auto;display:grid;gap:8px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:8px}
+.shot>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:48px 64px 60px minmax(0,1fr) 92px;gap:8px;align-items:center;padding:8px 12px;font:13px var(--sans);color:var(--dim)}
+.shot>summary::-webkit-details-marker{display:none}
+.shot>summary .t{font:15px/1.35 var(--serif);color:var(--ink);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.st{justify-self:end;padding:2px 10px;border-radius:999px;border:1px solid var(--line);font-size:12px}
+.st.Final{background:var(--ok);color:#fff;border-color:var(--ok)}.st.Picked{background:var(--ink);color:#fff;border-color:var(--ink)}
+.body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 14px 14px}
+.body .th{aspect-ratio:16/9;background:#fff;border:1px dashed var(--line);border-radius:6px;display:grid;place-items:center;overflow:hidden;font:13px var(--sans);color:var(--faint)}
+.body .th img{width:100%;height:100%;object-fit:contain}
+.body label{display:block;font:13px var(--sans);color:var(--dim);margin:0 0 8px}
+.body select,.body textarea{width:100%;font:16px var(--serif);padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;margin-top:4px}
+.body textarea{min-height:70px}
+@media(max-width:640px){.body{grid-template-columns:1fr}.shot>summary{grid-template-columns:36px 56px minmax(0,1fr) 80px}.shot>summary .tm{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<nav class="spaces"><span>Soundtrack Source</span><i>›</i><span>Storyboard Study</span><i>›</i><span>Sketchbook Studio</span><i>›</i><span class="here">Screenplay Stage</span></nav>
+<h1>Screenplay Stage</h1>
+<p class="ver">v0.8 · every file button is in the bar at the top · the film, line by line · 97 lines from Soundtrack Source v0007</p>
+<hr class="div">
+<details class="sec" open><summary>Film</summary>
+<p class="what">Plays the whole skit with the soundtrack. Each line shows its finished shot, or says what's missing. Load the audio to hear it; without it, Play runs silent.</p>
+<div class="frame" id="frame"><div class="empty" id="empty">No shot for this line yet.</div></div>
+<div class="words"><div class="meta" id="meta"></div><div id="wtx"></div></div>
+<div class="scrub"><span id="tn">0:00</span><input type="range" id="scrub" min="0" step="0.05" aria-label="Position in the film"><span id="tt"></span></div>
+<div class="tools"><button class="pill" id="prev">‹ Line</button><button class="pill dark" id="play">Play</button><button class="pill" id="next">Line ›</button></div>
+</details>
+<hr class="div">
+<details class="sec" open><summary>Shots</summary>
+<p class="what">One slot per line. Open a line to add its finished shot from the Studio, set its status and keep a note. Everything saves in this browser.</p>
+<div class="count"><div><b id="cF">0</b>Final</div><div><b id="cP">0</b>Picked</div><div><b id="cE">0</b>Still empty</div></div>
+<div class="filter"><button class="mini" data-f="all" aria-pressed="true">All lines</button><button class="mini" data-f="Empty">Still empty</button><button class="mini" data-f="Picked">Picked</button><button class="mini" data-f="Final">Final</button></div>
+<div class="shots" id="shots"></div>
+</details>
+<hr class="div">
+<details class="sec"><summary>Files</summary>
+<p class="what">Load the soundtrack, and save or load the Stage's own file, which keeps the shots, statuses and notes together so nothing lives only in this browser.</p>
+<div class="tools"><button class="pill dark" id="aud">Load the audio</button><button class="pill" id="sav">Save Stage file</button><button class="pill" id="lod">Load Stage file</button></div>
+<p class="note" id="fnote">No audio loaded.</p>
+<input type="file" id="fa" accept="audio/*,video/*" hidden><input type="file" id="fs" accept=".json,application/json" hidden><input type="file" id="fi" accept="image/*" hidden>
+</details>
+</main>
+<script>
+{
+const LINES=[{"id": "ln-0001", "s": 0.0, "e": 1.12, "spk": "LIAM", "t": "Alright, we can do mine."}, {"id": "ln-0002", "s": 2.5, "e": 8.9, "spk": "LIAM", "t": "Okay, wait, let me let me grab something for real quick. Okay, you are"}, {"id": "ln-0003", "s": 8.9, "e": 18.75, "spk": "LIAM", "t": "Obi -Wan Kenobi. I am Anakin Skywalker, and this is our final battle at the end of Revenge of the Sith. Okay, I'm Anakin. You're Obi. Okay,"}, {"id": "ln-0004", "s": 19.2, "e": 21.0, "spk": "WILL", "t": "ready? Yep."}, {"id": "ln-0005", "s": 21.0, "e": 35.5, "spk": "WILL", "t": "Your new empire don't make me kill you. Anakin my allegiance is to the Republic to democracy if you're not with me then you're my enemy only a Sith deals in absolutes I will do what I must you"}, {"id": "ln-0006", "s": 35.5, "e": 39.2, "spk": "LIAM", "t": "will try I"}, {"id": "ln-0007", "s": 39.2, "e": 51.4, "spk": "WILL", "t": "have failed you Anakin I have failed you Anakin Chancellor Palpatine is evil from my point of view the Jedi are evil then you are lost this"}, {"id": "ln-0008", "s": 51.4, "e": 54.4, "spk": "LIAM", "t": "is the for you my master it's"}, {"id": "ln-0009", "s": 54.4, "e": 56.8, "spk": "WILL", "t": "over Anakin I"}, {"id": "ln-0010a", "s": 56.8, "e": 58.333, "spk": "WILL", "t": "have the high ground"}, {"id": "ln-0010b", "s": 58.333, "e": 60.66, "spk": "LIAM", "t": "you underestimate my power"}, {"id": "ln-0010c", "s": 60.66, "e": 62.7, "spk": "WILL", "t": "don't try it"}, {"id": "ln-0011a", "s": 62.7, "e": 66.7, "spk": "LIAM", "t": "(scream)"}, {"id": "ln-0011b", "s": 66.7, "e": 68.97, "spk": "WILL", "t": "you were the chosen one"}, {"id": "ln-0011c", "s": 68.97, "e": 69.99, "spk": "LIAM", "t": "what"}, {"id": "ln-0011d", "s": 69.99, "e": 72.6, "spk": "WILL", "t": "you were the chosen one"}, {"id": "ln-0011e", "s": 72.6, "e": 74.9, "spk": "LIAM", "t": "fuck really wait wait"}, {"id": "ln-0013", "s": 74.9, "e": 82.4, "spk": "WILL", "t": "yes it was said that you would destroy the Sith not join them You were to bring balance to the force not to leave it in darkness"}, {"id": "ln-0014", "s": 82.4, "e": 82.8, "spk": "LIAM", "t": "Fuck"}, {"id": "ln-0015", "s": 82.8, "e": 84.8, "spk": "WILL", "t": "What?"}, {"id": "ln-0016", "s": 84.8, "e": 90.8, "spk": "LIAM", "t": "I'm the chosen one. Yes. Oh fuck. I was Cut those kids up like an hour ago."}, {"id": "ln-0017", "s": 90.8, "e": 92.25, "spk": "LIAM", "t": "Oh"}, {"id": "ln-0018a", "s": 92.6, "e": 99.05, "spk": "LIAM", "t": "Okay, um Fuck wish I knew that okay. Well, okay cool. I'm down to be the chosen one. I'll go back."}, {"id": "ln-0018b", "s": 99.05, "e": 100.89, "spk": "WILL", "t": "No, it's too It's far too late."}, {"id": "ln-0018c", "s": 100.89, "e": 102.38, "spk": "LIAM", "t": "No, it's not. I'm the chosen one. Let me come back."}, {"id": "ln-0018d", "s": 102.38, "e": 103.5, "spk": "WILL", "t": "You can't"}, {"id": "ln-0018e", "s": 103.5, "e": 116.88, "spk": "LIAM", "t": "well I can just do me a favor Uh, people are gonna - there's some stuff in my past I just did, uh, and people would come out and talk about it, it's none of it's true. I didn't cut, like, 12 kids in half."}, {"id": "ln-0018f", "s": 116.88, "e": 118.52, "spk": "WILL", "t": "You cut 12 kids in half?"}, {"id": "ln-0018g", "s": 118.52, "e": 121.67, "spk": "LIAM", "t": "Well, yes, yes, and I sewed their bodies back together."}, {"id": "ln-0018h", "s": 121.67, "e": 122.94, "spk": "WILL", "t": "Why'd you sew them back together?"}, {"id": "ln-0018i", "s": 122.94, "e": 126.74, "spk": "LIAM", "t": "Because I want to put the short kids on the tall kids and the fat kids on the skinny kids and see what that looked like."}, {"id": "ln-0019", "s": 128.9, "e": 130.24, "spk": "WILL", "t": "I made my little puppets."}, {"id": "ln-0020", "s": 131.4, "e": 132.8, "spk": "LIAM", "t": "But I didn't know I was the chosen one, I was pissed"}, {"id": "ln-0021", "s": 132.8, "e": 135.2, "spk": "WILL", "t": "at it. You're about - you're gonna bleed out and die here. No,"}, {"id": "ln-0022", "s": 135.2, "e": 135.5, "spk": "LIAM", "t": "dude."}, {"id": "ln-0023", "s": 135.5, "e": 145.53, "spk": "WILL", "t": "No, you think this is this is too far gone. I think I'll be alright. No, you have set the Jedi back Centuries you have given the Sith the upper hand. Yeah, I mean we're fucked"}, {"id": "ln-0024", "s": 146.1, "e": 149.2, "spk": "LIAM", "t": "Did you guys like vote me as the chosen one or like how does that work?"}, {"id": "ln-0025", "s": 149.2, "e": 157.3, "spk": "WILL", "t": "It's I'm just flattered I don't know it. Yes the council. Well, there was some pushback you who pushed back. I don't care But like who pushed back on it"}, {"id": "ln-0026", "s": 157.3, "e": 159.4, "spk": "WILL", "t": "mace Windu didn't"}, {"id": "ln-0027", "s": 159.4, "e": 160.2, "spk": "LIAM", "t": "mace windu"}, {"id": "ln-0028", "s": 160.2, "e": 164.4, "spk": "WILL", "t": "didn't see you as Just, what, careful."}, {"id": "ln-0029", "s": 164.4, "e": 168.7, "spk": "LIAM", "t": "Nothing, no, I think it's cool. I think he deserves a spot in the high council."}, {"id": "ln-0030", "s": 168.7, "e": 175.2, "spk": "LIAM", "t": "So Mace Windo, okay, the janitor of the fucking high council did like my shit. He's got purple lightsaber, who gives a shit? He's"}, {"id": "ln-0031", "s": 175.2, "e": 175.7, "spk": "WILL", "t": "extremely"}, {"id": "ln-0032", "s": 175.7, "e": 176.4, "spk": "LIAM", "t": "talented."}, {"id": "ln-0033", "s": 176.4, "e": 177.7, "spk": "WILL", "t": "He was kind of the main one."}, {"id": "ln-0034", "s": 177.7, "e": 179.79, "spk": "LIAM", "t": "That was the main one. And we need unanimous. So everyone else?"}, {"id": "ln-0035", "s": 179.9, "e": 183.1, "spk": "WILL", "t": "It wasn't really, you can kind of feel the force, you can kind of feel the"}, {"id": "ln-0036", "s": 183.1, "e": 183.86, "spk": "LIAM", "t": "- What did Yoda say?"}, {"id": "ln-0037", "s": 184.0, "e": 194.7, "spk": "WILL", "t": "What? What did Yoda say? Like, I don't know, I don't give a fuck, I'm just curious. Yoda sees potential in everyone and he saw high potential with you. What did he say, like exactly? I came to him and I said I think that I think that you were very powerful"}, {"id": "ln-0038", "s": 194.7, "e": 195.2, "spk": "LIAM", "t": "I set the"}, {"id": "ln-0039", "s": 195.2, "e": 198.7, "spk": "WILL", "t": "scene what like how did you guys start talking about read the council? This is after mace had"}, {"id": "ln-0040", "s": 198.7, "e": 199.5, "spk": "LIAM", "t": "pushed back."}, {"id": "ln-0041", "s": 199.5, "e": 208.9, "spk": "WILL", "t": "So where are you sitting in my chair my seat? You've seen it Yeah, Yoda sitting in his seat. You've seen it. No, actually he hologrammed in for this. Oh shit Really cuz it was about you he was"}, {"id": "ln-0042", "s": 208.9, "e": 209.4, "spk": "LIAM", "t": "busy, but"}, {"id": "ln-0043", "s": 209.4, "e": 213.2, "spk": "WILL", "t": "he knew that you yeah, we're the topic of discussion This"}, {"id": "ln-0044", "s": 213.2, "e": 213.9, "spk": "LIAM", "t": "is so crazy and"}, {"id": "ln-0045", "s": 213.9, "e": 218.5, "spk": "WILL", "t": "I told him I told him I wanted to elevate you to the next level"}, {"id": "ln-0046", "s": 218.5, "e": 222.9, "spk": "LIAM", "t": "Mace pushback, bro. Wait real quick. Just want you to know that needs a lot to me. Of"}, {"id": "ln-0047", "s": 222.9, "e": 230.2, "spk": "WILL", "t": "course I mean you deserve it Yoda. I told him everything I told him about your training the force would you say though? What so"}, {"id": "ln-0048", "s": 230.2, "e": 231.5, "spk": "LIAM", "t": "like I'm good and shit. Yeah"}, {"id": "ln-0049", "s": 231.5, "e": 242.4, "spk": "WILL", "t": "I said that you clearly have a lot of drive to like you have passion I can see the force you're kind of an antenna for the force and I think you feel that too. You know that"}, {"id": "ln-0050aaa", "s": 242.4, "e": 243.327, "spk": "WILL", "t": "You shouldn't"}, {"id": "ln-0050aab", "s": 243.327, "e": 243.565, "spk": "WILL", "t": "have"}, {"id": "ln-0050ab", "s": 243.565, "e": 244.845, "spk": "WILL", "t": "to take that from"}, {"id": "ln-0050b", "s": 244.845, "e": 247.7, "spk": "WILL", "t": "me and Yoda said he agreed and he"}, {"id": "ln-0051", "s": 246.7, "e": 247.7, "spk": "LIAM", "t": "wanted to yes"}, {"id": "ln-0052", "s": 247.7, "e": 255.53, "spk": "WILL", "t": "But he said he wanted to see it out. Okay, but again now you are legless and armless and with a guard like the big head Say the big wrinkly forehead say"}, {"id": "ln-0053", "s": 256.9, "e": 257.64, "spk": "WILL", "t": "He"}, {"id": "ln-0054", "s": 258.6, "e": 265.6, "spk": "WILL", "t": "O's out all that stuff from remember when he was going to"}, {"id": "ln-0055", "s": 265.6, "e": 282.3, "spk": "WILL", "t": "Tattooine oh and the desert Came out to be true Like like all of it like everything you heard oh Yeah, like literally everything you heard was true. I could see it I can't I've known the guy for 20 years. He's doing that the whole time."}, {"id": "ln-0056", "s": 282.3, "e": 288.27, "spk": "LIAM", "t": "He's like mad weird around Padme Like mad weird really yeah, I like hugging her and shit for like a little bit too long"}, {"id": "ln-0057", "s": 289.5, "e": 294.61, "spk": "LIAM", "t": "Well damn dude. I don't even know what to say. Thank you though. Thank you for like going to bat for me. It's too late."}, {"id": "ln-0058", "s": 296.2, "e": 298.3, "spk": "LIAM", "t": "I Don't think so. Yeah, I think I'm chosen one still. What"}, {"id": "ln-0059", "s": 298.3, "e": 299.0, "spk": "WILL", "t": "are you gonna do?"}, {"id": "ln-0060", "s": 299.0, "e": 299.7, "spk": "LIAM", "t": "You have one arm"}, {"id": "ln-0061", "s": 299.7, "e": 300.4, "spk": "WILL", "t": "robot"}, {"id": "ln-0062", "s": 300.4, "e": 306.18, "spk": "LIAM", "t": "arm robot arm already had a robot arm two robot arms fine with me Actually, I still have an arm with me."}, {"id": "ln-0063", "s": 307.2, "e": 308.24, "spk": "LIAM", "t": "I I lost my legs."}, {"id": "ln-0064", "s": 309.8, "e": 313.69, "spk": "LIAM", "t": "Yeah, legs are gone. This actually might be a good thing, low -key."}, {"id": "ln-0065", "s": 313.9, "e": 326.17, "spk": "WILL", "t": "I don't think so. This isn't like when basketball players, they tear their ACL, they say they're going to come back stronger. I don't think this is like that. I think this is like for sure it's like career ending. Sorry, I'm just like"}, {"id": "ln-0066", "s": 326.4, "e": 329.5, "spk": "LIAM", "t": "fucking Yoda thinks I'm the chosen"}, {"id": "ln-0067", "s": 329.5, "e": 335.1, "spk": "WILL", "t": "one. I know, it's cool. I mean, I've been in your shoes. I remember when Qui -Gon Jinn spoke up for"}, {"id": "ln-0068", "s": 335.1, "e": 340.06, "spk": "LIAM", "t": "me. That's different though, because you're not the chosen one. So you really wouldn't even know what that feels like to be the chosen one"}, {"id": "ln-0069", "s": 343.0, "e": 345.5, "spk": "LIAM", "t": "You're good you killed Darth Maul good for you Yeah,"}, {"id": "ln-0070", "s": 345.5, "e": 361.8, "spk": "WILL", "t": "but you're kind of like you were kind of like a bust chosen one though. Not yet, though Mmm, look down look up. See where you are. Remember how we got here All right The high tides coming. Yeah, she's probably gonna burn you to death unless you happen"}, {"id": "ln-0071", "s": 361.8, "e": 362, "spk": "LIAM", "t": "teens"}, {"id": "ln-0072", "s": 362.0, "e": 365.3, "spk": "WILL", "t": "gonna come scoop. Pardon. Papal teen He's coming here."}, {"id": "ln-0073", "s": 365.3, "e": 368.76, "spk": "LIAM", "t": "Mm -hmm, Cassidy's coming, Scoop, if you want to chill."}, {"id": "ln-0074", "s": 370.2, "e": 371.37, "spk": "WILL", "t": "Do you want me to help you out?"}, {"id": "ln-0075", "s": 372.3, "e": 374.69, "spk": "WILL", "t": "I feel like if I come down there, you're going to swing the lightsaber at me."}, {"id": "ln-0076", "s": 378.0, "e": 378.39, "spk": "WILL", "t": "Nope."}, {"id": "ln-0077", "s": 379.6, "e": 380.77, "spk": "WILL", "t": "Swear to God? Swear to God."}, {"id": "ln-0078", "s": 382.7, "e": 384.15, "spk": "WILL", "t": "Do you have your lightsaber on you?"}, {"id": "ln-0079", "s": 386.0, "e": 386.46, "spk": "WILL", "t": "No."}, {"id": "ln-0080", "s": 388.1, "e": 394.86, "spk": "WILL", "t": "It's in the lava. You promise? Promise. OK, I'm going to help you out. OK. All right? OK. I'm gonna come reach for your hand, okay?"}, {"id": "ln-0081", "s": 395.8, "e": 398.72, "spk": "WILL", "t": "Thank you so much"}];
+const $=id=>document.getElementById(id);
+const NAME={LIAM:'Liam',WILL:'Will'}; const lno=(l,i)=>{const m=/^ln-0*(\d+)([a-z]*)$/.exec(l.id||'');return m?m[1]+m[2]:String(i+1)};
+const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const DUR=Math.ceil(LINES[LINES.length-1].e)+2;
+let S={};try{S=JSON.parse(localStorage.getItem('af-stage-v1')||'{}')}catch(e){}
+const IMG={};let DB=null;
+function save(){try{localStorage.setItem('af-stage-v1',JSON.stringify(S))}catch(e){}}
+function st(id){return (S[id]&&S[id].status)||'Empty'}
+function openDB(){return new Promise(r=>{try{const q=indexedDB.open('af-stage',1);q.onupgradeneeded=()=>q.result.createObjectStore('img');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}})}
+function putImg(id,u){IMG[id]=u;if(!DB)return;try{DB.transaction('img','readwrite').objectStore('img').put(u,id)}catch(e){}}
+function delImg(id){delete IMG[id];if(DB)try{DB.transaction('img','readwrite').objectStore('img').delete(id)}catch(e){}}
+function loadImgs(){return new Promise(r=>{if(!DB)return r();try{const s=DB.transaction('img').objectStore('img'),q=s.openCursor();q.onsuccess=()=>{const c=q.result;if(c){IMG[c.key]=c.value;c.continue()}else r()};q.onerror=()=>r()}catch(e){r()}})}
+let filt='all',cur=0,t=0,playing=false,raf=0,ac=null,buf=null,node=null,t0=0,from=0;
+function counts(){let f=0,p=0,e=0;for(const l of LINES){const s=st(l.id);if(s==='Final')f++;else if(s==='Picked')p++;if(!IMG[l.id])e++}$('cF').textContent=f;$('cP').textContent=p;$('cE').textContent=e}
+function row(l,i){const d=document.createElement('details');d.className='shot';d.dataset.i=i;
+ const s=st(l.id);
+ d.innerHTML=`<summary><span>${lno(l,i)}</span><span class="who ${l.spk}">${NAME[l.spk]}</span><span class="tm">${fmt(l.s)}</span><span class="t"></span><span class="st ${s}">${IMG[l.id]?s:'No shot'}</span></summary><div class="body"><div><div class="th"></div><div class="tools"><button class="mini add" type="button">${IMG[l.id]?'Replace shot':'Add shot'}</button>${IMG[l.id]?'<button class="mini rm" type="button">Remove</button>':''}<button class="mini go" type="button">Play this line</button></div></div><div><label>Status<select class="ss"><option>Empty</option><option>Picked</option><option>Final</option></select></label><label>Note<textarea class="nt" id="note-${l.id}"></textarea></label></div></div>`;
+ d.querySelector('.t').textContent=l.t;
+ const th=d.querySelector('.th');if(IMG[l.id]){const im=new Image();im.src=IMG[l.id];im.alt='Shot for line '+lno(l,i);th.append(im)}else th.textContent='No shot yet';
+ const ss=d.querySelector('.ss');ss.value=s;ss.onchange=()=>{(S[l.id]=S[l.id]||{}).status=ss.value;save();redraw()};
+ const nt=d.querySelector('.nt');nt.value=(S[l.id]&&S[l.id].note)||'';nt.oninput=()=>{(S[l.id]=S[l.id]||{}).note=nt.value;save()};
+ d.querySelector('.add').onclick=()=>{pickFor=l.id;$('fi').click()};
+ const rm=d.querySelector('.rm');if(rm)rm.onclick=()=>{delImg(l.id);redraw()};
+ d.querySelector('.go').onclick=()=>{seek(l.s);play(true)};
+ return d}
+const openSet=new Set();
+function redraw(){const box=$('shots');box.querySelectorAll('details[open]').forEach(d=>openSet.add(+d.dataset.i));box.querySelectorAll('details:not([open])').forEach(d=>openSet.delete(+d.dataset.i));box.textContent='';
+ LINES.forEach((l,i)=>{const s=IMG[l.id]?st(l.id):'Empty';if(filt!=='all'&&s!==filt)return;const d=row(l,i);if(openSet.has(i))d.open=true;box.append(d)});counts();show(true)}
+let pickFor=null;
+$('fi').onchange=()=>{const f=$('fi').files[0];$('fi').value='';if(!f||!pickFor)return;const r=new FileReader();r.onload=()=>{putImg(pickFor,r.result);const x=S[pickFor]=S[pickFor]||{};if(!x.status||x.status==='Empty')x.status='Picked';save();redraw()};r.readAsDataURL(f)};
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filt=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));redraw()});
+function lineAt(x){let k=0;for(let i=0;i<LINES.length;i++){if(LINES[i].s<=x)k=i;else break}return k}
+let shown=-1;
+function show(force){const i=lineAt(t),l=LINES[i];if(i!==shown||force){shown=i;cur=i;const fr=$('frame');fr.querySelectorAll('img').forEach(x=>x.remove());
+ if(IMG[l.id]){const im=new Image();im.src=IMG[l.id];im.alt='Shot for line '+(i+1);fr.append(im);$('empty').hidden=true}else{$('empty').hidden=false;$('empty').textContent='No shot for line '+lno(l,i)+' yet. Add one in Shots.'}
+ $('meta').innerHTML=`<span class="who ${l.spk}">${NAME[l.spk]}</span><span>Line ${lno(l,i)} · ${i+1} of ${LINES.length}</span><span>${fmt(l.s)} to ${fmt(l.e)}</span>`;$('wtx').textContent=l.t}
+ $('tn').textContent=fmt(t);$('scrub').value=t}
+function seek(x){t=Math.max(0,Math.min(DUR,x));if(playing){stop();play(true)}else show()}
+function stop(){playing=false;cancelAnimationFrame(raf);if(node){try{node.stop()}catch(e){}node=null}$('play').textContent='Play'}
+function play(on){if(playing&&!on){stop();return}stop();playing=true;$('play').textContent='Pause';from=t;
+ if(buf){ac.resume();node=ac.createBufferSource();node.buffer=buf;node.connect(ac.destination);node.start(0,t);t0=ac.currentTime}else t0=performance.now()/1000;
+ const step=()=>{const now=buf?ac.currentTime:performance.now()/1000;t=from+(now-t0);if(t>=DUR){t=DUR;stop();show();return}show();raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+$('play').onclick=()=>play();$('prev').onclick=()=>seek(LINES[Math.max(0,cur-1)].s);$('next').onclick=()=>seek(LINES[Math.min(LINES.length-1,cur+1)].s);
+$('scrub').max=DUR;$('tt').textContent=fmt(DUR);$('scrub').oninput=e=>seek(+e.target.value);
+$('aud').onclick=()=>$('fa').click();
+$('fa').onchange=async()=>{const f=$('fa').files[0];$('fa').value='';if(!f)return;$('fnote').textContent='Reading '+f.name+' ...';try{ac=ac||new AudioContext();buf=await ac.decodeAudioData(await f.arrayBuffer());$('fnote').textContent=f.name+' loaded, '+fmt(buf.duration)+'. It stays in this tab only.'}catch(e){$('fnote').textContent='This browser couldn\u2019t read that file. An m4a, mp3 or wav usually works.'}};
+$('sav').onclick=async()=>{const data=JSON.stringify({model:'af-stage',version:1,saved:new Date().toISOString(),lines:LINES.map(l=>({id:l.id,status:st(l.id),note:(S[l.id]&&S[l.id].note)||'',shot:IMG[l.id]||null}))});const name='AF_ScreenplayStage_'+new Date().toISOString().slice(0,10)+'.json';
+ try{const u=URL.createObjectURL(new Blob([data],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);$('fnote').textContent='Saved '+name+' to your downloads.'}catch(e){try{await navigator.clipboard.writeText(data);$('fnote').textContent='Saving files isn\u2019t allowed here, so the Stage file was copied instead.'}catch(x){$('fnote').textContent='The Stage file couldn\u2019t be saved here.'}}};
+$('lod').onclick=()=>$('fs').click();
+$('fs').onchange=()=>{const f=$('fs').files[0];$('fs').value='';if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);let n=0;const miss=[];for(const x of d.lines||[]){if(!LINES.some(l=>l.id===x.id)){if(x.id)miss.push(x.id);continue;}S[x.id]={status:x.status||'Empty',note:x.note||''};if(x.shot)putImg(x.id,x.shot);n++}save();redraw();$('fnote').textContent='Loaded '+n+' lines from '+f.name+'.'+(miss.length?' Skipped '+miss.length+' line'+(miss.length>1?'s':'')+' that no longer exist: '+miss.join(', ')+'.':'')}catch(e){$('fnote').textContent='That isn\u2019t a Stage file.'}};r.readAsText(f)};
+addEventListener('keydown',e=>{if(e.target.closest('textarea,input,select'))return;if(e.key===' '){e.preventDefault();play()}});
+(async()=>{DB=await openDB();await loadImgs();let moved=0;[['ln-0010','ln-0010b','10'],['ln-0011','ln-0011b','11'],['ln-0018','ln-0018a','18'],['ln-0050','ln-0050aaa','50'],['ln-0012','ln-0013','12']].forEach(([o,to,n])=>{if(!(S[o]||IMG[o])||S[to]||IMG[to])return;const x=Object.assign({},S[o]||{});if(x.status==='Final')x.status='Picked';x.note='Moved from the old line '+n+' when it was split. Check it still fits this piece.'+(x.note?' '+x.note:'');S[to]=x;if(IMG[o])putImg(to,IMG[o]);moved++});if(moved){save();const fn=$('fnote');if(fn)fn.textContent=moved+' shot'+(moved>1?'s':'')+' moved from lines that are now split. Each one is marked in its note.'}redraw()})();
+}
+</script>
+<style>
+#afbar{position:sticky;top:0;z-index:60;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;margin:0 0 10px;background:#fbf8ef;border-bottom:2px solid #1a171e;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+#afbar b.t{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
+#afbar button{min-height:32px;padding:0 12px;font-size:13px;width:auto;margin:0}
+#afbar .afn{flex-basis:100%;font-size:12px;margin:0;color:#4a4540;min-height:0}
+#afbar .afn:empty{display:none}
+</style>
+<script>
+(function(){const SPEC={"buttons": [["aud", "1 Load AUDIO"], ["lod", "Load STAGE file"], ["sav", "Save STAGE file"]], "notes": ["fnote"]};
+ const bar=document.createElement('div');bar.id='afbar';bar.setAttribute('role','toolbar');bar.setAttribute('aria-label','Files');
+ const t=document.createElement('b');t.className='t';t.textContent='Files';bar.append(t);
+ document.body.prepend(bar);
+ const notes=document.createElement('div');notes.style.cssText='flex-basis:100%;display:flex;flex-direction:column;gap:2px';
+ function place(){SPEC.buttons.forEach(([id,label])=>{const b=document.getElementById(id);if(!b||b.parentNode===bar)return;if(label&&!b.dataset.afl){b.textContent=label;b.dataset.afl=1}bar.insertBefore(b,notes)});
+  SPEC.notes.forEach(id=>{const n=document.getElementById(id);if(n&&n.parentNode!==notes){n.classList.add('afn');notes.append(n)}})}
+ bar.append(notes);place();
+ new MutationObserver(()=>place()).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+</body></html>
